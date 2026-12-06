@@ -238,6 +238,11 @@ export const members: Member[] = [
         title: "در مسیر ساخت Pixelista چه چیزهایی یاد گرفتیم؟",
         date: "۱۱ آذر ۱۴۰۵",
       },
+      {
+        slug: "css-print-styles",
+        title: "چطور با CSS یک صفحه وب را برای چاپ آماده کنیم؟",
+        date: "۱۵ آذر ۱۴۰۵",
+      },
     ],
   },
 ];
