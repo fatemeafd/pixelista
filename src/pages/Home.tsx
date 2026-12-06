@@ -1,3 +1,5 @@
+import BlogCard from "../components/BlogCard";
+import { posts } from "../data/posts";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import ProjectCard from "../components/ProjectCard";
@@ -6,6 +8,7 @@ import { projects } from "../data/projects";
 import "./Home.css";
 
 const featuredProjects = projects.filter((project) => Boolean(project.image));
+const latestPosts = [...posts].slice(-3).reverse();
 
   function Home() {
   const { t } = useTranslation();
@@ -67,6 +70,31 @@ const featuredProjects = projects.filter((project) => Boolean(project.image));
          {t("home.allProjects")}
         </Link>
       </section>
+      <section className="latest-posts">
+  <h2 className="home-section__title">
+    {t("home.latestPostsTitle")}
+  </h2>
+
+  <p className="latest-posts__description">
+    {t("home.latestPostsDescription")}
+  </p>
+
+  <div className="latest-posts__container">
+    {latestPosts.map((post) => {
+      const author = members.find(
+        (member) => member.slug === post.authorSlug
+      );
+
+      return (
+        <BlogCard
+          post={post}
+          author={author}
+          key={post.slug}
+        />
+      );
+    })}
+  </div>
+</section>
     </main>
   );
 }

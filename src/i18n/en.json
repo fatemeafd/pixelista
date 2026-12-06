@@ -18,7 +18,10 @@
     "description": "We are a creative team of designers and developers turning our ideas into exciting projects.",
     "teamTitle": "Our Team",
     "projectsTitle": "Featured Projects",
-    "allProjects": "All Projects"
+    "allProjects": "All Projects",
+    "latestPostsTitle": "Latest Posts",
+    "latestPostsDescription": "The latest experiences and articles from the Pixelista team",
+    "allPosts": "View All Posts"
   },
   "memberPage": {
   "resume": "Download Resume (PDF)",

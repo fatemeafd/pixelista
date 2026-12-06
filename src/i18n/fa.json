@@ -15,7 +15,10 @@
     "description": "ما یک تیم خلاق از طراحان و توسعه‌دهندگان هستیم که ایده‌های خود را به پروژه‌های جذاب تبدیل می‌کنیم.",
     "teamTitle": "اعضای تیم",
     "projectsTitle": "پروژه‌های منتخب",
-    "allProjects": "همه پروژه‌ها"
+    "allProjects": "همه پروژه‌ها",
+    "latestPostsTitle": "تازه‌ترین نوشته‌ها",
+    "latestPostsDescription": "آخرین تجربه‌ها و مطالب تیم Pixelista",
+    "allPosts": "مشاهده همه نوشته‌ها"
   } ,
 "memberPage": {
   "resume": "دانلود رزومه (PDF)",
