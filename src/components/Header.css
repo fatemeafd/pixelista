@@ -43,6 +43,14 @@
   color: var(--color-brown);
 }
 
+.brand:focus-visible,
+.nav a:focus-visible,
+.theme-toggle:focus-visible {
+  outline: 2px solid var(--color-brown-dark);
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+
 .brand span {
   padding-top: 0.3rem;
   overflow: hidden;
@@ -133,6 +141,11 @@
   background: color-mix(in srgb, var(--color-sage) 55%, transparent);
 }
 
+.menu-btn:focus-visible {
+  outline: 2px solid var(--color-brown-dark);
+  outline-offset: -2px;
+}
+
 @media (max-width: 767px) {
   .header__inner {
     flex-wrap: wrap;
@@ -221,5 +234,37 @@
     width: 2.25rem;
     height: 2.25rem;
     font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .header__inner {
+    padding-inline: 0.6rem;
+  }
+
+  .header__top {
+    gap: 0.35rem;
+  }
+
+  .brand {
+    flex-shrink: 1;
+    gap: 0.3rem;
+  }
+
+  .brand img {
+    width: 28px;
+    height: 28px;
+  }
+
+  .header__actions {
+    gap: 0.3rem;
+  }
+
+  .theme-toggle {
+    padding-inline: 0.45rem;
+  }
+
+  .header__actions .command-palette-trigger > button {
+    padding-inline: 0.4rem;
   }
 }

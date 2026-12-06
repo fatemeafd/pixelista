@@ -60,3 +60,29 @@ AI use is allowed in this project if it is recorded in this file.
 | 2026-12-06 | ChatGPT (Elena) | Resolve merge conflicts in AI-USAGE.md and members.ts while integrating main into Vania's branch | Compared staged changes against origin/main and verified all team contributions were preserved |
 | 2026-12-06 | ChatGPT (Elena) | Identify and fix missing article reference on Vania's profile | Verified both articles appear on the member profile |
 | 2026-12-06 | ChatGPT (Elena) | Implement fenced code-block parsing and LTR rendering with responsive and accessible styling | Added 8 parser unit tests; verified both themes, mobile layout, and existing articles; lint, build, and all 48 tests passed |
+| 2026-11-28 | ChatGPT (Elena) | Review capstone requirements and prepare for React, project search, filters, and URL state | Reviewed project requirements and team responsibilities |
+| 2026-11-28 | ChatGPT (Elena) | Explore pixel-art logo concepts and team visuals | Visually reviewed generated design options |
+| 2026-12-02 | ChatGPT (Elena) | Define project types and initial project data | Reviewed types and data structure; lint + build |
+| 2026-12-02 | ChatGPT (Elena) | Implement reusable ProjectCard and responsive projects listing | Browser checks on desktop and mobile; lint + build |
+| 2026-12-02 | ChatGPT (Elena) | Implement project search and combined member/tag filters | Checked search results, combined filters, and empty states |
+| 2026-12-02 | ChatGPT (Elena) | Synchronize project filters with URL state using `useSearchParams` | Checked URL updates, reload persistence, and browser navigation |
+| 2026-12-02 | ChatGPT (Elena) | Implement Persian/English search normalization and matching utilities | Checked character variants, whitespace, and search results |
+| 2026-12-02 | ChatGPT (Elena) | Implement project detail pages and hide empty sections | Checked detail pages and conditional rendering |
+| 2026-12-02 | ChatGPT (Elena) | Implement global command palette and keyboard shortcuts | Checked search, shortcuts, keyboard navigation, and dialog behavior |
+| 2026-12-02 | ChatGPT (Elena) | Refine project filter controls and command palette styling | Checked responsive layouts, focus, scrollbar spacing, and alignment |
+| 2026-12-02 | ChatGPT (Elena) | Create unit tests for `normalizeText`, `matchesSearch`, and `filterProjects` | Vitest: 40 tests passed |
+| 2026-12-02 | ChatGPT (Elena) | Review teammate responsive-layout PR | Checked header layout and text alignment in browser |
+| 2026-12-03 | ChatGPT (Elena) | Address PR review comments and improve project implementation | Reviewed code changes; manual checks + lint + test + build |
+| 2026-12-03 | ChatGPT (Elena) | Resolve merge conflicts with `origin/main` | Reviewed merged files and Git status; lint + test + build |
+| 2026-12-03 | ChatGPT (Elena) | Integrate global command palette into shared header | Checked header integration and palette behavior |
+| 2026-12-04 | ChatGPT (Elena) | Improve blog typography, section headings, and article formatting | Reviewed blog layout and heading rendering |
+| 2026-12-04 | ChatGPT (Elena) | Draft technical articles on URL state management and Persian search normalization | Compared article content with project implementation |
+| 2026-12-04 | ChatGPT (Elena) | Assist with teammate PR reviews and Git workflows | Reviewed source code, diffs, and browser behavior |
+| 2026-12-04 | ChatGPT (Elena) | Update resume photo while preserving existing resume content | Visually reviewed PDF |
+| 2026-12-05 | ChatGPT (Elena) | Review additional teammate PRs and identify duplicate skill entries | Inspected branch changes and member data |
+| 2026-12-06 | ChatGPT (Elena) | Fix project detail button text disappearing on hover | Checked both themes; lint + test + build |
+| 2026-12-06 | ChatGPT (Elena) | Fix hamburger menu focus clipping at 320px and improve narrow-screen header spacing | Responsive browser checks; keyboard navigation; lint + test + build |
+| 2026-12-06 | ChatGPT (Elena) | Improve focus indicator consistency across brand, navigation links, and theme toggle | Checked mobile/desktop layouts and both themes; lint + test + build |
+| 2026-12-06 | ChatGPT (Elena) | Add clickable personal portfolio hyperlink to PDF resume | Verified deployed portfolio URL and reviewed updated PDF |
+| 2026-12-06 | ChatGPT (Elena) | Expand README with project features, search, URL state, command palette, accessibility, testing, and AI usage documentation | Compared documentation with source code, test results, and existing README |
+| 2026-12-06 | ChatGPT (Elena) | Resolve AI-USAGE.md merge conflict, verify automatically merged CSS and documentation, and update README for newly integrated features | Preserved all 67 existing AI usage entries; reviewed staged diffs; lint, build, all 48 unit tests, and manual regression checks passed |

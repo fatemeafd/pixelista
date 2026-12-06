@@ -91,6 +91,7 @@
 
 .project-details__links a:hover {
   background: var(--color-brown-dark);
+  color: var(--surface);
 }
 
 .project-details a:focus-visible {
