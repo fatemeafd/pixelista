@@ -49,7 +49,12 @@ function Header() {
               aria-label={dark ? "روشن کردن سایت" : "تیره کردن سایت"}
               onClick={toggleTheme}
             >
-              {dark ? "روشن" : "تیره"}
+              <img
+                src={dark ? "/svg/light.svg" : "/svg/dark.svg"}
+                alt=""
+                width="20"
+                height="20"
+              />
             </button>
 
             <button

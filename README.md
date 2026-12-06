@@ -8,12 +8,12 @@ Team portfolio for the front-end bootcamp — members, projects, and blog posts.
 
 ## Team
 
-| Member | Contribution |
-| --- | --- |
-| Fateme Ahmadifard | Core app structure and routing, team/member flows, Docker + CI, and final project integration/refactors |
-| Elena Momeni | Projects listing and detail pages, search and filters, URL state management, multilingual search normalization, global command palette, unit tests, blog typography and content, profile and resume updates, and responsive keyboard accessibility improvements |
-| Kimia Rakei | Home page implementation and UI updates across shared components |
-| Vania Ghorbani | Blog pages and post flow implementation |
+| Member            | Contribution                                                                                                                                                                                                                                                    |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Fateme Ahmadifard | Core app structure and routing, team/member flows, Docker + CI, and final project integration/refactors                                                                                                                                                         |
+| Elena Momeni      | Projects listing and detail pages, search and filters, URL state management, multilingual search normalization, global command palette, unit tests, blog typography and content, profile and resume updates, and responsive keyboard accessibility improvements |
+| Kimia Rakei       | Home page implementation and UI updates across shared components                                                                                                                                                                                                |
+| Vania Ghorbani    | Blog pages and post flow implementation                                                                                                                                                                                                                         |
 
 ### Changed files by member (from merged PRs)
 
@@ -41,7 +41,8 @@ Team portfolio for the front-end bootcamp — members, projects, and blog posts.
 - URL-based search and filter state.
 - Persian and English search normalization.
 - Global command palette for quick navigation.
-- Technical blog posts.
+- Technical blog posts with formatted headings and LTR code blocks.
+- Print-friendly member profiles and resume printing.
 - Persistent light and dark themes.
 - Keyboard navigation and visible focus indicators.
 - Custom 404 page.
@@ -64,11 +65,11 @@ Team portfolio for the front-end bootcamp — members, projects, and blog posts.
 
 The projects page supports three combinable filters:
 
-| Filter | Description |
-| --- | --- |
-| `q` | Free-text search across project content, technologies, tags, and team members |
-| `member` | Filter projects by team member |
-| `tag` | Filter projects by an exact tag |
+| Filter   | Description                                                                   |
+| -------- | ----------------------------------------------------------------------------- |
+| `q`      | Free-text search across project content, technologies, tags, and team members |
+| `member` | Filter projects by team member                                                |
+| `tag`    | Filter projects by an exact tag                                               |
 
 Search includes project titles, descriptions, problems, solutions, lessons learned, tools, tags, member names, and member slugs.
 
@@ -119,14 +120,14 @@ The command palette provides quick navigation to pages, team members, and projec
 
 It can be opened using the search button in the header or a keyboard shortcut.
 
-| Shortcut | Action |
-| --- | --- |
-| `Ctrl + K` | Open the command palette on Windows/Linux |
-| `Cmd + K` | Open the command palette on macOS |
-| `Arrow Down` / `Arrow Up` | Navigate search results |
-| `Enter` | Select a focused result or open the first result from the search input |
-| `Escape` | Close the command palette |
-| `Tab` / `Shift + Tab` | Navigate interactive controls |
+| Shortcut                  | Action                                                                 |
+| ------------------------- | ---------------------------------------------------------------------- |
+| `Ctrl + K`                | Open the command palette on Windows/Linux                              |
+| `Cmd + K`                 | Open the command palette on macOS                                      |
+| `Arrow Down` / `Arrow Up` | Navigate search results                                                |
+| `Enter`                   | Select a focused result or open the first result from the search input |
+| `Escape`                  | Close the command palette                                              |
+| `Tab` / `Shift + Tab`     | Navigate interactive controls                                          |
 
 The command palette uses a native HTML dialog, automatically focuses the search input when opened, and supports keyboard navigation, backdrop dismissal, and an empty-results state.
 
@@ -172,12 +173,13 @@ The project uses Vitest for unit testing and Oxlint for static code analysis.
 
 ### Unit tests
 
-| Test file | Tests | Tested functionality |
-| --- | ---: | --- |
-| `normalizeText.test.ts` | 10 | Persian and English text normalization |
-| `matchesSearch.test.ts` | 10 | Search matching behavior |
-| `filterProjects.test.ts` | 20 | Project search and filtering logic |
-| **Total** | **40** | **Search and filtering utilities** |
+| Test file                  |  Tests | Tested functionality                              |
+| -------------------------- | -----: | ------------------------------------------------- |
+| `normalizeText.test.ts`    |     10 | Persian and English text normalization            |
+| `matchesSearch.test.ts`    |     10 | Search matching behavior                          |
+| `filterProjects.test.ts`   |     20 | Project search and filtering logic                |
+| `parseBlogContent.test.ts` |      8 | Blog content parsing and fenced code blocks       |
+| **Total**                  | **48** | **Search, filtering, and blog content utilities** |
 
 Run all unit tests:
 
@@ -213,6 +215,9 @@ The interface has also been manually tested for:
 - Light and dark themes.
 - Keyboard focus visibility.
 - Resume downloads and portfolio hyperlinks.
+- Blog headings and fenced code-block rendering.
+- Resume print preview and print-friendly layouts.
+- Member skills popup keyboard, hover, and touch interactions.
 
 ## Docker
 
@@ -243,33 +248,37 @@ AI-assisted changes are reviewed and verified by team members before integration
 
 ## Pull Requests
 
-| PR | Author | Title |
-| --- | --- | --- |
-| [#1](https://github.com/fatemeafd/Pixelista/pull/1) | Fateme | feat: header footer |
-| [#2](https://github.com/fatemeafd/Pixelista/pull/2) | Fateme | feat: teams page |
-| [#3](https://github.com/fatemeafd/Pixelista/pull/3) | Fateme | feat: make responsive & hamburger menu & member page |
-| [#4](https://github.com/fatemeafd/Pixelista/pull/4) | Vania | feat: add blog pages |
-| [#5](https://github.com/fatemeafd/Pixelista/pull/5) | Elena | feat(projects): implement search, filters, project details and command palette |
-| [#6](https://github.com/fatemeafd/Pixelista/pull/6) | Kimia | feat: add Kimia portfolio projects |
-| [#7](https://github.com/fatemeafd/Pixelista/pull/7) | Fateme | feat: add projects & posts section & not found page |
-| [#8](https://github.com/fatemeafd/Pixelista/pull/8) | Kimia | feat: add Pixelistas home page |
-| [#9](https://github.com/fatemeafd/Pixelista/pull/9) | Fateme | fix: fix App |
-| [#10](https://github.com/fatemeafd/Pixelista/pull/10) | Fateme | chore: change fateme to Fateme |
-| [#11](https://github.com/fatemeafd/Pixelista/pull/11) | Fateme | chore: update project demo |
-| [#12](https://github.com/fatemeafd/Pixelista/pull/12) | Elena | fix(projects): align member slugs with team data |
-| [#13](https://github.com/fatemeafd/Pixelista/pull/13) | Fateme | feat: add my projects details |
-| [#14](https://github.com/fatemeafd/Pixelista/pull/14) | Fateme | chore: update project card |
-| [#15](https://github.com/fatemeafd/Pixelista/pull/15) | Elena | feat(profile): add Elena's resume and update blog content |
-| [#16](https://github.com/fatemeafd/Pixelista/pull/16) | Fateme | feat: docker |
-| [#17](https://github.com/fatemeafd/Pixelista/pull/17) | Vania | feat: add Vania profile and Least Surprise project |
-| [#18](https://github.com/fatemeafd/Pixelista/pull/18) | Fateme | fix: fix link to member project |
-| [#19](https://github.com/fatemeafd/Pixelista/pull/19) | Fateme | chore: update read me |
-| [#20](https://github.com/fatemeafd/Pixelista/pull/20) | Fateme | feat: add vercel & live url |
-| [#21](https://github.com/fatemeafd/Pixelista/pull/21) | Fateme | chore: update home project card & and blog |
-| [#22](https://github.com/fatemeafd/Pixelista/pull/22) | Fateme | feat: add why react router blog |
-| [#23](https://github.com/fatemeafd/Pixelista/pull/23) | Fateme | feat: why nginx blog |
-| [#24](https://github.com/fatemeafd/Pixelista/pull/24) | Fateme | chore: update posts |
-| [#25](https://github.com/fatemeafd/Pixelista/pull/25) | Fateme | pref: optimize performance |
-| [#26](https://github.com/fatemeafd/Pixelista/pull/26) | Fateme | pref: optimize seo performance |
-| [#27](https://github.com/fatemeafd/Pixelista/pull/27) | Fateme | feat: add dark theme |
-| [#28](https://github.com/fatemeafd/Pixelista/pull/28) | Fateme | chore: update member card |
+| PR                                                    | Author | Title                                                                          |
+| ----------------------------------------------------- | ------ | ------------------------------------------------------------------------------ |
+| [#1](https://github.com/fatemeafd/Pixelista/pull/1)   | Fateme | feat: header footer                                                            |
+| [#2](https://github.com/fatemeafd/Pixelista/pull/2)   | Fateme | feat: teams page                                                               |
+| [#3](https://github.com/fatemeafd/Pixelista/pull/3)   | Fateme | feat: make responsive & hamburger menu & member page                           |
+| [#4](https://github.com/fatemeafd/Pixelista/pull/4)   | Vania  | feat: add blog pages                                                           |
+| [#5](https://github.com/fatemeafd/Pixelista/pull/5)   | Elena  | feat(projects): implement search, filters, project details and command palette |
+| [#6](https://github.com/fatemeafd/Pixelista/pull/6)   | Kimia  | feat: add Kimia portfolio projects                                             |
+| [#7](https://github.com/fatemeafd/Pixelista/pull/7)   | Fateme | feat: add projects & posts section & not found page                            |
+| [#8](https://github.com/fatemeafd/Pixelista/pull/8)   | Kimia  | feat: add Pixelistas home page                                                 |
+| [#9](https://github.com/fatemeafd/Pixelista/pull/9)   | Fateme | fix: fix App                                                                   |
+| [#10](https://github.com/fatemeafd/Pixelista/pull/10) | Fateme | chore: change fateme to Fateme                                                 |
+| [#11](https://github.com/fatemeafd/Pixelista/pull/11) | Fateme | chore: update project demo                                                     |
+| [#12](https://github.com/fatemeafd/Pixelista/pull/12) | Elena  | fix(projects): align member slugs with team data                               |
+| [#13](https://github.com/fatemeafd/Pixelista/pull/13) | Fateme | feat: add my projects details                                                  |
+| [#14](https://github.com/fatemeafd/Pixelista/pull/14) | Fateme | chore: update project card                                                     |
+| [#15](https://github.com/fatemeafd/Pixelista/pull/15) | Elena  | feat(profile): add Elena's resume and update blog content                      |
+| [#16](https://github.com/fatemeafd/Pixelista/pull/16) | Fateme | feat: docker                                                                   |
+| [#17](https://github.com/fatemeafd/Pixelista/pull/17) | Vania  | feat: add Vania profile and Least Surprise project                             |
+| [#18](https://github.com/fatemeafd/Pixelista/pull/18) | Fateme | fix: fix link to member project                                                |
+| [#19](https://github.com/fatemeafd/Pixelista/pull/19) | Fateme | chore: update read me                                                          |
+| [#20](https://github.com/fatemeafd/Pixelista/pull/20) | Fateme | feat: add vercel & live url                                                    |
+| [#21](https://github.com/fatemeafd/Pixelista/pull/21) | Fateme | chore: update home project card & and blog                                     |
+| [#22](https://github.com/fatemeafd/Pixelista/pull/22) | Fateme | feat: add why react router blog                                                |
+| [#23](https://github.com/fatemeafd/Pixelista/pull/23) | Fateme | feat: why nginx blog                                                           |
+| [#24](https://github.com/fatemeafd/Pixelista/pull/24) | Fateme | chore: update posts                                                            |
+| [#25](https://github.com/fatemeafd/Pixelista/pull/25) | Fateme | pref: optimize performance                                                     |
+| [#26](https://github.com/fatemeafd/Pixelista/pull/26) | Fateme | pref: optimize seo performance                                                 |
+| [#27](https://github.com/fatemeafd/Pixelista/pull/27) | Fateme | feat: add dark theme                                                           |
+| [#28](https://github.com/fatemeafd/Pixelista/pull/28) | Fateme | chore: update member card                                                      |
+| [#29](https://github.com/fatemeafd/Pixelista/pull/29) | Elena  | feat(blog): improve article typography and add technical articles              |
+| [#30](https://github.com/fatemeafd/Pixelista/pull/30) | Kimia  | feat: add completed resume and PDF                                             |
+| [#31](https://github.com/fatemeafd/Pixelista/pull/31) | Fateme | chore: update styles                                                           |
+| [#32](https://github.com/fatemeafd/pixelista/pull/32) | Vania | feat: add Vania profile, resume, print styles and blog post |

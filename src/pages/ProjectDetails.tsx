@@ -30,7 +30,10 @@ function ProjectDetails() {
   return (
     <main className="project-details">
       <Link className="project-details__back" to={backUrl}>
-        ← بازگشت به پروژه‌ها
+        بازگشت به پروژه‌ها
+        <span className="project-details__back-icon" aria-hidden="true">
+          ←
+        </span>
       </Link>
 
       <article className="project-details__content">
