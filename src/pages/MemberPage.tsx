@@ -52,13 +52,12 @@ function MemberPage() {
           دانلود رزومه (PDF) ⬇
         </a>
         <button
-         className="member-page__resume member-page__print"
-         type="button"
-         onClick={() => window.print()}
-         >
+          className="member-page__resume member-page__print"
+          type="button"
+          onClick={() => window.print()}
+        >
           نسخه چاپی رزومه 🖨
-         </button>
-         
+        </button>
         <p className="member-page__links">
           <button type="button" onClick={copyEmail} aria-label="کپی ایمیل">
             <img src="/svg/email.svg" alt="" width="28" height="28" />
