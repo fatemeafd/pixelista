@@ -6,9 +6,15 @@
 }
 
 .project-details__back {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
   margin-bottom: 1.25rem;
   font-weight: 700;
+}
+
+.project-details__back-icon {
+  line-height: 1;
 }
 
 .project-details__content {
