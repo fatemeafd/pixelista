@@ -49,9 +49,12 @@
 }
 
 .member-skills {
+  position: relative;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
+  width: 100%;
+  min-width: 0;
   gap: 0.4rem;
   margin: 0.35rem 0;
   padding: 0;
@@ -68,7 +71,24 @@
 }
 
 .member-skills li.member-skills__more {
-  position: relative;
+  position: static;
+  padding: 0;
+}
+
+.member-skills__trigger {
+  display: block;
+  padding: 0.2rem 0.7rem;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.member-skills__trigger:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 3px;
 }
 
 .member-skills__popup {
@@ -76,8 +96,9 @@
   top: calc(100% + 0.4rem);
   left: 50%;
   z-index: 30;
+  box-sizing: border-box;
   width: max-content;
-  max-width: 14rem;
+  max-width: min(14rem, 100%);
   padding: 0.35rem 0.6rem;
   border-radius: 6px;
   background: var(--color-forest);
@@ -85,21 +106,13 @@
   font-size: 0.75rem;
   line-height: 1.5;
   white-space: normal;
+  overflow-wrap: anywhere;
   text-align: center;
-  pointer-events: none;
-  opacity: 0;
-  visibility: hidden;
-  transform: translateX(-50%) translateY(-0.15rem);
-  transition:
-    opacity 0.15s ease,
-    visibility 0.15s ease,
-    transform 0.15s ease;
+  transform: translateX(-50%);
 }
 
-.member-skills__more:hover .member-skills__popup {
-  opacity: 1;
-  visibility: visible;
-  transform: translateX(-50%) translateY(0);
+.member-skills__popup[hidden] {
+  display: none;
 }
 
 .member-link {
