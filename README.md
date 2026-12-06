@@ -11,7 +11,7 @@ Team portfolio for the front-end bootcamp — members, projects, and blog posts.
 | Member | Contribution |
 | --- | --- |
 | Fateme Ahmadifard | Core app structure and routing, team/member flows, Docker + CI, and final project integration/refactors |
-| Elena Momeni | Projects/search implementation, profile + resume updates, blog/test-related fixes |
+| Elena Momeni | Projects listing and detail pages, search and filters, URL state management, multilingual search normalization, global command palette, unit tests, blog typography and content, profile and resume updates, and responsive keyboard accessibility improvements |
 | Kimia Rakei | Home page implementation and UI updates across shared components |
 | Vania Ghorbani | Blog pages and post flow implementation |
 
@@ -31,6 +31,22 @@ Team portfolio for the front-end bootcamp — members, projects, and blog posts.
 - Docker (multi-stage) + nginx
 - GitHub Actions
 
+## Features
+
+- Responsive team portfolio with mobile and desktop layouts.
+- Individual member profiles with skills, experience, projects, blog posts, and resume downloads.
+- Project listing with reusable project cards.
+- Dedicated project detail pages with descriptions, problems, solutions, technologies, lessons learned, contributors, and external links.
+- Project search with team-member and tag filters.
+- URL-based search and filter state.
+- Persian and English search normalization.
+- Global command palette for quick navigation.
+- Technical blog posts.
+- Persistent light and dark themes.
+- Keyboard navigation and visible focus indicators.
+- Custom 404 page.
+- Docker containerization and GitHub Actions CI.
+
 ## Pages
 
 | Route           | Description    |
@@ -43,6 +59,93 @@ Team portfolio for the front-end bootcamp — members, projects, and blog posts.
 | `/blog`         | Blog list      |
 | `/blog/:slug`   | Blog post      |
 | `*`             | 404            |
+
+## Project search and filters
+
+The projects page supports three combinable filters:
+
+| Filter | Description |
+| --- | --- |
+| `q` | Free-text search across project content, technologies, tags, and team members |
+| `member` | Filter projects by team member |
+| `tag` | Filter projects by an exact tag |
+
+Search includes project titles, descriptions, problems, solutions, lessons learned, tools, tags, member names, and member slugs.
+
+All active filters must match for a project to appear in the results. The page also displays the result count, an empty state, and a clear-filters button.
+
+### URL state management
+
+Search and filter values are synchronized with URL query parameters using React Router's `useSearchParams`.
+
+Examples:
+
+- `/projects?q=react`
+- `/projects?member=elena`
+- `/projects?q=react&member=elena`
+- `/projects?q=react&member=elena&tag=React`
+
+This allows users to share filtered results, reload the page without losing filters, and use browser back and forward navigation.
+
+Empty filter parameters are removed from the URL. Subsequent search edits replace the current history entry to avoid creating a separate browser history entry for every search update.
+
+Project detail pages also preserve the search parameters when returning to the projects list.
+
+### Multilingual search normalization
+
+Search supports Persian and English text through reusable normalization and matching utilities.
+
+The normalization process includes:
+
+- Unicode NFKC normalization.
+- Case-insensitive English matching.
+- Conversion of Arabic letter variants to their Persian equivalents.
+- Removal of Arabic diacritics and elongation characters.
+- Normalization of Persian and Arabic digits.
+- Handling of zero-width joiners and non-joiners.
+- Normalization of repeated whitespace.
+
+The matching utility supports multi-word queries and whitespace-insensitive matching.
+
+Related utilities:
+
+- `src/utils/normalizeText.ts`
+- `src/utils/matchesSearch.ts`
+- `src/utils/filterProjects.ts`
+
+## Global command palette
+
+The command palette provides quick navigation to pages, team members, and projects from anywhere in the application.
+
+It can be opened using the search button in the header or a keyboard shortcut.
+
+| Shortcut | Action |
+| --- | --- |
+| `Ctrl + K` | Open the command palette on Windows/Linux |
+| `Cmd + K` | Open the command palette on macOS |
+| `Arrow Down` / `Arrow Up` | Navigate search results |
+| `Enter` | Select a focused result or open the first result from the search input |
+| `Escape` | Close the command palette |
+| `Tab` / `Shift + Tab` | Navigate interactive controls |
+
+The command palette uses a native HTML dialog, automatically focuses the search input when opened, and supports keyboard navigation, backdrop dismissal, and an empty-results state.
+
+## Responsive design and accessibility
+
+The interface supports Persian right-to-left content and responsive layouts for mobile and desktop screens.
+
+Accessibility and responsive design improvements include:
+
+- Responsive hamburger navigation.
+- Keyboard-accessible links, buttons, and form controls.
+- Visible, theme-aware keyboard focus indicators.
+- Accessible search inputs and filter labels.
+- Screen-reader announcements for project result counts.
+- Native dialog semantics for the command palette.
+- Improved header spacing on narrow mobile screens.
+- Project detail button text contrast in both light and dark themes.
+
+The header layout and keyboard focus indicators have been manually tested at viewport widths as small as 320px.
 
 ## Dark mode
 
@@ -63,6 +166,54 @@ npm run dev
 | `npm run test`  | Vitest           |
 | `npm run build` | Production build |
 
+## Testing
+
+The project uses Vitest for unit testing and Oxlint for static code analysis.
+
+### Unit tests
+
+| Test file | Tests | Tested functionality |
+| --- | ---: | --- |
+| `normalizeText.test.ts` | 10 | Persian and English text normalization |
+| `matchesSearch.test.ts` | 10 | Search matching behavior |
+| `filterProjects.test.ts` | 20 | Project search and filtering logic |
+| **Total** | **40** | **Search and filtering utilities** |
+
+Run all unit tests:
+
+```bash
+npm run test
+```
+
+Run tests in watch mode:
+
+```bash
+npm run test:watch
+```
+
+### Quality checks
+
+```bash
+npm run lint
+npm run test
+npm run build
+```
+
+The production build includes TypeScript compilation followed by the Vite build.
+
+### Manual testing
+
+The interface has also been manually tested for:
+
+- Project search and combined filters.
+- URL state persistence and browser navigation.
+- Project detail navigation and external links.
+- Command palette keyboard interactions.
+- Responsive layouts, including 320px mobile screens.
+- Light and dark themes.
+- Keyboard focus visibility.
+- Resume downloads and portfolio hyperlinks.
+
 ## Docker
 
 ```bash
@@ -81,6 +232,14 @@ On push/PR (`.github/workflows/ci.yml`):
 3. `npm run test`
 4. `npm run build`
 5. `docker build`
+
+## AI-assisted development
+
+AI tools, including Cursor and ChatGPT, were used to support implementation, debugging, code review, testing, and documentation.
+
+Meaningful AI-assisted contributions are recorded in [AI-USAGE.md](./AI-USAGE.md), including the date, tool, task, and manual verification.
+
+AI-assisted changes are reviewed and verified by team members before integration.
 
 ## Pull Requests
 
