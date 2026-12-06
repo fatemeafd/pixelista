@@ -12,52 +12,74 @@ function BlogPost() {
   const post = posts.find((item) => item.slug === slug);
 
   if (!post) {
-
     return (
-     <NotFound
-      title={t("blogPost.notFoundTitle")}
-      text={t("blogPost.notFoundText")}
-      backTo="/blog"
-      backLabel={t("blogPost.backToBlog")}
-      secondaryTo="/"
-      secondaryLabel={t("blogPost.backToHome")}
-/>
+      <NotFound
+        title={t("blogPost.notFoundTitle")}
+        text={t("blogPost.notFoundText")}
+        backTo="/blog"
+        backLabel={t("blogPost.backToBlog")}
+        secondaryTo="/"
+        secondaryLabel={t("blogPost.backToHome")}
+      />
     );
   }
 
-  const author = members.find((member) => member.slug === post.authorSlug);
+  const title = t(`blogPosts.${post.slug}.title`);
+  const content = t(`blogPosts.${post.slug}.content`);
+  const date = t(`blogPosts.${post.slug}.date`);
 
-  const otherPosts = posts.filter((item) => item.slug !== post.slug);
+ const translatedTags = t(`blogPosts.${post.slug}.tags`, {
+  returnObjects: true,
+});
 
-  const wordCount = post.content.trim().split(/\s+/).length;
+const tags = Array.isArray(translatedTags)
+  ? translatedTags
+  : Array.isArray(post.tags)
+    ? post.tags
+    : [];
+
+  const author = members.find(
+    (member) => member.slug === post.authorSlug,
+  );
+
+  const authorName = author
+  ? t(`members.${author.slug}.name`)
+  : post.authorSlug;
+
+  const otherPosts = posts.filter(
+    (item) => item.slug !== post.slug,
+  );
+
+  const wordCount = content.trim().split(/\s+/).length;
   const readingTime = Math.max(1, Math.ceil(wordCount / 200));
 
   return (
     <main className="blog-post-page">
-       <div className="blog-post-breadcrumb">
-         <Link to="/blog">{t("blog.title")}</Link>
-         <span>›</span>
-         <span>{post.title}</span>
+      <div className="blog-post-breadcrumb">
+        <Link to="/blog">{t("blog.title")}</Link>
+        <span>›</span>
+        <span>{title}</span>
       </div>
 
       <article>
-        <h1>{post.title}</h1>
+        <h1>{title}</h1>
 
         <div className="blog-post-info">
           {author ? (
-            <Link to={`/team/${author.slug}`}>{author.name}</Link>
+            <Link to={`/team/${author.slug}`}>{authorName}</Link>
           ) : (
             <span>{post.authorSlug}</span>
           )}
 
-          <span>{post.date}</span>
-           <span>
+          <span>{date}</span>
+
+          <span>
             {t("blogPost.readingTime", { count: readingTime })}
           </span>
         </div>
 
         <div className="blog-post-tags">
-          {post.tags.map((tag) => (
+          {tags.map((tag) => (
             <span className="blog-post-tag" key={tag}>
               {tag}
             </span>
@@ -65,7 +87,7 @@ function BlogPost() {
         </div>
 
         <div className="blog-post-content">
-          {post.content
+          {content
             .trim()
             .split(/\n\s*\n/)
             .filter((block) => block.trim())
@@ -82,26 +104,32 @@ function BlogPost() {
       </article>
 
       <section className="other-posts">
-         <h2>{t("blogPost.otherPosts")}</h2>
+        <h2>{t("blogPost.otherPosts")}</h2>
 
         <div className="other-posts-list">
           {otherPosts.map((item) => {
             const itemAuthor = members.find(
               (member) => member.slug === item.authorSlug,
-            );
+                 );
+
+               const itemAuthorName = itemAuthor
+                ? t(`members.${itemAuthor.slug}.name`)
+               : item.authorSlug;
+
+             const itemTitle = t(`blogPosts.${item.slug}.title`);
 
             return (
               <Link key={item.slug} to={`/blog/${item.slug}`}>
-                {item.title} · {itemAuthor?.name || "نویسنده"}
+                {itemTitle} · {itemAuthorName}
               </Link>
             );
           })}
         </div>
       </section>
 
-       <Link to="/blog" className="back-to-blog">
-          {t("blogPost.backToBlog")}
-       </Link>
+      <Link to="/blog" className="back-to-blog">
+        {t("blogPost.backToBlog")}
+      </Link>
     </main>
   );
 }
