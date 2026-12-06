@@ -89,6 +89,8 @@ a:hover {
 }
 
 html[data-theme="dark"] img[src$="email.svg"],
-html[data-theme="dark"] img[src$="github.svg"] {
+html[data-theme="dark"] img[src$="github.svg"],
+html[data-theme="dark"] img[src$="light.svg"],
+html[data-theme="dark"] img[src$="dark.svg"] {
   filter: invert(1);
 }
