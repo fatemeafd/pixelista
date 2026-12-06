@@ -153,7 +153,7 @@ export const members: Member[] = [
     bio: "من فارغ‌التحصیل رشته مهندسی کامپیوتر با گرایش نرم‌افزار هستم و در حال حاضر در مقطع کارشناسی ارشد مهندسی فناوری اطلاعات با تمرکز بر تجارت الکترونیک تحصیل می‌کنم. به توسعه فرانت‌اند علاقه‌مندم و به‌طور مداوم مهارت‌هایم را در زمینه React، JavaScript، TypeScript، HTML و CSS ارتقا می‌دهم. از طریق شرکت در بوت‌کمپ فرانت‌اند همراه اول، تجربه عملی کار روی پروژه‌های واقعی را کسب کرده‌ام. به‌ویژه به ارتباط میان توسعه وب و تجارت الکترونیک و ایجاد وب‌سایت‌ها و اپلیکیشن‌های تحت وب واکنش‌گرا و کاربرپسند که تجربه دیجیتال روان و مطلوبی برای کاربران فراهم می‌کنند، علاقه‌مندم.",
     github: "https://github.com/kimiarakei906-gif",
     linkedin: "https://www.linkedin.com/in/kimia-rakei-b7b520431/",
-    resume: "/resumes/Kimia-Rakei.pdf",
+    resume: "/resumes/Kimia-rakei.pdf",
     education: [
       "B.Sc. in Computer Engineering – Software · Yadegar-e-Imam Khomeini University (2021–2025)",
       "M.Sc. in Information Technology Engineering – E-Commerce · Islamic Azad University, Central Tehran Branch (2025–Present)",
