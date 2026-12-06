@@ -8,7 +8,7 @@ import { projects } from "../data/projects";
 import "./Home.css";
 
 const featuredProjects = projects.filter((project) => Boolean(project.image));
-const latestPosts = [...posts].slice(-3).reverse();
+const latestPosts = [...posts].reverse();
 
   function Home() {
   const { t } = useTranslation();
@@ -94,6 +94,10 @@ const latestPosts = [...posts].slice(-3).reverse();
       );
     })}
   </div>
+
+  <Link className="projects__all-link" to="/blog">
+    {t("home.allPosts")}
+  </Link>
 </section>
     </main>
   );
