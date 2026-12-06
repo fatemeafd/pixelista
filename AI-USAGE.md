@@ -54,3 +54,5 @@ AI use is allowed in this project if it is recorded in this file.
 | 2026-12-05 | Cursor | Style the skill count like the tags and show the popup on hover, instead of expanding the card on hover | Opened Vania's `+12` popup on `/team` and closed it |
 | 2026-12-05 | Cursor | Restyle the extra-skills popup to match the quick-search tooltip | Hovered `+4` on `/team` and compared it with جستجوی سریع |
 | 2026-12-05 | Cursor | Add PRs #29–#31 to the README pull request table | Matched title, author, and URL to the GitHub PRs |
+| 2026-12-06 | ChatGPT | Improve member skills popup keyboard/touch accessibility and responsive positioning | Verified keyboard, touch, hover, Escape dismissal, mobile widths, and both themes; lint, build, and 40 tests passed |
+| 2026-12-06 | ChatGPT | Remove duplicate React skill and correct skill name typos | Checked member cards and confirmed duplicate-key console error was resolved |
