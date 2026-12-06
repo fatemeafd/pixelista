@@ -7,6 +7,47 @@ import "./CommandPalette.css";
 
 function CommandPalette() {
   const { t } = useTranslation();
+
+function getCommandTitle(item: (typeof results)[number]) {
+  if (item.id === "page-projects") {
+    return t("header.projects");
+  }
+
+  if (item.id === "page-team") {
+    return t("header.team");
+  }
+
+  if (item.id.startsWith("project-")) {
+    const projectId = item.id.replace("project-", "");
+
+    return t(`projects.items.${projectId}.title`, {
+      defaultValue: item.title,
+    });
+  }
+
+  if (item.id.startsWith("member-")) {
+    const memberSlug = item.id.replace("member-", "");
+
+    return t(`members.${memberSlug}.name`, {
+      defaultValue: item.title,
+    });
+  }
+
+  return item.title;
+}
+
+function getCommandCategory(item: (typeof results)[number]) {
+  if (item.category === "صفحه") {
+    return t("commandPalette.categories.page");
+  }
+
+  if (item.category === "پروژه") {
+    return t("commandPalette.categories.project");
+  }
+
+  return t("commandPalette.categories.member");
+}
+
   const [query, setQuery] = useState("");
   const [isOpen, setIsOpen] = useState(false);
   const dialogRef = useRef<HTMLDialogElement>(null);
@@ -111,8 +152,8 @@ function CommandPalette() {
                 data-command
                 onClick={() => selectCommand(item.path)}
               >
-                <span dir="auto">{item.title}</span>
-                <small>{item.category}</small>
+                <span dir="auto">{getCommandTitle(item)}</span>
+                <small>{getCommandCategory(item)}</small>
               </button>
             ))}
              {!results.length && (

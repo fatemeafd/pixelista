@@ -50,18 +50,24 @@ function Header() {
             i18n.changeLanguage(i18n.language === "fa" ? "en" : "fa")
              }
             >
-  {i18n.language === "fa" ? "EN" : "FA"}
-</button> 
+           {i18n.language === "fa" ? "EN" : "FA"}
+           </button> 
 
-            <button
-              className="theme-toggle"
-              type="button"
-              aria-pressed={dark}
-              aria-label={dark ? "روشن کردن سایت" : "تیره کردن سایت"}
-              onClick={toggleTheme}
-            >
-              {dark ? "روشن" : "تیره"}
-            </button>
+             <button
+               className="theme-toggle"
+               type="button"
+               aria-pressed={dark}
+               aria-label={
+                       dark
+               ? t("header.theme.light")
+               : t("header.theme.dark")
+                }
+                 onClick={toggleTheme}
+                >
+               {dark
+                  ? t("header.theme.light")
+                  : t("header.theme.dark")}
+             </button>
 
             <button
               className="menu-btn"

@@ -1,10 +1,18 @@
 {
   "header": {
-    "home": "Home",
-    "team": "Team Members",
-    "projects": "Projects",
-    "blog": "Blog"
-  },
+  "home": "Home",
+  "team": "Team",
+  "projects": "Projects",
+  "blog": "Blog",
+  "theme": {
+    "light": "Light",
+    "dark": "Dark"
+  }
+},
+   "theme": {
+  "light": "Light",
+  "dark": "Dark"
+},
   "home": {
     "title": "We are Pixelista",
     "description": "We are a creative team of designers and developers turning our ideas into exciting projects.",
@@ -366,7 +374,19 @@
       "lessonsLearned": "Practicing component-based development, state management, routing, code organization, and project deployment."
     }
   }
+},
+   "commandPalette": {
+   "trigger": "Quick Access",
+   "title": "Quick Access",
+   "search": "Search",
+    "placeholder": "What are you looking for?",
+    "noResults": "No results found",
+    "close": "Close"
+},
+   "categories": {
+    "page": "Page",
+    "project": "Project",
+   "member": "Team Member"
 }
-
 
 }
