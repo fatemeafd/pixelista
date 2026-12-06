@@ -170,7 +170,7 @@ export const projects: Project[] = [
       "GitHub Actions",
       "GitHub Pages",
     ],
-    tags: ["Frontend", "E-commerce"],
+    tags: ["JavaScript", "React", "Vite", "TypeScript", "Docker", "Zustand", "Vercel", "GitHub Actions"],
     lessonsLearned:
       "یادگیری طراحی واکنش‌گرا برای موبایل، تبلت و دسکتاپ. ساخت کامپوننت‌های قابل استفاده مجدد در React و نمایش پویای محصولات با map. مدیریت وضعیت با useState، انتقال داده با Props و مدیریت تعاملات کاربر.",
     members: ["kimia"],
