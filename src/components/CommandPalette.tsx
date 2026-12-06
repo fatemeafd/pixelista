@@ -1,10 +1,12 @@
 import type { KeyboardEvent, MouseEvent } from "react";
+import { useTranslation } from "react-i18next";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { searchCommands } from "../utils/commandItems";
 import "./CommandPalette.css";
 
 function CommandPalette() {
+  const { t } = useTranslation();
   const [query, setQuery] = useState("");
   const [isOpen, setIsOpen] = useState(false);
   const dialogRef = useRef<HTMLDialogElement>(null);
@@ -72,7 +74,7 @@ function CommandPalette() {
         aria-controls="command-palette-dialog"
         aria-keyshortcuts="Meta+K Control+K"
       >
-        جستجوی سریع
+        {t("commandPalette.trigger")}
       </button>
       <kbd dir="ltr" className="command-palette__shortcut" aria-hidden="true">
         <span className="command-palette__mac-symbol">⌘</span>K / Ctrl+K
@@ -81,19 +83,19 @@ function CommandPalette() {
         ref={dialogRef}
         id="command-palette-dialog"
         className="command-palette"
-        aria-label="جستجوی سریع"
+        aria-label={t("commandPalette.title")}
         onKeyDown={handleKeys}
         onClick={handleBackdrop}
         onClose={() => setIsOpen(false)}
       >
         <div className="command-palette__content">
-          <h2>جستجوی سریع</h2>
+           <h2>{t("commandPalette.title")}</h2>
           <input
             ref={inputRef}
             type="search"
             dir="auto"
-            aria-label="جستجو"
-            placeholder="جستجوی پروژه‌ها، اعضا و صفحات…"
+            aria-label={t("commandPalette.search")}
+             placeholder={t("commandPalette.placeholder")}
             value={query}
             onChange={(event) => setQuery(event.target.value)}
             onKeyDown={(event) => {
@@ -113,7 +115,9 @@ function CommandPalette() {
                 <small>{item.category}</small>
               </button>
             ))}
-            {!results.length && <p role="status">نتیجه‌ای یافت نشد.</p>}
+             {!results.length && (
+              <p role="status">{t("commandPalette.noResults")}</p>
+             )}
           </div>
           <div className="command-palette__close">
             <button
@@ -121,7 +125,7 @@ function CommandPalette() {
               onClick={() => dialogRef.current?.close()}
               aria-keyshortcuts="Escape"
             >
-              بستن
+              {t("commandPalette.close")}
             </button>
             <kbd
               dir="ltr"

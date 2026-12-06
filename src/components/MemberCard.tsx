@@ -38,10 +38,18 @@ function MemberCard({ member }: MemberCardProps) {
           alt={member.name}
           loading="lazy"
         />
-        <h2>{member.name}</h2>
+        <h2>
+         {t(`members.${member.slug}.name`, {
+          defaultValue: member.name,
+          })}
+        </h2>
       </Link>
 
-      <p className="member-role">{member.role}</p>
+    <p className="member-role">
+       {t(`members.${member.slug}.role`, {
+        defaultValue: member.role,
+        })}
+    </p> 
 
       <ul className="member-skills">
         {visibleSkills.map((skill) => (

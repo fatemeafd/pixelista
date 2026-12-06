@@ -35,9 +35,17 @@ const featuredProjects = projects.filter((project) => Boolean(project.image));
                 <img src={member.image} alt={member.name} loading="lazy" />
               ) : null}
               <div className="info">
-                <div className="name">{member.name}</div>
+                <div className="name">
+                  {t(`members.${member.slug}.name`, {
+                  defaultValue: member.name,
+                   })}
+                  </div>
                 {member.role ? (
-                  <div className="title">{member.role}</div>
+                  <div className="title">
+                    {t(`members.${member.slug}.role`, {
+                     defaultValue: member.role,
+                    })}
+                  </div>
                 ) : null}
               </div>
             </Link>

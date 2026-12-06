@@ -67,5 +67,41 @@
   "notFoundText": "این نوشته وجود ندارد یا آدرسش اشتباه است.",
   "backToBlog": "بازگشت به وبلاگ",
   "backToHome": "بازگشت به خانه"
+},
+"projectDetails": {
+  "notFoundTitle": "پروژه پیدا نشد",
+  "notFoundText": "این پروژه وجود ندارد یا شناسه‌اش اشتباه است.",
+  "backToProjects": "بازگشت به پروژه‌ها",
+  "backToHome": "بازگشت به خانه",
+  "problem": "مسئله",
+  "solution": "راه‌حل",
+  "tools": "ابزارها و تکنولوژی‌ها",
+  "lessonsLearned": "آموخته‌ها",
+  "developers": "توسعه‌دهندگان",
+  "viewWebsite": "مشاهده وب‌سایت"
+},
+"notFound": {
+  "title": "این صفحه پیدا نشد",
+  "text": "آدرس اشتباه است یا این عضو، پروژه یا نوشته وجود ندارد.",
+  "backToHome": "بازگشت به خانه",
+  "team": "اعضای تیم"
+},
+"projects": {
+  "title": "پروژه‌ها",
+  "description": "با پروژه‌ها و نمونه‌کارهای اعضای تیم Pixelista آشنا شوید.",
+  "count": "{{results}} پروژه از {{total}} پروژه",
+  "emptyTitle": "پروژه‌ای یافت نشد",
+  "emptyDescription": "عبارت جستجو یا فیلترها را تغییر دهید."
+},
+"team": {
+  "title": "اعضای تیم"
+},
+"commandPalette": {
+  "trigger": "جستجوی سریع",
+  "title": "جستجوی سریع",
+  "placeholder": "جستجوی پروژه‌ها، اعضا و صفحات…",
+  "search": "جستجو",
+  "noResults": "نتیجه‌ای یافت نشد.",
+  "close": "بستن"
 }
 }

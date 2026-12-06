@@ -32,9 +32,24 @@ function ProjectCard({ project }: ProjectCardProps) {
         />
       )}
 
-      <h2 title={project.title}>{project.title}</h2>
-      <p className="project-card__description" title={project.description}>
-        {project.description}
+       <h2
+          title={t(`projects.items.${project.id}.title`, {
+         defaultValue: project.title,
+          })}
+        >
+         {t(`projects.items.${project.id}.title`, {
+         defaultValue: project.title,
+         })}
+     </h2>
+      <p
+        className="project-card__description"
+        title={t(`projects.items.${project.id}.description`, {
+        defaultValue: project.description,
+        })}
+       >
+        {t(`projects.items.${project.id}.description`, {
+         defaultValue: project.description,
+        })}
       </p>
 
       <ul
@@ -65,7 +80,9 @@ function ProjectCard({ project }: ProjectCardProps) {
                 to={`/team/${member.slug}`}
                 onClick={(event) => event.stopPropagation()}
               >
-                {member.name}
+                {t(`members.${member.slug}.name`, {
+                     defaultValue: member.name,
+                })}
               </Link>
             </span>
           ))}

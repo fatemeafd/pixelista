@@ -205,5 +205,101 @@
   "backToHome": "Back to Home",
   "otherPosts": "Other Posts",
   "readingTime": "About {{count}} min read"
+},
+"projectDetails": {
+  "notFoundTitle": "Project not found",
+  "notFoundText": "This project does not exist or the ID is incorrect.",
+  "backToProjects": "Back to Projects",
+  "backToHome": "Back to Home",
+  "problem": "Problem",
+  "solution": "Solution",
+  "tools": "Tools and Technologies",
+  "lessonsLearned": "Lessons Learned",
+  "developers": "Developers",
+  "viewWebsite": "Visit Website"
+},
+"notFound": {
+  "title": "Page not found",
+  "text": "The address is incorrect, or this member, project, or post does not exist.",
+  "backToHome": "Back to Home",
+  "team": "Team Members"
+},
+
+"projects": {
+  "title": "Projects",
+  "description": "Explore the projects and portfolios created by Pixelista team members.",
+  "count": "{{results}} of {{total}} projects",
+  "emptyTitle": "No projects found",
+  "emptyDescription": "Try changing your search term or filters.",
+   
+"items": {
+  "pixelista": {
+    "title": "Pixelista",
+    "description": "A team website showcasing members, resumes, projects, and technical articles.",
+    "problem": "The need for a unified platform to showcase team members' skills and portfolios.",
+    "solution": "Developing a responsive website with component-based architecture, dynamic routing, and project search and filtering features.",
+    "lessonsLearned": "Collaborative development, Git branch management, reusable component design, URL-based state management, and software testing."
+  },
+  "clean-code": {
+    "title": "Clean Market Online Store",
+    "description": "An online grocery store focused on clean code, readable architecture, and a smooth shopping experience.",
+    "problem": "The need to build an online supermarket with a simple user interface and maintainable, scalable code following Clean Code principles.",
+    "solution": "Building the store with React and TypeScript, TanStack Router for routing, Context and useReducer for cart management, Zustand for theme and search state, multi-stage Docker containerization with Nginx, and automated deployment to Vercel through GitHub Actions.",
+    "lessonsLearned": "Meaningful naming, separation of concerns, shopping cart state management, static build containerization, and setting up a CI/CD pipeline for repeatable deployment."
+  },
+  "digikala-website": {
+    "title": "Digikala Website Redesign",
+    "description": "A recreation of the Digikala homepage frontend using HTML and CSS as a Web Design I final project.",
+    "problem": "The need to practice semantic HTML, CSS layouts, responsive design, and building a multi-section landing page based on a real website.",
+    "solution": "Implementing an RTL homepage with sections such as a header, stories, slider, special offers, categories, product carousel, magazine, and footer, along with a separate login page and Swiper carousels.",
+    "lessonsLearned": "Structuring large pages with semantic HTML, organizing modular CSS with @import, using Flexbox and positioning, creating RTL layouts for Persian content, and integrating a slider library."
+  },
+  "responsive-site": {
+    "title": "Responsive Website",
+    "description": "A multi-page digital agency marketing website inspired by Finsweet, developed as a Web Design II final project.",
+    "problem": "The need to practice mobile-first design, modern layouts, and component-based styling with Tailwind CSS in a multi-page website.",
+    "solution": "Building Home, About, Features, Pricing, FAQ, Blog, Contact, and Privacy pages using Tailwind CSS v4, Flowbite components, Swiper sliders, Vite, and automated deployment to GitHub Pages.",
+    "lessonsLearned": "Creating responsive layouts with Tailwind utility classes, mobile-first design and breakpoints, multi-page project structure with Vite, reusable navigation and footer components, interactive components, and static deployment."
+  },
+  "Dastresi-website-JS-project": {
+    "title": "Dastrasi Online Store",
+    "description": "A Persian RTL e-commerce homepage inspired by Dastrasi, developed as a Web Design III final project using JavaScript.",
+    "problem": "The need to practice dynamic user interfaces, data-driven navigation, and interactive sliders using Vanilla JavaScript.",
+    "solution": "Building an e-commerce homepage with a multi-level menu generated from JSON, Swiper sliders, a daily offer countdown timer, Tailwind CSS v4, Vite, and automated deployment to GitHub Pages.",
+    "lessonsLearned": "Building interactive UIs with Vanilla JavaScript and ES modules, dynamically rendering HTML from JSON, integrating Swiper with RTL layouts, organizing projects with Vite, combining Tailwind with custom classes, and handling DOM events."
+  },
+  "tracer-bullet": {
+    "title": "Orange Online Store",
+    "description": "An online grocery store with product browsing and shopping cart management.",
+    "problem": "The need to design an online store with a user-friendly interface and effective shopping state management.",
+    "solution": "Building the store with React, routing, shopping cart state management, API integration, and deployment using Docker and Vercel.",
+    "lessonsLearned": "State management, advanced routing, API communication, incremental development, containerization, and automated deployment."
+  },
+  "Freshio": {
+    "title": "Freshio Online Store",
+    "description": "A responsive online grocery store with product categories and shopping cart management.",
+    "problem": "The need for a responsive store that works well on mobile, tablet, and desktop screens; easier product discovery across multiple categories; a functional cart; and clear product information.",
+    "solution": "Designing a responsive interface for different screen sizes, organizing products into categories, implementing an interactive cart for adding, removing, and updating quantities, and creating dedicated product cards with a simple, user-friendly shopping experience.",
+    "lessonsLearned": "Responsive design for mobile, tablet, and desktop; reusable React components; dynamic product rendering with map; state management with useState; passing data through props; and handling user interactions."
+  },
+  "least-surprise": {
+    "title": "Least Surprise Online Store",
+    "description": "A Persian RTL grocery store focused on a simple and smooth shopping experience.",
+    "problem": "The need to build a practical online store where users can browse products and manage their shopping carts.",
+    "solution": "Developing the store with React and TypeScript, implementing multiple pages and routes, managing shopping cart state, and designing a responsive user interface.",
+    "lessonsLearned": "Practicing component-based development, state management, routing, code organization, and project deployment."
+  }
+}
+},
+"team": {
+  "title": "Team Members"
+},
+"commandPalette": {
+  "trigger": "Quick Search",
+  "title": "Quick Search",
+  "placeholder": "Search projects, members, and pages…",
+  "search": "Search",
+  "noResults": "No results found.",
+  "close": "Close"
 }
 }
