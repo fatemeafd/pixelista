@@ -184,13 +184,12 @@ export const members: Member[] = [
   {
     slug: "vania",
     name: "وانیا قربانی",
-    role: "کارشناس سئو و طراح وب | مهندس داده‌محور ",
+    role: " کارشناس سئو و طراح وب ",
     skills: [
       "React",
       "CSS",
       "JS",
       "TS",
-      "SQL Server",
       "Git",
       "Photoshop",
       "XD",
@@ -212,7 +211,7 @@ export const members: Member[] = [
     education: [
       "B.Sc. in Industrial Engineering · Islamic Azad University, Science and Research Branch (2022–2026)",
       "Front-end Bootcamp · MCI (2026)",
-      "UI/UX · MCI (2026)",
+      "UI/UX · Tehran Technical Complex (2026)",
       "Google Analytics And SearchConsole . Tehran Technical Complex (2023)",
       "Jira · Ulink (2026)",
       "Project Management  · Tehran Technical Complex (2024)",
@@ -238,6 +237,11 @@ export const members: Member[] = [
         slug: "what-we-learned",
         title: "در مسیر ساخت Pixelista چه چیزهایی یاد گرفتیم؟",
         date: "۱۱ آذر ۱۴۰۵",
+      },
+      {
+        slug: "css-print-styles",
+        title: "چطور با CSS یک صفحه وب را برای چاپ آماده کنیم؟",
+        date: "۱۵ آذر ۱۴۰۵",
       },
     ],
   },

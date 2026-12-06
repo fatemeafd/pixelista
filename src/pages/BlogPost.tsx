@@ -3,6 +3,7 @@ import { members } from "../data/members";
 import { posts } from "../data/posts";
 import NotFound from "./NotFound";
 import "./BlogPost.css";
+import { parseBlogContent } from "../utils/parseBlogContent";
 
 function BlogPost() {
   const { slug } = useParams();
@@ -60,19 +61,27 @@ function BlogPost() {
         </div>
 
         <div className="blog-post-content">
-          {post.content
-            .trim()
-            .split(/\n\s*\n/)
-            .filter((block) => block.trim())
-            .map((block, index) => {
-              const text = block.trim();
+          {parseBlogContent(post.content).map((block, index) => {
+            if (block.type === "heading") {
+              return <h2 key={index}>{block.content}</h2>;
+            }
 
-              if (text.startsWith("## ")) {
-                return <h2 key={index}>{text.slice(3)}</h2>;
-              }
+            if (block.type === "code") {
+              return (
+                <pre
+                  key={index}
+                  className="blog-post-code"
+                  dir="ltr"
+                  tabIndex={0}
+                  aria-label="نمونه کد"
+                >
+                  <code>{block.content}</code>
+                </pre>
+              );
+            }
 
-              return <p key={index}>{text}</p>;
-            })}
+            return <p key={index}>{block.content}</p>;
+          })}
         </div>
       </article>
 

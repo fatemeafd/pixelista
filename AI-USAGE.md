@@ -56,3 +56,7 @@ AI use is allowed in this project if it is recorded in this file.
 | 2026-12-05 | Cursor | Add PRs #29–#31 to the README pull request table | Matched title, author, and URL to the GitHub PRs |
 | 2026-12-06 | ChatGPT | Improve member skills popup keyboard/touch accessibility and responsive positioning | Verified keyboard, touch, hover, Escape dismissal, mobile widths, and both themes; lint, build, and 40 tests passed |
 | 2026-12-06 | ChatGPT | Remove duplicate React skill and correct skill name typos | Checked member cards and confirmed duplicate-key console error was resolved |
+| 2026-12-05 | ChatGPT | Add print-friendly styles for member profile pages using `@media print` and `@page`; hide unnecessary UI elements and improve spacing and layout | Tested print preview and checked page layout and spacing |
+| 2026-12-06 | ChatGPT (Elena) | Resolve merge conflicts in AI-USAGE.md and members.ts while integrating main into Vania's branch | Compared staged changes against origin/main and verified all team contributions were preserved |
+| 2026-12-06 | ChatGPT (Elena) | Identify and fix missing article reference on Vania's profile | Verified both articles appear on the member profile |
+| 2026-12-06 | ChatGPT (Elena) | Implement fenced code-block parsing and LTR rendering with responsive and accessible styling | Added 8 parser unit tests; verified both themes, mobile layout, and existing articles; lint, build, and all 48 tests passed |

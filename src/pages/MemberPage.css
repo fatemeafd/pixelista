@@ -45,6 +45,19 @@
   color: var(--surface);
 }
 
+.member-page__print {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  font: inherit;
+  border: none;
+  cursor: pointer;
+}
+
+.member-page__print:hover {
+  background: var(--color-brown-dark);
+  color: var(--surface);
+}
+
 .member-page__links {
   display: flex;
   align-items: center;
@@ -249,5 +262,90 @@
 @media (min-width: 769px) and (max-width: 980px) {
   .member-page__project-list {
     grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+/* Print styles */
+@page {
+  size: A4;
+  margin: 18mm;
+}
+
+@media print {
+  body {
+    background: white;
+    color: black;
+    font-size: 11pt;
+  }
+
+  .header,
+  .footer,
+  .member-page__resume,
+  .member-page__links,
+  .member-page__avatar,
+  .toast {
+    display: none !important;
+  }
+
+  .member-page {
+    display: block;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    background: white;
+  }
+
+  .member-sidebar {
+    align-items: flex-start;
+    margin-bottom: 1.5rem;
+    text-align: right;
+  }
+
+  .member-page h1,
+  .member-content section h2 {
+    color: black;
+  }
+
+  .member-content {
+    gap: 1.25rem;
+  }
+
+  .member-content section {
+    margin-bottom: 0.5rem;
+    break-inside: avoid;
+  }
+
+  .member-page__skills li,
+  .member-page__education li,
+  .member-page__project-card,
+  .member-page__post-card {
+    color: black;
+    background: white;
+    break-inside: avoid;
+  }
+
+  .member-page__project-list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+  }
+
+  .member-page__project-card {
+    box-shadow: none;
+    border: 1px solid #ccc;
+  }
+
+  .member-page__project-card h3,
+  .member-page__project-card p,
+  .member-page__post-card a,
+  .member-page__post-date {
+    color: black;
+  }
+
+  a {
+    text-decoration: none;
   }
 }
