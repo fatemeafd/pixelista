@@ -1,0 +1,209 @@
+{
+  "header": {
+    "home": "Home",
+    "team": "Team Members",
+    "projects": "Projects",
+    "blog": "Blog"
+  },
+  "home": {
+    "title": "We are Pixelista",
+    "description": "We are a creative team of designers and developers turning our ideas into exciting projects.",
+    "teamTitle": "Our Team",
+    "projectsTitle": "Featured Projects",
+    "allProjects": "All Projects"
+  },
+  "memberPage": {
+  "resume": "Download Resume (PDF)",
+  "copyEmail": "Copy email",
+  "emailMissing": "No email available",
+  "emailCopied": "Email copied",
+  "about": "About Me",
+  "skills": "Skills",
+  "education": "Education & Experience",
+  "projects": "Projects",
+  "noProjects": "No projects have been added yet.",
+  "posts": "Posts",
+  "noPosts": "No posts have been added yet.",
+  "notFoundTitle": "Member not found",
+  "notFoundText": "This member does not exist or the URL is incorrect.",
+  "team": "Team Members",
+  "home": "Back to Home"
+},
+"footer": {
+  "description": "We are a creative team of designers and developers.",
+  "quickLinks": "Quick Links",
+  "home": "Home",
+  "team": "Team",
+  "projects": "Projects",
+  "blog": "Blog",
+  "followUs": "Follow Us",
+  "fullTeam": "Meet the Team"
+},
+"projectCard": {
+  "tags": "Tags",
+  "members": "Members:",
+  "viewDetails": "View details",
+  "viewProjectDetails": "View project details"
+},
+"projectFilters": {
+  "sectionLabel": "Project filters",
+  "search": "Search",
+  "searchPlaceholder": "Project name, team member, or technology…",
+  "member": "Team member",
+  "allMembers": "All members",
+  "invalidMember": "Invalid member:",
+  "tag": "Tag",
+  "allTags": "All tags",
+  "invalidTag": "Invalid tag:",
+  "clear": "Clear filters"
+},
+
+"members": {
+  "fateme": {
+    "name": "Fatemeh Ahmadi-Fard",
+    "role": "Software Test Engineer",
+    "bio": "A software test engineer experienced in test automation and performance testing, with a focus on improving product quality and system reliability. Proficient in Playwright, k6, JavaScript, TypeScript, and React, with experience in manual and API testing. Analytical, responsible, and collaborative, with leadership skills and a strong interest in continuously developing software engineering expertise.",
+    "education": [
+      "CS50x · Harvard University (2023)",
+      "Introduction to Algorithms and Programming · MFT, Tehran Institute of Technology (2023)",
+      "SQL Fundamentals · Snapp! Market",
+      "HTML & CSS (Web Design I) · MFT, Tehran Institute of Technology (2025)",
+      "Responsive Design & Bootstrap (Web Design II) · MFT, Tehran Institute of Technology (2025–2026)",
+      "JavaScript (Web Design III) · MFT, Tehran Institute of Technology (2026)",
+      "Git & GitHub · MCI Academy (2026)",
+      "Front-end Bootcamp · MCI (2026)"
+    ],
+    "projects": {
+      "clean-market": {
+        "title": "Tamiz Market",
+        "summary": "An online grocery store developed with a focus on Clean Code."
+      },
+      "digikala-website": {
+        "title": "Digikala",
+        "summary": "A redesign of the Digikala homepage front end using HTML and CSS."
+      },
+      "responsive-site": {
+        "title": "Responsive Website",
+        "summary": "A multi-page website built with Tailwind CSS as the final Web Design II project."
+      },
+      "Dastresi-website-JS-project": {
+        "title": "Dastresi",
+        "summary": "An RTL online store built with Vanilla JavaScript as the final Web Design III project."
+      },
+      "pixelista": {
+        "title": "Pixelista",
+        "summary": "A team website introducing its members, projects, and articles."
+      }
+    },
+    "posts": {
+      "why-react-router": {
+        "title": "Why Did We Choose React Router for Pixelista?"
+      },
+      "project-card-click": {
+        "title": "Should We Use CSS or React to Make an Entire Card Clickable?"
+      },
+      "nginx-not-node": {
+        "title": "Why Did We Use Nginx Instead of Node for the Final Image?"
+      },
+      "lighthouse-performance": {
+        "title": "How Did We Improve Website Performance for Lighthouse?"
+      }
+    }
+  },
+  "elena": {
+    "name": "Elena Momeni",
+    "role": "Junior Front-end Developer",
+    "bio": "I am a Computer Engineering graduate with a passion for web design and development. During the MCI Front-end Bootcamp, I gained hands-on experience with React, JavaScript, TypeScript, and developing individual and team projects. I enjoy learning new skills, working on creative projects, and combining art with technology. I am continuously improving my technical skills and developing professionally.",
+    "education": [
+      "B.Sc. in Computer Engineering · Islamic Azad University, Central Tehran Branch (2022–2026)",
+      "Front-end Bootcamp · MCI (2026)"
+    ],
+    "projects": {
+      "tracer-bullet": {
+        "title": "Portaghal",
+        "summary": "An online supermarket built with React, featuring shopping cart management."
+      },
+      "pixelista": {
+        "title": "Pixelista",
+        "summary": "A team website introducing its members, projects, and articles."
+      }
+    },
+    "posts": {
+      "page-reload-404": {
+        "title": "404 Error on Page Refresh: Causes and Solutions"
+      },
+      "search-filters-url-state": {
+        "title": "How Did We Synchronize Search and Filter State with the URL?"
+      },
+      "persian-search-normalize": {
+        "title": "Why Did We Normalize Persian Text Before Searching?"
+      }
+    }
+  },
+  "kimia": {
+    "name": "Kimia Rakei",
+    "role": "Junior Front-end Developer",
+    "bio": "I hold a Bachelor's degree in Computer Engineering, specializing in Software Engineering, and I am currently pursuing a Master's degree in Information Technology Engineering, with a focus on E-Commerce. I am passionate about front-end development and continuously improving my skills in React, JavaScript, TypeScript, HTML, and CSS. Through the MCI Front-end Bootcamp, I gained hands-on experience working on real-world projects. I am particularly interested in the intersection of web development and e-commerce, and in creating responsive, user-friendly websites and web applications that deliver seamless digital experiences.",
+    "education": [
+      "B.Sc. in Computer Engineering – Software · Yadegar-e-Imam Khomeini University (2021–2025)",
+      "M.Sc. in Information Technology Engineering – E-Commerce · Islamic Azad University, Central Tehran Branch (2025–Present)"
+    ],
+    "projects": {
+      "Freshio": {
+        "title": "Freshio",
+        "summary": "An online supermarket built with React, featuring shopping cart management."
+      },
+      "pixelista": {
+        "title": "Pixelista",
+        "summary": "A team website introducing its members, projects, and articles."
+      }
+    },
+    "posts": {
+      "team-work-distribution": {
+        "title": "How Did We Divide the Work Among Our Team?"
+      }
+    }
+  },
+  "vania": {
+    "name": "Vania Ghorbani",
+    "role": "SEO Specialist & Web Designer | Data-Driven Engineer",
+    "bio": "A specialist in developing and implementing WordPress websites using custom code and Elementor, following technical and content SEO standards. With a background in Industrial Engineering, I analyze performance data and user behavior, optimizing website structures and processes through Conversion Rate Optimization (CRO) to turn organic traffic and user engagement into measurable business results.",
+    "education": [
+      "B.Sc. in Industrial Engineering · Islamic Azad University, Science and Research Branch (2022–2026)",
+      "Front-end Bootcamp · MCI (2026)",
+      "UI/UX · MCI (2026)",
+      "Google Analytics and Search Console · Tehran Technical Complex (2023)",
+      "Jira · Ulink (2026)",
+      "Project Management · Tehran Technical Complex (2024)",
+      "WordPress Website Design · Faradars, Tehran Technical Complex, and Maktabkhooneh"
+    ],
+    "projects": {
+      "least-surprise": {
+        "title": "Least Surprise",
+        "summary": "An online supermarket built with React, featuring shopping cart management."
+      },
+      "pixelista": {
+        "title": "Pixelista",
+        "summary": "A team website introducing its members, projects, and articles."
+      }
+    },
+    "posts": {
+      "what-we-learned": {
+        "title": "What Did We Learn While Building Pixelista?"
+      }
+    }
+  }
+},
+"blog": {
+  "title": "Pixelista Blog",
+  "description": "Articles and experiences from the Pixelista team members"
+},
+"blogPost": {
+  "notFoundTitle": "Article not found",
+  "notFoundText": "This post does not exist or the URL is incorrect.",
+  "backToBlog": "Back to Blog",
+  "backToHome": "Back to Home",
+  "otherPosts": "Other Posts",
+  "readingTime": "About {{count}} min read"
+}
+}

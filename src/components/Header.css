@@ -218,3 +218,19 @@
     font-size: 1.3rem;
   }
 }
+
+.language-toggle {
+  padding: 8px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.language-toggle:hover {
+  background: var(--surface);
+}

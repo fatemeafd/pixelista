@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 import ProjectCard from "../components/ProjectCard";
 import { members } from "../data/members";
 import { projects } from "../data/projects";
@@ -6,16 +7,15 @@ import "./Home.css";
 
 const featuredProjects = projects.filter((project) => Boolean(project.image));
 
-function Home() {
+  function Home() {
+  const { t } = useTranslation();
+
   return (
     <main className="home-page">
       <section className="hero">
         <div className="hero-content">
-          <h1>ما Pixelista هستیم</h1>
-          <p>
-            ما یک تیم خلاق از طرحان و توسعه دهندگان هستیم که ایده های خود را با
-            پروژه های جذاب تبدیل می کنیم
-          </p>
+        <h1>{t("home.title")}</h1>
+          <p>{t("home.description")}</p>
         </div>
         <div className="hero-image">
           <img src="/members/pixelista.webp" alt="Pixelista Team" />
@@ -23,7 +23,7 @@ function Home() {
       </section>
 
       <section className="team-section">
-        <h2 className="home-section__title">اعضای تیم</h2>
+        <h2 className="home-section__title">{t("home.teamTitle")}</h2>
         <div className="team-container">
           {members.map((member) => (
             <Link
@@ -46,7 +46,7 @@ function Home() {
       </section>
 
       <section className="projects">
-        <h2 className="home-section__title">پروژه‌های منتخب</h2>
+        <h2 className="home-section__title">{t("home.projectsTitle")}</h2>
 
         <div className="projects-container">
           {featuredProjects.map((project) => (
@@ -54,8 +54,9 @@ function Home() {
           ))}
         </div>
 
+        
         <Link className="projects__all-link" to="/projects">
-          همه پروژه‌ها
+         {t("home.allProjects")}
         </Link>
       </section>
     </main>

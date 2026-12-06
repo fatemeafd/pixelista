@@ -1,24 +1,27 @@
 import { Link, useParams } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 import { members } from "../data/members";
 import { posts } from "../data/posts";
 import NotFound from "./NotFound";
 import "./BlogPost.css";
 
 function BlogPost() {
+  const { t } = useTranslation();
   const { slug } = useParams();
 
   const post = posts.find((item) => item.slug === slug);
 
   if (!post) {
+
     return (
-      <NotFound
-        title="مقاله پیدا نشد"
-        text="این نوشته وجود ندارد یا آدرسش اشتباه است."
-        backTo="/blog"
-        backLabel="بازگشت به وبلاگ"
-        secondaryTo="/"
-        secondaryLabel="بازگشت به خانه"
-      />
+     <NotFound
+      title={t("blogPost.notFoundTitle")}
+      text={t("blogPost.notFoundText")}
+      backTo="/blog"
+      backLabel={t("blogPost.backToBlog")}
+      secondaryTo="/"
+      secondaryLabel={t("blogPost.backToHome")}
+/>
     );
   }
 
@@ -31,10 +34,10 @@ function BlogPost() {
 
   return (
     <main className="blog-post-page">
-      <div className="blog-post-breadcrumb">
-        <Link to="/blog">وبلاگ</Link>
-        <span>›</span>
-        <span>{post.title}</span>
+       <div className="blog-post-breadcrumb">
+         <Link to="/blog">{t("blog.title")}</Link>
+         <span>›</span>
+         <span>{post.title}</span>
       </div>
 
       <article>
@@ -48,7 +51,9 @@ function BlogPost() {
           )}
 
           <span>{post.date}</span>
-          <span>حدود {readingTime} دقیقه مطالعه</span>
+           <span>
+            {t("blogPost.readingTime", { count: readingTime })}
+          </span>
         </div>
 
         <div className="blog-post-tags">
@@ -77,7 +82,7 @@ function BlogPost() {
       </article>
 
       <section className="other-posts">
-        <h2>نوشته‌های دیگر</h2>
+         <h2>{t("blogPost.otherPosts")}</h2>
 
         <div className="other-posts-list">
           {otherPosts.map((item) => {
@@ -94,9 +99,9 @@ function BlogPost() {
         </div>
       </section>
 
-      <Link to="/blog" className="back-to-blog">
-        بازگشت به وبلاگ
-      </Link>
+       <Link to="/blog" className="back-to-blog">
+          {t("blogPost.backToBlog")}
+       </Link>
     </main>
   );
 }

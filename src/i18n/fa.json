@@ -1,0 +1,71 @@
+
+{
+  "header": {
+    "home": "خانه",
+    "team": "اعضای تیم",
+    "projects": "پروژه‌ها",
+    "blog": "وبلاگ"
+  },
+  "home": {
+    "title": "ما Pixelista هستیم",
+    "description": "ما یک تیم خلاق از طراحان و توسعه‌دهندگان هستیم که ایده‌های خود را به پروژه‌های جذاب تبدیل می‌کنیم.",
+    "teamTitle": "اعضای تیم",
+    "projectsTitle": "پروژه‌های منتخب",
+    "allProjects": "همه پروژه‌ها"
+  } ,
+"memberPage": {
+  "resume": "دانلود رزومه (PDF)",
+  "copyEmail": "کپی ایمیل",
+  "emailMissing": "ایمیل ندارد",
+  "emailCopied": "ایمیل کپی شد",
+  "about": "درباره من",
+  "skills": "مهارت‌ها",
+  "education": "تحصیلات و سوابق",
+  "projects": "پروژه‌ها",
+  "noProjects": "هنوز پروژه‌ای ثبت نشده.",
+  "posts": "نوشته‌ها",
+  "noPosts": "هنوز نوشته‌ای ثبت نشده.",
+  "notFoundTitle": "عضو پیدا نشد",
+  "notFoundText": "این عضو وجود ندارد یا آدرسش اشتباه است.",
+  "team": "اعضای تیم",
+  "home": "بازگشت به خانه"
+},
+"footer": {
+  "description": "ما یک تیم خلاق از طراحان و توسعه‌دهندگان هستیم.",
+  "quickLinks": "دسترسی سریع",
+  "home": "خانه",
+  "team": "اعضا",
+  "projects": "پروژه‌ها",
+  "blog": "وبلاگ",
+  "followUs": "ما را دنبال کنید",
+  "fullTeam": "تیم کامل"
+},
+"projectCard": {
+  "tags": "برچسب‌ها",
+  "members": "اعضا:",
+  "viewDetails": "مشاهده جزئیات",
+  "viewProjectDetails": "مشاهده جزئیات"
+},
+"projectFilters": {
+  "sectionLabel": "فیلتر پروژه‌ها",
+  "search": "جستجو",
+  "searchPlaceholder": "نام پروژه، عضو تیم یا تکنولوژی…",
+  "member": "عضو تیم",
+  "allMembers": "همه اعضا",
+  "invalidMember": "عضو نامعتبر:",
+  "tag": "برچسب",
+  "allTags": "همه برچسب‌ها",
+  "invalidTag": "برچسب نامعتبر:",
+  "clear": "پاک کردن فیلترها"
+},
+"blog": {
+  "title": "وبلاگ پیکسلستا",
+  "description": "مقالات و تجربه‌های اعضای تیم پیکسلستا"
+},
+"blogPost": {
+  "notFoundTitle": "مقاله پیدا نشد",
+  "notFoundText": "این نوشته وجود ندارد یا آدرسش اشتباه است.",
+  "backToBlog": "بازگشت به وبلاگ",
+  "backToHome": "بازگشت به خانه"
+}
+}

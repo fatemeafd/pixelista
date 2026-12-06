@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 import type { Member } from "../types/member";
 import "./MemberCard.css";
@@ -12,18 +13,19 @@ const MAX_VISIBLE_SKILLS = 6;
 
 function MemberCard({ member }: MemberCardProps) {
   const [emailMessage, setEmailMessage] = useState("");
+  const { t } = useTranslation();
   const visibleSkills = member.skills.slice(0, MAX_VISIBLE_SKILLS);
   const hiddenSkills = member.skills.slice(MAX_VISIBLE_SKILLS);
 
   async function copyEmail() {
     if (!member.email) {
-      setEmailMessage("ایمیل ندارد");
+      setEmailMessage(t("memberPage.emailMissing"));
       setTimeout(() => setEmailMessage(""), 2000);
       return;
     }
 
     await navigator.clipboard.writeText(member.email);
-    setEmailMessage("ایمیل کپی شد");
+    setEmailMessage(t("memberPage.emailCopied"));
     setTimeout(() => setEmailMessage(""), 2000);
   }
 
@@ -64,11 +66,15 @@ function MemberCard({ member }: MemberCardProps) {
       </ul>
 
       <Link className="member-link" to={`/team/${member.slug}`}>
-        رزومه
+       {t("memberPage.resume")}
       </Link>
 
       <p className="member-card__links">
-        <button type="button" onClick={copyEmail} aria-label="کپی ایمیل">
+        <button
+        type="button"
+        onClick={copyEmail}
+        aria-label={t("memberPage.copyEmail")}
+        >
           <img src="/svg/email.svg" alt="" width="28" height="28" />
         </button>
         <a

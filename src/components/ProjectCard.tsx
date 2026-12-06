@@ -1,4 +1,5 @@
 import { Link, useLocation, useNavigate } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 import { members } from "../data/members";
 import type { Project } from "../types/project";
 import "./ProjectCard.css";
@@ -10,6 +11,7 @@ type ProjectCardProps = {
 const MAX_VISIBLE_TAGS = 2;
 
 function ProjectCard({ project }: ProjectCardProps) {
+  const { t } = useTranslation();
   const builders = members.filter((member) =>
     project.members.includes(member.slug),
   );
@@ -35,7 +37,10 @@ function ProjectCard({ project }: ProjectCardProps) {
         {project.description}
       </p>
 
-      <ul className="project-card__tags" aria-label="برچسب‌ها">
+      <ul
+        className="project-card__tags"
+        aria-label={t("projectCard.tags")}
+      >
         {visibleTags.map((tag) => (
           <li key={tag}>{tag}</li>
         ))}
@@ -49,10 +54,10 @@ function ProjectCard({ project }: ProjectCardProps) {
         )}
       </ul>
 
-      {builders.length > 0 && (
-        <p className="project-card__members">
-          اعضا:{" "}
-          {builders.map((member, index) => (
+            {builders.length > 0 && (
+            <p className="project-card__members">
+            {t("projectCard.members")}{" "}
+            {builders.map((member, index) => (
             <span key={member.slug}>
               {index > 0 && "، "}
               <Link
@@ -70,10 +75,10 @@ function ProjectCard({ project }: ProjectCardProps) {
       <Link
         className="project-card__link"
         to={detailsPath}
-        aria-label={`مشاهده جزئیات ${project.title}`}
+        aria-label={`${t("projectCard.viewProjectDetails")} ${project.title}`}
         onClick={(event) => event.stopPropagation()}
       >
-        مشاهده جزئیات
+        {t("projectCard.viewDetails")}
       </Link>
     </article>
   );
