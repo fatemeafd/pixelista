@@ -94,3 +94,10 @@ html[data-theme="dark"] img[src$="light.svg"],
 html[data-theme="dark"] img[src$="dark.svg"] {
   filter: invert(1);
 }
+
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+  }
+}
