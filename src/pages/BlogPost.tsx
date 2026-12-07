@@ -104,7 +104,7 @@ function BlogPost() {
                   className="blog-post-code"
                   dir="ltr"
                   tabIndex={0}
-                  aria-label="نمونه کد"
+                  aria-label={t("blogPost.codeExample")}
                 >
                   <code>{block.content}</code>
                 </pre>

@@ -46,7 +46,9 @@ function MemberPage() {
         <img
           className="member-page__avatar"
           src={member.image}
-          alt={member.name}
+          alt={t(`members.${member.slug}.name`, {
+            defaultValue: member.name,
+          })}
         />
         <h1>
           {t(`members.${member.slug}.name`, {
@@ -188,11 +190,15 @@ function MemberPage() {
               {member.posts.map((post) => (
                 <li key={post.slug} className="member-page__post-card">
                   <Link to={`/blog/${post.slug}`}>
-                    {t(`members.${member.slug}.posts.${post.slug}.title`, {
+                    {t(`blogPosts.${post.slug}.title`, {
                       defaultValue: post.title,
                     })}
                   </Link>
-                  <span className="member-page__post-date">{post.date}</span>
+                  <span className="member-page__post-date">
+                    {t(`blogPosts.${post.slug}.date`, {
+                      defaultValue: post.date,
+                    })}
+                  </span>
                 </li>
               ))}
             </ul>

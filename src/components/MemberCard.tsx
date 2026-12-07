@@ -39,21 +39,23 @@ function MemberCard({ member }: MemberCardProps) {
         <img
           className="member-avatar"
           src={member.image}
-          alt={member.name}
+          alt={t(`members.${member.slug}.name`, {
+            defaultValue: member.name,
+          })}
           loading="lazy"
         />
         <h2>
-         {t(`members.${member.slug}.name`, {
-          defaultValue: member.name,
+          {t(`members.${member.slug}.name`, {
+            defaultValue: member.name,
           })}
         </h2>
       </Link>
 
-    <p className="member-role">
-       {t(`members.${member.slug}.role`, {
-        defaultValue: member.role,
+      <p className="member-role">
+        {t(`members.${member.slug}.role`, {
+          defaultValue: member.role,
         })}
-    </p> 
+      </p>
 
       <ul className="member-skills">
         {visibleSkills.map((skill) => (
@@ -87,7 +89,9 @@ function MemberCard({ member }: MemberCardProps) {
               type="button"
               className="member-skills__trigger"
               dir="ltr"
-              aria-label={`نمایش ${hiddenSkills.length} مهارت دیگر`}
+              aria-label={t("memberPage.showMoreSkills", {
+                count: hiddenSkills.length,
+              })}
               aria-expanded={showSkills}
               aria-controls={skillsPopupId}
               onClick={() => setSkillsOpen(!skillsOpen)}
@@ -108,14 +112,14 @@ function MemberCard({ member }: MemberCardProps) {
       </ul>
 
       <Link className="member-link" to={`/team/${member.slug}`}>
-       {t("memberPage.resume")}
+        {t("memberPage.resume")}
       </Link>
 
       <p className="member-card__links">
         <button
-        type="button"
-        onClick={copyEmail}
-        aria-label={t("memberPage.copyEmail")}
+          type="button"
+          onClick={copyEmail}
+          aria-label={t("memberPage.copyEmail")}
         >
           <img src="/svg/email.svg" alt="" width="28" height="28" />
         </button>

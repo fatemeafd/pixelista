@@ -79,7 +79,7 @@ function Header() {
             <button
               className="menu-btn"
               type="button"
-              aria-label={open ? "بستن منو" : "باز کردن منو"}
+              aria-label={t(open ? "header.closeMenu" : "header.openMenu")}
               aria-expanded={open}
               aria-controls="main-nav"
               onClick={() => setOpen(!open)}
@@ -92,7 +92,7 @@ function Header() {
         <nav
           id="main-nav"
           className={open ? "nav nav--open" : "nav"}
-          aria-label="منوی اصلی"
+          aria-label={t("header.mainNavigation")}
         >
           <NavLink to="/" end onClick={closeMenu}>
             {t("header.home")}

@@ -10,7 +10,7 @@
   border-radius: 12px;
   text-align: start;
   min-width: 0;
-  overflow: hidden;
+  overflow: visible;
   cursor: pointer;
 }
 
@@ -37,8 +37,7 @@
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
-  text-align: right;
-  direction: rtl;
+  text-align: start;
   cursor: pointer;
   flex-shrink: 0;
 }
@@ -69,9 +68,10 @@
   margin: 0.5rem 0 0;
   padding: 0;
   list-style: none;
-  overflow: hidden;
+  overflow: visible;
   direction: ltr;
   flex-shrink: 0;
+  position: relative;
 }
 
 .project-card__tags li {
@@ -84,13 +84,52 @@
   white-space: nowrap;
 }
 
-.project-card__tags-more {
+.project-card__tags li.project-card__tags-more {
+  position: static;
   flex-shrink: 0;
   order: 1;
+  padding: 0;
+}
+
+
+.project-card__tags-trigger {
+  display: block;
+  padding: 0.2rem 0.65rem;
+  border: none;
+  border-radius: 999px;
   background: transparent;
-  color: var(--text-muted);
-  padding-inline: 0.2rem;
+  color: inherit;
+  font: inherit;
   cursor: pointer;
+}
+
+.project-card__tags-trigger:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 3px;
+}
+
+.project-card__tags-popup {
+  position: absolute;
+  top: calc(100% + 0.4rem);
+  left: 50%;
+  z-index: 30;
+  box-sizing: border-box;
+  width: max-content;
+  max-width: min(14rem, 100%);
+  padding: 0.35rem 0.6rem;
+  border-radius: 6px;
+  background: var(--color-forest);
+  color: var(--surface);
+  font-size: 0.75rem;
+  line-height: 1.5;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: center;
+  transform: translateX(-50%);
+}
+
+.project-card__tags-popup[hidden] {
+  display: none;
 }
 
 .project-card__members {

@@ -7,6 +7,16 @@ import "./CommandPalette.css";
 
 function CommandPalette() {
   const { t } = useTranslation();
+  const [query, setQuery] = useState("");
+  const [isOpen, setIsOpen] = useState(false);
+
+  const dialogRef = useRef<HTMLDialogElement>(null);
+  const inputRef = useRef<HTMLInputElement>(null);
+  const triggerRef = useRef<HTMLButtonElement>(null);
+  const previousFocusRef = useRef<HTMLElement | null>(null);
+
+  const navigate = useNavigate();
+  const results = searchCommands(query);
 
   function getCommandTitle(item: (typeof results)[number]) {
     if (item.id === "page-projects") {
@@ -48,16 +58,19 @@ function CommandPalette() {
     return t("commandPalette.categories.member");
   }
 
-  const [query, setQuery] = useState("");
-  const [isOpen, setIsOpen] = useState(false);
-  const dialogRef = useRef<HTMLDialogElement>(null);
-  const inputRef = useRef<HTMLInputElement>(null);
-  const navigate = useNavigate();
-  const results = searchCommands(query);
-
   const openPalette = useCallback(() => {
     const dialog = dialogRef.current;
     if (!dialog || dialog.open) return;
+
+    const activeElement = document.activeElement;
+
+    previousFocusRef.current =
+      activeElement instanceof HTMLElement &&
+      activeElement !== document.body &&
+      !dialog.contains(activeElement)
+        ? activeElement
+        : triggerRef.current;
+
     setQuery("");
     dialog.showModal();
     setIsOpen(true);
@@ -79,6 +92,25 @@ function CommandPalette() {
     return () => window.removeEventListener("keydown", handleShortcut);
   }, [openPalette]);
 
+  function handleClose() {
+    setIsOpen(false);
+
+    const previousFocus = previousFocusRef.current;
+    previousFocusRef.current = null;
+
+    requestAnimationFrame(() => {
+      if (dialogRef.current?.open) return;
+
+      if (previousFocus?.isConnected) {
+        previousFocus.focus();
+      }
+
+      if (document.activeElement !== previousFocus || !previousFocus) {
+        triggerRef.current?.focus();
+      }
+    });
+  }
+
   function selectCommand(path: string) {
     dialogRef.current?.close();
     navigate(path);
@@ -86,28 +118,37 @@ function CommandPalette() {
 
   function handleKeys(event: KeyboardEvent<HTMLDialogElement>) {
     if (event.key !== "ArrowDown" && event.key !== "ArrowUp") return;
+
     const buttons = Array.from(
       dialogRef.current?.querySelectorAll<HTMLButtonElement>(
         "[data-command]",
       ) ?? [],
     );
+
     if (!buttons.length) return;
+
     event.preventDefault();
+
     const index = buttons.findIndex(
       (button) => button === document.activeElement,
     );
+
     const next = event.key === "ArrowDown" ? index + 1 : index - 1;
+
     if (next < 0 && index === 0) inputRef.current?.focus();
     else buttons[(next + buttons.length) % buttons.length]?.focus();
   }
 
   function handleBackdrop(event: MouseEvent<HTMLDialogElement>) {
-    if (event.target === event.currentTarget) dialogRef.current?.close();
+    if (event.target === event.currentTarget) {
+      dialogRef.current?.close();
+    }
   }
 
   return (
     <div className="command-palette-trigger">
       <button
+        ref={triggerRef}
         type="button"
         onClick={openPalette}
         aria-haspopup="dialog"
@@ -117,9 +158,11 @@ function CommandPalette() {
       >
         {t("commandPalette.trigger")}
       </button>
+
       <kbd dir="ltr" className="command-palette__shortcut" aria-hidden="true">
         <span className="command-palette__mac-symbol">⌘</span>K / Ctrl+K
       </kbd>
+
       <dialog
         ref={dialogRef}
         id="command-palette-dialog"
@@ -127,10 +170,11 @@ function CommandPalette() {
         aria-label={t("commandPalette.title")}
         onKeyDown={handleKeys}
         onClick={handleBackdrop}
-        onClose={() => setIsOpen(false)}
+        onClose={handleClose}
       >
         <div className="command-palette__content">
           <h2>{t("commandPalette.title")}</h2>
+
           <input
             ref={inputRef}
             type="search"
@@ -144,6 +188,7 @@ function CommandPalette() {
                 selectCommand(results[0].path);
             }}
           />
+
           <div className="command-palette__results">
             {results.map((item) => (
               <button
@@ -156,10 +201,12 @@ function CommandPalette() {
                 <small>{getCommandCategory(item)}</small>
               </button>
             ))}
+
             {!results.length && (
               <p role="status">{t("commandPalette.noResults")}</p>
             )}
           </div>
+
           <div className="command-palette__close">
             <button
               type="button"
@@ -168,6 +215,7 @@ function CommandPalette() {
             >
               {t("commandPalette.close")}
             </button>
+
             <kbd
               dir="ltr"
               className="command-palette__close-hint"

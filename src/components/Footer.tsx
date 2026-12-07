@@ -15,7 +15,10 @@ function Footer() {
 
           <div className="footer-links">
             <h3>{t("footer.quickLinks")}</h3>
-            <nav className="footer-links__list" aria-label="دسترسی سریع">
+            <nav
+              className="footer-links__list"
+              aria-label={t("footer.quickLinksLabel")}
+            >
               <Link to="/">{t("footer.home")}</Link>
               <Link to="/team">{t("footer.team")}</Link>
               <Link to="/projects">{t("footer.projects")}</Link>

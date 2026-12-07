@@ -5,15 +5,16 @@
     "projects": "Projects",
     "blog": "Blog",
     "theme": {
-      "light": "Light",
-      "dark": "Dark"
-    }
+      "light": "Switch to light mode",
+      "dark": "Switch to dark mode"
+    },
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "mainNavigation": "Main navigation"
   },
-  "theme": {
-    "light": "Light",
-    "dark": "Dark"
-  },
+
   "home": {
+    "teamImageAlt": "Pixelista team",
     "title": "We are Pixelista",
     "description": "We are a creative team of designers and developers turning our ideas into exciting projects.",
     "teamTitle": "Our Team",
@@ -24,6 +25,7 @@
     "allPosts": "View All Posts"
   },
   "memberPage": {
+    "showMoreSkills": "Show {{count}} more skills",
     "resume": "Download Resume (PDF)",
     "copyEmail": "Copy email",
     "emailMissing": "No email available",
@@ -42,6 +44,7 @@
     "printResume": "Print resume"
   },
   "footer": {
+    "quickLinksLabel": "Quick links",
     "description": "We are a creative team of designers and developers.",
     "quickLinks": "Quick Links",
     "home": "Home",
@@ -55,7 +58,8 @@
     "tags": "Tags",
     "members": "Members:",
     "viewDetails": "View details",
-    "viewProjectDetails": "View project details"
+    "viewProjectDetails": "View project details",
+    "showMoreTags": "Show {{count}} more tags"
   },
   "projectFilters": {
     "sectionLabel": "Project filters",
@@ -211,6 +215,7 @@
     "description": "Articles and experiences from the Pixelista team members"
   },
   "blogPost": {
+    "codeExample": "Code example",
     "notFoundTitle": "Article not found",
     "notFoundText": "This post does not exist or the URL is incorrect.",
     "backToBlog": "Back to Blog",
@@ -242,6 +247,19 @@
   },
 
   "blogPosts": {
+    "css-print-styles": {
+      "title": "How Can We Make a Web Page Print-Friendly with CSS?",
+      "excerpt": "Features such as @media print and @page allow us to prepare web pages for printing and saving as PDF without changing the original appearance of the website.",
+      "date": "15 Azar 1405",
+      "tags": [
+        "CSS",
+        "React",
+        "Print Styles",
+        "Technical Experience",
+        "Web Design"
+      ],
+      "content": "Most websites are designed for viewing on a screen, but sometimes users need to print the information on a page or save it as a PDF. In these situations, the usual appearance of a website is not always suitable for printing. Menus, buttons, background colors, images, and large gaps can make the printed output cluttered and disorganized.\n\nOne simple solution is to use CSS features specifically designed for printing. This allows us to create a separate, print-friendly layout without changing the original appearance of the website.\n\n## 1. Using a Print Media Query\n\nIn CSS, we can use @media print to define styles that apply only when the page is printed. For example, on a profile page we can hide the header, footer, and interactive buttons:\n\n```css\n@media print {\n  .header,\n  .footer,\n  .print-button {\n    display: none !important;\n  }\n}\n```\n\nThis removes unnecessary elements while preserving the main content of the page, so users see only the information they need when printing.\n\n## 2. Setting Page Size and Margins\n\nAn important consideration when designing a print layout is the paper size and the distance between the content and the edges of the page. With @page, we can set the paper size to A4 and define suitable margins:\n\n```css\n@page {\n  size: A4;\n  margin: 18mm;\n}\n```\n\nThese settings help place the content in a more suitable area and keep it away from the edges of the paper. Choosing appropriate margins also helps prevent text and important sections from being cut off during printing.\n\n## 3. Adjusting Spacing and Preventing Sections from Breaking Across Pages\n\nSometimes a project card or an important section of a page is split across two printed pages. The break-inside: avoid property can help prevent this whenever possible:\n\n```css\n@media print {\n  .project-card {\n    break-inside: avoid;\n  }\n}\n```\n\nWe can also adjust the spacing between headings, paragraphs, and sections in print mode. Font sizes and line spacing should be chosen to make the text easy to read on paper.\n\n## 4. Implementing Printing in React\n\nIn React projects, we can use the window.print() function to open the browser's print dialog. For example:\n\n```tsx\n<button onClick={() => window.print()}>\n  Print version\n</button>\n```\n\nClicking this button opens the browser's print preview, where users can print the page or save it as a PDF. Combining this feature with print-specific CSS is a simple and practical way to add printing to different pages.\n\n## 5. Checking Print Preview Before Printing\n\nAfter writing the styles, it is important to check the print preview. Some images might not appear, spacing may be unsuitable, or a section may be placed in an undesirable position on the page. Therefore, we should review the output before publishing and adjust image sizes, margins, and spacing between sections if necessary.\n\n## Conclusion\n\nDesigning a suitable print layout is an important detail in improving a website's user experience. Using @media print, @page, and properties such as break-inside allows us to produce a more organized print output without changing the original appearance of the website.\n\nIn Pixelista, we used this approach to prepare team member profile pages for printing. Our goal was to keep the main information readable and hide unnecessary elements in the printed version. This experience showed us that even a few simple CSS rules can add a practical and useful feature to a website."
+    },
     "why-react-router": {
       "title": "Why Did We Choose React Router for Pixelista?",
       "excerpt": "React Router or TanStack Router: which option was more suitable for Pixelista? In this article, we explain why we chose React Router and how we used it to manage the project's routes.",
@@ -313,7 +331,7 @@
     "search-filters-url-state": {
       "title": "How Did We Synchronize Search and Filter States with the URL?",
       "excerpt": "Our experience implementing search and filter state management with the URL, preserving results during navigation, and managing browser history in the Pixelista project.",
-      "content": "One of my responsibilities in developing Pixelista was implementing the projects section, search, filters, and project details pages. One of the main challenges in this section was preserving the user's selections when navigating between pages.\n\n## Where Did the Problem Start?\n\nImagine a user searches for a term on the projects page and selects a filter for a team member or a specific technology. Then, the user clicks on a project to view more information about it.\n\nIf search and filter states are not managed correctly, the user's previous selections may be lost when returning to the projects page. As a result, the user has to enter the search term and select the filters again.\n\n## Why Was useState Not Enough on Its Own?\n\nOne common way to manage state in React is by using useState. With this approach, we can store the search term and selected filters in a component's internal state.\n\nHowever, if the component is removed from the page structure during navigation, its internal state may be lost. Also, storing information only in useState means that the user's selections cannot be restored or shared through the page URL.\n\nFor this reason, I decided to use the URL as the main source of truth for search and filter states.\n\n## Managing State with useSearchParams\n\nIn Pixelista, I used the useSearchParams hook from React Router. This tool allows us to read and update search parameters in the URL.\n\nI used three parameters to manage the filters:\n\n- q: the user's search term\n- member: the selected team member\n- tag: the selected tag or technology\n\nFor example, the page URL could look like this:\n\n/projects?q=React&member=elena\n\nIn the Projects.tsx file, these parameters are read directly from the URL, and the filterProjects function uses them to determine the appropriate results.\n\nThis means there is no need to maintain a separate useState value for these same filters.\n\n## Updating and Cleaning URL Parameters\n\nTo change the filter states, I used the updateFilters function. This function first creates a copy of the current URL parameters and then updates it with the new values.\n\nIf a filter value is empty, its corresponding parameter is removed using the delete method. As a result, the page URL does not contain empty or unnecessary parameters.\n\nBefore updating the URL, the new parameters are also compared with the current ones. This prevents unnecessary navigation when the values are already the same.\n\n## Managing Browser History\n\nAnother important point was how search changes were recorded in browser history.\n\nIf a new history entry were created for every typed character, users might have to press the Back button several times to return to a previous state.\n\nTo prevent this behavior, when only a non-empty search term is changing, I used the replace option in setSearchParams. Instead of creating a new history entry, this option replaces the current entry.\n\nIn contrast, changing the team member filter, changing tags, and clearing all filters can be recorded as separate states in browser history.\n\n## Preserving Filters When Opening a Details Page\n\nIn the ProjectCard component, I used useLocation to access the current URL. When creating the project details route, the location.search value is added to the end of the project path.\n\nThis ensures that search and filter parameters are not lost when navigating to a project details page.\n\nIn the ProjectDetails.tsx file, the link back to the projects page is also created using these same parameters.\n\nAs a result, after viewing a project's details, users can return to exactly the same search results and previous filters.\n\n## Benefits of Storing State in the URL\n\nSynchronizing search and filter states with the URL has several important benefits:\n\n- Preserving search state when navigating between pages\n- Restoring filters after refreshing the page\n- Sharing links to search results\n- Better management of browser history and Back and Forward buttons\n- Removing unnecessary parameters from the page URL\n- Improving the user experience\n\nHowever, not every application state should be stored in the URL. This approach is more suitable for information related to searching, filtering, navigation, and how content is displayed.\n\n## What I Learned from This Experience\n\nImplementing this feature in Pixelista helped me better understand the difference between a component's internal state and state related to routing.\n\nI also learned that developing a feature is not limited to making it work under initial conditions. Its behavior during navigation, page refreshes, filter changes, and the use of browser buttons is equally important.\n\nSometimes a small decision about state management can have a significant impact on a product's quality and user experience.",
+      "content": "One of my responsibilities in developing Pixelista was implementing the projects section, search, filters, and project details pages. One of the main challenges in this section was preserving the user's selections when navigating between pages.\n\n## Where Did the Problem Start?\n\nImagine a user searches for a term on the projects page and selects a filter for a team member or a specific technology. Then, the user clicks on a project to view more information about it.\n\nIf search and filter states are not managed correctly, the user's previous selections may be lost when returning to the projects page. As a result, the user has to enter the search term and select the filters again.\n\n## Why Was useState Not Enough on Its Own?\n\nOne common way to manage state in React is by using useState. With this approach, we can store the search term and selected filters in a component's internal state.\n\nHowever, if the component is removed from the page structure during navigation, its internal state may be lost. Also, storing information only in useState means that the user's selections cannot be restored or shared through the page URL.\n\nFor this reason, I decided to use the URL as the main source of truth for search and filter states.\n\n## Managing State with useSearchParams\n\nIn Pixelista, I used the useSearchParams hook from React Router. This tool allows us to read and update search parameters in the URL.\n\nI used three parameters to manage the filters:\n\n- q: the user's search term\n- member: the selected team member\n- tag: the selected tag or technology\n\nFor example, the page URL could look like this:\n\n```\n/projects?q=React&member=elena\n```\n\nIn the Projects.tsx file, these parameters are read directly from the URL, and the filterProjects function uses them to determine the appropriate results.\n\nThis means there is no need to maintain a separate useState value for these same filters.\n\n## Updating and Cleaning URL Parameters\n\nTo change the filter states, I used the updateFilters function. This function first creates a copy of the current URL parameters and then updates it with the new values.\n\nIf a filter value is empty, its corresponding parameter is removed using the delete method. As a result, the page URL does not contain empty or unnecessary parameters.\n\nBefore updating the URL, the new parameters are also compared with the current ones. This prevents unnecessary navigation when the values are already the same.\n\n## Managing Browser History\n\nAnother important point was how search changes were recorded in browser history.\n\nIf a new history entry were created for every typed character, users might have to press the Back button several times to return to a previous state.\n\nTo prevent this behavior, when only a non-empty search term is changing, I used the replace option in setSearchParams. Instead of creating a new history entry, this option replaces the current entry.\n\nIn contrast, changing the team member filter, changing tags, and clearing all filters can be recorded as separate states in browser history.\n\n## Preserving Filters When Opening a Details Page\n\nIn the ProjectCard component, I used useLocation to access the current URL. When creating the project details route, the location.search value is added to the end of the project path.\n\nThis ensures that search and filter parameters are not lost when navigating to a project details page.\n\nIn the ProjectDetails.tsx file, the link back to the projects page is also created using these same parameters.\n\nAs a result, after viewing a project's details, users can return to exactly the same search results and previous filters.\n\n## Benefits of Storing State in the URL\n\nSynchronizing search and filter states with the URL has several important benefits:\n\n- Preserving search state when navigating between pages\n- Restoring filters after refreshing the page\n- Sharing links to search results\n- Better management of browser history and Back and Forward buttons\n- Removing unnecessary parameters from the page URL\n- Improving the user experience\n\nHowever, not every application state should be stored in the URL. This approach is more suitable for information related to searching, filtering, navigation, and how content is displayed.\n\n## What I Learned from This Experience\n\nImplementing this feature in Pixelista helped me better understand the difference between a component's internal state and state related to routing.\n\nI also learned that developing a feature is not limited to making it work under initial conditions. Its behavior during navigation, page refreshes, filter changes, and the use of browser buttons is equally important.\n\nSometimes a small decision about state management can have a significant impact on a product's quality and user experience.",
       "date": "14 Azar 1405",
       "tags": [
         "React",
@@ -411,5 +429,4 @@
       "member": "Team Member"
     }
   }
-
 }

@@ -44,7 +44,7 @@ export const posts: Post[] = [
 این تجربه به ما یادآوری کرد که در انتخاب ابزارهای فنی، همیشه جدیدتر بودن یا امکانات بیشتر به معنی انتخاب بهتر نیست؛ مهم این است که ابزار انتخاب‌شده با نیازها و پیچیدگی واقعی پروژه تناسب داشته باشد.`,
     authorSlug: "fateme",
     date: "۸ آذر ۱۴۰۵",
-    tags: ["React Router", "TanStack Router", "React", "echnical Decision"],
+    tags: ["React Router", "TanStack Router", "React", "Technical Decision"],
   },
   {
     slug: "page-reload-404",
@@ -369,7 +369,9 @@ Job دوم دستور docker build را اجرا می‌کند تا مطمئن �
 
 برای مثال، آدرس صفحه می‌تواند به شکل زیر باشد:
 
+\`\`\`
 /projects?q=React&member=elena
+\`\`\`
 
 در فایل Projects.tsx مقادیر این پارامترها مستقیماً از URL خوانده می‌شوند و تابع filterProjects بر اساس آن‌ها نتایج مناسب را مشخص می‌کند.
 
