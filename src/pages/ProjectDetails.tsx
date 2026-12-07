@@ -15,46 +15,49 @@ function ProjectDetails() {
   if (!project) {
     return (
       <NotFound
-  title={t("projectDetails.notFoundTitle")}
-  text={t("projectDetails.notFoundText")}
-  backTo={backUrl}
-  backLabel={t("projectDetails.backToProjects")}
-  secondaryTo="/"
-  secondaryLabel={t("projectDetails.backToHome")}
-/>
+        title={t("projectDetails.notFoundTitle")}
+        text={t("projectDetails.notFoundText")}
+        backTo={backUrl}
+        backLabel={t("projectDetails.backToProjects")}
+        secondaryTo="/"
+        secondaryLabel={t("projectDetails.backToHome")}
+      />
     );
   }
 
- const projectTitle = t(`projects.items.${project.id}.title`, {
-  defaultValue: project.title,
-});
+  const projectTitle = t(`projects.items.${project.id}.title`, {
+    defaultValue: project.title,
+  });
 
-const projectDescription = t(`projects.items.${project.id}.description`, {
-  defaultValue: project.description,
-});
+  const projectDescription = t(`projects.items.${project.id}.description`, {
+    defaultValue: project.description,
+  });
 
-const projectProblem = t(`projects.items.${project.id}.problem`, {
-  defaultValue: project.problem,
-});
+  const projectProblem = t(`projects.items.${project.id}.problem`, {
+    defaultValue: project.problem,
+  });
 
-const projectSolution = t(`projects.items.${project.id}.solution`, {
-  defaultValue: project.solution,
-});
+  const projectSolution = t(`projects.items.${project.id}.solution`, {
+    defaultValue: project.solution,
+  });
 
-const projectLessonsLearned = t(
-  `projects.items.${project.id}.lessonsLearned`,
-  {
-    defaultValue: project.lessonsLearned,
-  },
-);
+  const projectLessonsLearned = t(
+    `projects.items.${project.id}.lessonsLearned`,
+    {
+      defaultValue: project.lessonsLearned,
+    },
+  );
 
-const builders = members.filter((member) =>
-  project.members.includes(member.slug),
-);
+  const builders = members.filter((member) =>
+    project.members.includes(member.slug),
+  );
   return (
     <main className="project-details">
       <Link className="project-details__back" to={backUrl}>
         {t("projectDetails.backToProjects")}
+        <span className="project-details__back-icon" aria-hidden="true">
+          {document.documentElement.dir === "rtl" ? "→" : "←"}
+        </span>
       </Link>
 
       <article className="project-details__content">
@@ -71,18 +74,18 @@ const builders = members.filter((member) =>
           />
         )}
 
-         {projectProblem.trim() && (
+        {projectProblem.trim() && (
           <section>
             <h2>{t("projectDetails.problem")}</h2>
             <p>{projectProblem}</p>
-             </section>
-          )}
-         {projectSolution.trim() && (
-           <section>
-           <h2>{t("projectDetails.solution")}</h2>
-           <p>{projectSolution}</p>
-           </section>
-          )}
+          </section>
+        )}
+        {projectSolution.trim() && (
+          <section>
+            <h2>{t("projectDetails.solution")}</h2>
+            <p>{projectSolution}</p>
+          </section>
+        )}
 
         {project.tools.length > 0 && (
           <section>
@@ -95,12 +98,12 @@ const builders = members.filter((member) =>
           </section>
         )}
 
-         {projectLessonsLearned.trim() && (
-           <section>
-           <h2>{t("projectDetails.lessonsLearned")}</h2>
-           <p>{projectLessonsLearned}</p>
-           </section>
-          )}
+        {projectLessonsLearned.trim() && (
+          <section>
+            <h2>{t("projectDetails.lessonsLearned")}</h2>
+            <p>{projectLessonsLearned}</p>
+          </section>
+        )}
 
         {builders.length > 0 && (
           <section>
@@ -109,9 +112,9 @@ const builders = members.filter((member) =>
               {builders.map((member) => (
                 <li key={member.slug}>
                   <Link to={`/team/${member.slug}`}>
-                     {t(`members.${member.slug}.name`, {
-                        defaultValue: member.name,
-                     })}
+                    {t(`members.${member.slug}.name`, {
+                      defaultValue: member.name,
+                    })}
                   </Link>
                 </li>
               ))}

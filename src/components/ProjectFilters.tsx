@@ -14,10 +14,10 @@ function ProjectFilters({ filters, tags, onChange }: ProjectFiltersProps) {
   const hasActiveFilters = Boolean(filters.q || filters.member || filters.tag);
 
   return (
-      <section
-        className="project-filters"
-        aria-label={t("projectFilters.sectionLabel")}
-      >
+    <section
+      className="project-filters"
+      aria-label={t("projectFilters.sectionLabel")}
+    >
       <div className="project-filters__field">
         <label htmlFor="project-search">{t("projectFilters.search")}</label>
         <input
@@ -45,7 +45,9 @@ function ProjectFilters({ filters, tags, onChange }: ProjectFiltersProps) {
             )}
           {members.map((member) => (
             <option key={member.slug} value={member.slug}>
-              {member.name}
+              {t(`members.${member.slug}.name`, {
+                defaultValue: member.name,
+              })}
             </option>
           ))}
         </select>
@@ -58,11 +60,11 @@ function ProjectFilters({ filters, tags, onChange }: ProjectFiltersProps) {
           onChange={(e) => onChange({ ...filters, tag: e.target.value })}
         >
           <option value="">{t("projectFilters.allTags")}</option>
-           {filters.tag && !tags.includes(filters.tag) && (
+          {filters.tag && !tags.includes(filters.tag) && (
             <option value={filters.tag}>
               {t("projectFilters.invalidTag")} {filters.tag}
             </option>
-            )}
+          )}
           {tags.map((tag) => (
             <option key={tag} value={tag}>
               {tag}
@@ -76,7 +78,7 @@ function ProjectFilters({ filters, tags, onChange }: ProjectFiltersProps) {
         disabled={!hasActiveFilters}
         onClick={() => onChange({ q: "", member: "", tag: "" })}
       >
-       {t("projectFilters.clear")}
+        {t("projectFilters.clear")}
       </button>
     </section>
   );

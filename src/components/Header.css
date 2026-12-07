@@ -43,6 +43,14 @@
   color: var(--color-brown);
 }
 
+.brand:focus-visible,
+.nav a:focus-visible,
+.theme-toggle:focus-visible {
+  outline: 2px solid var(--color-brown-dark);
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+
 .brand span {
   padding-top: 0.3rem;
   overflow: hidden;
@@ -64,16 +72,21 @@
 }
 
 .theme-toggle {
-  padding: 0.4rem 0.7rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0;
   border: 1px solid var(--border);
   border-radius: 8px;
   background: var(--bg);
   color: var(--text);
-  font: inherit;
-  font-size: 0.85rem;
-  font-weight: 700;
-  line-height: 1.2;
   cursor: pointer;
+}
+
+.theme-toggle img {
+  display: block;
 }
 
 .theme-toggle:hover {
@@ -95,7 +108,9 @@
   font-weight: 500;
   padding: 0.2rem 0;
   border-bottom: 2px solid transparent;
-  transition: color 0.2s ease, border-color 0.2s ease;
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease;
 }
 
 .nav a:hover {
@@ -126,6 +141,11 @@
 
 .menu-btn:hover {
   background: color-mix(in srgb, var(--color-sage) 55%, transparent);
+}
+
+.menu-btn:focus-visible {
+  outline: 2px solid var(--color-brown-dark);
+  outline-offset: -2px;
 }
 
 @media (max-width: 767px) {
@@ -233,4 +253,93 @@
 
 .language-toggle:hover {
   background: var(--surface);
+}
+
+.language-toggle:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+@media (max-width: 360px) {
+  .header__inner {
+    padding-inline: 0.6rem;
+  }
+
+  .header__top {
+    gap: 0.35rem;
+  }
+
+  .brand {
+    flex-shrink: 1;
+    gap: 0.3rem;
+  }
+
+  .brand img {
+    width: 28px;
+    height: 28px;
+  }
+
+  .header__actions {
+    gap: 0.3rem;
+  }
+
+  .theme-toggle {
+    padding-inline: 0.45rem;
+  }
+
+  .language-toggle {
+    padding-inline: 0.45rem;
+  }
+
+  .header__actions .command-palette-trigger > button {
+    padding-inline: 0.4rem;
+  }
+}
+
+@media (max-width: 340px) {
+  .header__inner {
+    padding-inline: 0.4rem;
+  }
+
+  .header__top {
+    gap: 0.25rem;
+  }
+
+  .brand {
+    flex-shrink: 0;
+    gap: 0.25rem;
+    font-size: 0.85rem;
+  }
+
+  .brand img {
+    width: 24px;
+    height: 24px;
+  }
+
+  .header__actions {
+    gap: 0.2rem;
+  }
+
+  .theme-toggle,
+  .menu-btn {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .language-toggle {
+    padding: 0.35rem 0.4rem;
+    font-size: 0.75rem;
+  }
+
+  .header__actions .command-palette-trigger > button {
+    padding: 0.35rem;
+    font-size: 0.7rem;
+  }
+
+  .language-toggle:focus-visible,
+  .theme-toggle:focus-visible,
+  .menu-btn:focus-visible,
+  .header__actions .command-palette-trigger > button:focus-visible {
+    outline-offset: -2px;
+  }
 }

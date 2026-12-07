@@ -43,31 +43,38 @@ function Header() {
 
           <div className="header__actions">
             <CommandPalette />
-           <button
-            className="language-toggle"
-            type="button"
-            onClick={() =>
-            i18n.changeLanguage(i18n.language === "fa" ? "en" : "fa")
-             }
-            >
-           {i18n.language === "fa" ? "EN" : "FA"}
-           </button> 
 
-             <button
-               className="theme-toggle"
-               type="button"
-               aria-pressed={dark}
-               aria-label={
-                       dark
-               ? t("header.theme.light")
-               : t("header.theme.dark")
-                }
-                 onClick={toggleTheme}
-                >
-               {dark
-                  ? t("header.theme.light")
-                  : t("header.theme.dark")}
-             </button>
+            <button
+              className="language-toggle"
+              type="button"
+              aria-label={
+                i18n.language === "fa"
+                  ? "Switch to English"
+                  : "تغییر زبان به فارسی"
+              }
+              onClick={() =>
+                i18n.changeLanguage(i18n.language === "fa" ? "en" : "fa")
+              }
+            >
+              {i18n.language === "fa" ? "EN" : "FA"}
+            </button>
+
+            <button
+              className="theme-toggle"
+              type="button"
+              aria-pressed={dark}
+              aria-label={
+                dark ? t("header.theme.light") : t("header.theme.dark")
+              }
+              onClick={toggleTheme}
+            >
+              <img
+                src={dark ? "/svg/light.svg" : "/svg/dark.svg"}
+                alt=""
+                width="20"
+                height="20"
+              />
+            </button>
 
             <button
               className="menu-btn"

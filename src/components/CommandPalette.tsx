@@ -8,45 +8,45 @@ import "./CommandPalette.css";
 function CommandPalette() {
   const { t } = useTranslation();
 
-function getCommandTitle(item: (typeof results)[number]) {
-  if (item.id === "page-projects") {
-    return t("header.projects");
+  function getCommandTitle(item: (typeof results)[number]) {
+    if (item.id === "page-projects") {
+      return t("header.projects");
+    }
+
+    if (item.id === "page-team") {
+      return t("header.team");
+    }
+
+    if (item.id.startsWith("project-")) {
+      const projectId = item.id.replace("project-", "");
+
+      return t(`projects.items.${projectId}.title`, {
+        defaultValue: item.title,
+      });
+    }
+
+    if (item.id.startsWith("member-")) {
+      const memberSlug = item.id.replace("member-", "");
+
+      return t(`members.${memberSlug}.name`, {
+        defaultValue: item.title,
+      });
+    }
+
+    return item.title;
   }
 
-  if (item.id === "page-team") {
-    return t("header.team");
+  function getCommandCategory(item: (typeof results)[number]) {
+    if (item.category === "صفحه") {
+      return t("commandPalette.categories.page");
+    }
+
+    if (item.category === "پروژه") {
+      return t("commandPalette.categories.project");
+    }
+
+    return t("commandPalette.categories.member");
   }
-
-  if (item.id.startsWith("project-")) {
-    const projectId = item.id.replace("project-", "");
-
-    return t(`projects.items.${projectId}.title`, {
-      defaultValue: item.title,
-    });
-  }
-
-  if (item.id.startsWith("member-")) {
-    const memberSlug = item.id.replace("member-", "");
-
-    return t(`members.${memberSlug}.name`, {
-      defaultValue: item.title,
-    });
-  }
-
-  return item.title;
-}
-
-function getCommandCategory(item: (typeof results)[number]) {
-  if (item.category === "صفحه") {
-    return t("commandPalette.categories.page");
-  }
-
-  if (item.category === "پروژه") {
-    return t("commandPalette.categories.project");
-  }
-
-  return t("commandPalette.categories.member");
-}
 
   const [query, setQuery] = useState("");
   const [isOpen, setIsOpen] = useState(false);
@@ -65,7 +65,7 @@ function getCommandCategory(item: (typeof results)[number]) {
     requestAnimationFrame(() => {
       if (dialog.open) inputRef.current?.focus();
     });
-  }, []);
+  }, [setQuery, setIsOpen]);
 
   useEffect(() => {
     function handleShortcut(event: globalThis.KeyboardEvent) {
@@ -130,13 +130,13 @@ function getCommandCategory(item: (typeof results)[number]) {
         onClose={() => setIsOpen(false)}
       >
         <div className="command-palette__content">
-           <h2>{t("commandPalette.title")}</h2>
+          <h2>{t("commandPalette.title")}</h2>
           <input
             ref={inputRef}
             type="search"
             dir="auto"
             aria-label={t("commandPalette.search")}
-             placeholder={t("commandPalette.placeholder")}
+            placeholder={t("commandPalette.placeholder")}
             value={query}
             onChange={(event) => setQuery(event.target.value)}
             onKeyDown={(event) => {
@@ -156,9 +156,9 @@ function getCommandCategory(item: (typeof results)[number]) {
                 <small>{getCommandCategory(item)}</small>
               </button>
             ))}
-             {!results.length && (
+            {!results.length && (
               <p role="status">{t("commandPalette.noResults")}</p>
-             )}
+            )}
           </div>
           <div className="command-palette__close">
             <button

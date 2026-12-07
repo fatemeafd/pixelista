@@ -7,9 +7,9 @@ import NotFound from "./NotFound";
 import "./MemberPage.css";
 
 function MemberPage() {
-const { t } = useTranslation();
-const { slug } = useParams();
-const member = members.find((item) => item.slug === slug);
+  const { t } = useTranslation();
+  const { slug } = useParams();
+  const member = members.find((item) => item.slug === slug);
 
   const [emailMessage, setEmailMessage] = useState("");
 
@@ -48,27 +48,33 @@ const member = members.find((item) => item.slug === slug);
           src={member.image}
           alt={member.name}
         />
-         <h1>
-         {t(`members.${member.slug}.name`, {
-         defaultValue: member.name,
-         })}
+        <h1>
+          {t(`members.${member.slug}.name`, {
+            defaultValue: member.name,
+          })}
         </h1>
 
-         <p className="member-page__role">
-         {t(`members.${member.slug}.role`, {
-         defaultValue: member.role,
-         })}
+        <p className="member-page__role">
+          {t(`members.${member.slug}.role`, {
+            defaultValue: member.role,
+          })}
         </p>
 
         <a className="member-page__resume" href={member.resume} download>
           {t("memberPage.resume")} ⬇
         </a>
-
+        <button
+          className="member-page__resume member-page__print"
+          type="button"
+          onClick={() => window.print()}
+        >
+          {t("memberPage.printResume")} 🖨
+        </button>
         <p className="member-page__links">
           <button
-           type="button"
-           onClick={copyEmail}
-           aria-label={t("memberPage.copyEmail")}
+            type="button"
+            onClick={copyEmail}
+            aria-label={t("memberPage.copyEmail")}
           >
             <img src="/svg/email.svg" alt="" width="28" height="28" />
           </button>
@@ -96,9 +102,11 @@ const member = members.find((item) => item.slug === slug);
       <div className="member-content">
         <section>
           <h2>{t("memberPage.about")}</h2>
-          <p>{t(`members.${member.slug}.bio`, {
+          <p>
+            {t(`members.${member.slug}.bio`, {
               defaultValue: member.bio,
-             })}</p>
+            })}
+          </p>
         </section>
 
         <section>
@@ -116,11 +124,11 @@ const member = members.find((item) => item.slug === slug);
           <h2>{t("memberPage.education")}</h2>
           <ul className="member-page__education">
             {member.education.map((item, index) => (
-            <li key={item} dir="auto">
-            {t(`members.${member.slug}.education.${index}`, {
-            defaultValue: item,
-            })}
-           </li>
+              <li key={item} dir="auto">
+                {t(`members.${member.slug}.education.${index}`, {
+                  defaultValue: item,
+                })}
+              </li>
             ))}
           </ul>
         </section>
@@ -149,16 +157,22 @@ const member = members.find((item) => item.slug === slug);
                         aria-hidden="true"
                       />
                     )}
-                     <h3>
-                       {t(`members.${member.slug}.projects.${project.id}.title`, {
-                       defaultValue: project.title,
-                       })}
-                      </h3>
-                     <p>
-                       {t(`members.${member.slug}.projects.${project.id}.summary`, {
-                       defaultValue: project.summary,
-                       })}
-                      </p>
+                    <h3>
+                      {t(
+                        `members.${member.slug}.projects.${project.id}.title`,
+                        {
+                          defaultValue: project.title,
+                        },
+                      )}
+                    </h3>
+                    <p>
+                      {t(
+                        `members.${member.slug}.projects.${project.id}.summary`,
+                        {
+                          defaultValue: project.summary,
+                        },
+                      )}
+                    </p>
                   </Link>
                 </li>
               ))}
@@ -173,10 +187,10 @@ const member = members.find((item) => item.slug === slug);
             <ul className="member-page__post-list">
               {member.posts.map((post) => (
                 <li key={post.slug} className="member-page__post-card">
-                   <Link to={`/blog/${post.slug}`}>
-                   {t(`members.${member.slug}.posts.${post.slug}.title`, {
-                   defaultValue: post.title,
-                   })}
+                  <Link to={`/blog/${post.slug}`}>
+                    {t(`members.${member.slug}.posts.${post.slug}.title`, {
+                      defaultValue: post.title,
+                    })}
                   </Link>
                   <span className="member-page__post-date">{post.date}</span>
                 </li>

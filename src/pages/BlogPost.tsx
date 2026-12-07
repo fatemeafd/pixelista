@@ -4,6 +4,7 @@ import { members } from "../data/members";
 import { posts } from "../data/posts";
 import NotFound from "./NotFound";
 import "./BlogPost.css";
+import { parseBlogContent } from "../utils/parseBlogContent";
 
 function BlogPost() {
   const { t } = useTranslation();
@@ -24,31 +25,37 @@ function BlogPost() {
     );
   }
 
-  const title = t(`blogPosts.${post.slug}.title`);
-  const content = t(`blogPosts.${post.slug}.content`);
-  const date = t(`blogPosts.${post.slug}.date`);
+  const title = t(`blogPosts.${post.slug}.title`, {
+    defaultValue: post.title,
+  });
 
- const translatedTags = t(`blogPosts.${post.slug}.tags`, {
-  returnObjects: true,
-});
+  const content = t(`blogPosts.${post.slug}.content`, {
+    defaultValue: post.content,
+  });
 
-const tags = Array.isArray(translatedTags)
-  ? translatedTags
-  : Array.isArray(post.tags)
-    ? post.tags
-    : [];
+  const date = t(`blogPosts.${post.slug}.date`, {
+    defaultValue: post.date,
+  });
 
-  const author = members.find(
-    (member) => member.slug === post.authorSlug,
-  );
+  const translatedTags = t(`blogPosts.${post.slug}.tags`, {
+    returnObjects: true,
+  });
+
+  const tags = Array.isArray(translatedTags)
+    ? translatedTags
+    : Array.isArray(post.tags)
+      ? post.tags
+      : [];
+
+  const author = members.find((member) => member.slug === post.authorSlug);
 
   const authorName = author
-  ? t(`members.${author.slug}.name`)
-  : post.authorSlug;
+    ? t(`members.${author.slug}.name`, {
+        defaultValue: author.name,
+      })
+    : post.authorSlug;
 
-  const otherPosts = posts.filter(
-    (item) => item.slug !== post.slug,
-  );
+  const otherPosts = posts.filter((item) => item.slug !== post.slug);
 
   const wordCount = content.trim().split(/\s+/).length;
   const readingTime = Math.max(1, Math.ceil(wordCount / 200));
@@ -73,9 +80,7 @@ const tags = Array.isArray(translatedTags)
 
           <span>{date}</span>
 
-          <span>
-            {t("blogPost.readingTime", { count: readingTime })}
-          </span>
+          <span>{t("blogPost.readingTime", { count: readingTime })}</span>
         </div>
 
         <div className="blog-post-tags">
@@ -87,19 +92,27 @@ const tags = Array.isArray(translatedTags)
         </div>
 
         <div className="blog-post-content">
-          {content
-            .trim()
-            .split(/\n\s*\n/)
-            .filter((block) => block.trim())
-            .map((block, index) => {
-              const text = block.trim();
+          {parseBlogContent(content).map((block, index) => {
+            if (block.type === "heading") {
+              return <h2 key={index}>{block.content}</h2>;
+            }
 
-              if (text.startsWith("## ")) {
-                return <h2 key={index}>{text.slice(3)}</h2>;
-              }
+            if (block.type === "code") {
+              return (
+                <pre
+                  key={index}
+                  className="blog-post-code"
+                  dir="ltr"
+                  tabIndex={0}
+                  aria-label="نمونه کد"
+                >
+                  <code>{block.content}</code>
+                </pre>
+              );
+            }
 
-              return <p key={index}>{text}</p>;
-            })}
+            return <p key={index}>{block.content}</p>;
+          })}
         </div>
       </article>
 
@@ -110,13 +123,17 @@ const tags = Array.isArray(translatedTags)
           {otherPosts.map((item) => {
             const itemAuthor = members.find(
               (member) => member.slug === item.authorSlug,
-                 );
+            );
 
-               const itemAuthorName = itemAuthor
-                ? t(`members.${itemAuthor.slug}.name`)
-               : item.authorSlug;
+            const itemAuthorName = itemAuthor
+              ? t(`members.${itemAuthor.slug}.name`, {
+                  defaultValue: itemAuthor.name,
+                })
+              : item.authorSlug;
 
-             const itemTitle = t(`blogPosts.${item.slug}.title`);
+            const itemTitle = t(`blogPosts.${item.slug}.title`, {
+              defaultValue: item.title,
+            });
 
             return (
               <Link key={item.slug} to={`/blog/${item.slug}`}>

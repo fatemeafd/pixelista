@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useId, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 import type { Member } from "../types/member";
@@ -14,6 +14,10 @@ const MAX_VISIBLE_SKILLS = 6;
 function MemberCard({ member }: MemberCardProps) {
   const [emailMessage, setEmailMessage] = useState("");
   const { t } = useTranslation();
+  const [skillsOpen, setSkillsOpen] = useState(false);
+  const [skillsHovered, setSkillsHovered] = useState(false);
+  const skillsPopupId = useId();
+  const showSkills = skillsOpen || skillsHovered;
   const visibleSkills = member.skills.slice(0, MAX_VISIBLE_SKILLS);
   const hiddenSkills = member.skills.slice(MAX_VISIBLE_SKILLS);
 
@@ -57,18 +61,48 @@ function MemberCard({ member }: MemberCardProps) {
             {skill}
           </li>
         ))}
-        {hiddenSkills.map((skill) => (
-          <li key={skill} dir="auto" className="member-skills__extra">
-            {skill}
-          </li>
-        ))}
         {hiddenSkills.length > 0 && (
           <li
             className="member-skills__more"
-            dir="ltr"
-            title={hiddenSkills.join("، ")}
+            onPointerEnter={(event) => {
+              if (event.pointerType === "mouse") {
+                setSkillsHovered(true);
+              }
+            }}
+            onPointerLeave={() => setSkillsHovered(false)}
+            onBlur={(event) => {
+              if (!event.currentTarget.contains(event.relatedTarget)) {
+                setSkillsOpen(false);
+                setSkillsHovered(false);
+              }
+            }}
+            onKeyDown={(event) => {
+              if (event.key === "Escape") {
+                setSkillsOpen(false);
+                setSkillsHovered(false);
+              }
+            }}
           >
-            +{hiddenSkills.length}
+            <button
+              type="button"
+              className="member-skills__trigger"
+              dir="ltr"
+              aria-label={`نمایش ${hiddenSkills.length} مهارت دیگر`}
+              aria-expanded={showSkills}
+              aria-controls={skillsPopupId}
+              onClick={() => setSkillsOpen(!skillsOpen)}
+            >
+              +{hiddenSkills.length}
+            </button>
+
+            <span
+              id={skillsPopupId}
+              className="member-skills__popup"
+              dir="auto"
+              hidden={!showSkills}
+            >
+              {hiddenSkills.join("، ")}
+            </span>
           </li>
         )}
       </ul>
