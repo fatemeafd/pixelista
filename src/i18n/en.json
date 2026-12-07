@@ -245,6 +245,12 @@
   "team": {
     "title": "Team Members"
   },
+  "availability": {
+    "available": "Available for collaboration",
+    "unavailable": "Currently unavailable for collaboration",
+    "onlyAvailable": "Only members available for collaboration",
+    "noAvailableMembers": "No available members found."
+  },
 
   "blogPosts": {
     "css-print-styles": {

@@ -3,6 +3,7 @@ import type { Member } from "../types/member";
 export const members: Member[] = [
   {
     slug: "fateme",
+    available: false,
     name: "فاطمه احمدی‌ فرد",
     role: "مهندس تست نرم افزار",
     skills: [
@@ -90,6 +91,7 @@ export const members: Member[] = [
   },
   {
     slug: "elena",
+    available: true,
     name: "النا مومنی",
     role: "توسعه‌دهنده جونیور فرانت‌اند",
     skills: ["HTML", "CSS", "JS", "TS", "React", "SQL Server", "UML"],
@@ -137,6 +139,7 @@ export const members: Member[] = [
   },
   {
     slug: "kimia",
+    available: true,
     name: "کیمیا راکعی",
     role: "توسعه‌دهنده جونیور فرانت‌اند",
     skills: [
@@ -183,6 +186,7 @@ export const members: Member[] = [
   },
   {
     slug: "vania",
+    available: false,
     name: "وانیا قربانی",
     role: " کارشناس سئو و طراح وب ",
     skills: [

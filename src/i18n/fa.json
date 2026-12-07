@@ -113,6 +113,12 @@
   "team": {
     "title": "اعضای تیم"
   },
+  "availability": {
+    "available": "آماده همکاری",
+    "unavailable": "در حال حاضر آماده همکاری نیست",
+    "onlyAvailable": "فقط اعضای آماده همکاری",
+    "noAvailableMembers": "هیچ عضو آماده همکاری یافت نشد."
+  },
 
   "members": {
     "fateme": {
