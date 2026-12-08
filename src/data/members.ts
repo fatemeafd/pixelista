@@ -160,6 +160,8 @@ export const members: Member[] = [
     education: [
       "B.Sc. in Computer Engineering – Software · Yadegar-e-Imam Khomeini University (2021–2025)",
       "M.Sc. in Information Technology Engineering – E-Commerce · Islamic Azad University, Central Tehran Branch (2025–Present)",
+      "Front-end Bootcamp · MCI (2026)",
+      "WordPress Website Design · Maktabkhooneh"
     ],
     email: "kimiarakei906@gmail.com",
     projects: [

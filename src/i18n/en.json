@@ -166,10 +166,12 @@
       "name": "Kimia Rakei",
       "role": "Junior Front-end Developer",
       "bio": "I hold a Bachelor's degree in Computer Engineering, specializing in Software Engineering, and I am currently pursuing a Master's degree in Information Technology Engineering, with a focus on E-Commerce. I am passionate about front-end development and continuously improving my skills in React, JavaScript, TypeScript, HTML, and CSS. Through the MCI Front-end Bootcamp, I gained hands-on experience working on real-world projects. I am particularly interested in the intersection of web development and e-commerce, and in creating responsive, user-friendly websites and web applications that deliver seamless digital experiences.",
-      "education": [
-        "B.Sc. in Computer Engineering – Software · Yadegar-e-Imam Khomeini University (2021–2025)",
-        "M.Sc. in Information Technology Engineering – E-Commerce · Islamic Azad University, Central Tehran Branch (2025–Present)"
-      ],
+       "education": [
+            "B.Sc. in Computer Engineering – Software · Yadegar-e-Imam Khomeini University (2021–2025)",
+            "M.Sc. in Information Technology Engineering – E-Commerce · Islamic Azad University, Central Tehran Branch (2025–Present)",
+            "Front-end Bootcamp · MCI (2026)",
+            "WordPress Website Design · Maktabkhooneh"
+              ],
       "projects": {
         "Freshio": {
           "title": "Freshio",
