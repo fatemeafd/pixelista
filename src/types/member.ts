@@ -1,5 +1,6 @@
 export type Member = {
   slug: string;
+  available: boolean;
   name: string;
   role: string;
   skills: string[];
