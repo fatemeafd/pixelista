@@ -16,14 +16,26 @@ const getSavedLanguage = (): "fa" | "en" => {
   }
 };
 
-const updateDirection = (language: string) => {
-  document.documentElement.lang = language;
-  document.documentElement.dir = language === "fa" ? "rtl" : "ltr";
+const META_DESCRIPTION = {
+  fa: "Pixelista — پورتفولیوی تیمی بوت‌کمپ فرانت‌اند؛ معرفی اعضا، پروژه‌ها و نوشته‌های بلاگ.",
+  en: "Pixelista — a front-end bootcamp team portfolio: members, projects, and blog posts.",
+} as const;
+
+const updateDocumentLanguage = (language: string) => {
+  const resolvedLanguage = language === "en" ? "en" : "fa";
+
+  document.documentElement.lang = resolvedLanguage;
+  document.documentElement.dir = resolvedLanguage === "fa" ? "rtl" : "ltr";
+
+  const description = document.querySelector('meta[name="description"]');
+  if (description) {
+    description.setAttribute("content", META_DESCRIPTION[resolvedLanguage]);
+  }
 };
 
 const initialLanguage = getSavedLanguage();
 
-updateDirection(initialLanguage);
+updateDocumentLanguage(initialLanguage);
 
 i18n.use(initReactI18next).init({
   resources: {
@@ -45,7 +57,7 @@ i18n.use(initReactI18next).init({
 });
 
 i18n.on("languageChanged", (language) => {
-  updateDirection(language);
+  updateDocumentLanguage(language);
 
   try {
     localStorage.setItem(LANGUAGE_STORAGE_KEY, language);
