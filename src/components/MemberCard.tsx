@@ -1,3 +1,4 @@
+import AvailabilityBadge from "./AvailabilityBadge";
 import { useId, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
@@ -56,6 +57,11 @@ function MemberCard({ member }: MemberCardProps) {
           defaultValue: member.role,
         })}
       </p>
+
+      <AvailabilityBadge
+        available={member.available}
+        showUnavailable={true}
+      />
 
       <ul className="member-skills">
         {visibleSkills.map((skill) => (
