@@ -5,6 +5,7 @@ import Toast from "../components/Toast";
 import { members } from "../data/members";
 import NotFound from "./NotFound";
 import "./MemberPage.css";
+import AvailabilityBadge from "../components/AvailabilityBadge";
 
 function MemberPage() {
   const { t } = useTranslation();
@@ -62,9 +63,15 @@ function MemberPage() {
           })}
         </p>
 
+        <AvailabilityBadge
+          available={member.available}
+          showUnavailable
+        />
+
         <a className="member-page__resume" href={member.resume} download>
           {t("memberPage.resume")} ⬇
         </a>
+        
         <button
           className="member-page__resume member-page__print"
           type="button"
