@@ -82,7 +82,7 @@
 
   "members": {
     "fateme": {
-      "name": "Fatemeh Ahmadi-Fard",
+      "name": "Fateme Ahmadifard",
       "role": "Software Test Engineer",
       "bio": "A software test engineer experienced in test automation and performance testing, with a focus on improving product quality and system reliability. Proficient in Playwright, k6, JavaScript, TypeScript, and React, with experience in manual and API testing. Analytical, responsible, and collaborative, with leadership skills and a strong interest in continuously developing software engineering expertise.",
       "education": [
@@ -212,6 +212,12 @@
       "posts": {
         "what-we-learned": {
           "title": "What Did We Learn While Building Pixelista?"
+        },
+        "css-print-styles": {
+          "title": "How Can We Make a Web Page Print-Friendly with CSS?"
+        },
+        "print-project-logos": {
+          "title": "How Did We Fix Project Appearance in the Print Version?"
         }
       }
     }
@@ -259,6 +265,13 @@
   },
 
   "blogPosts": {
+    "print-project-logos": {
+      "title": "How Did We Fix Project Appearance in the Print Version?",
+      "excerpt": "In Pixelista's print version we faced two issues: the white Finsweet logo was hard to see, and the site background color remained in the empty area on the last page. This article explains the fixes and how we verified them.",
+      "date": "15 Azar 1405",
+      "tags": ["CSS", "Print Styles", "Technical Experience", "Web Design"],
+      "content": "While preparing Pixelista's projects page for printing, we noticed that some visual details that looked fine on screen were not suitable in print. One of them was the white Finsweet logo, which did not show clearly on a light background.\n\n## First Problem: The White Logo Was Hard to See\n\nWe decided not to change the logo file itself, because we wanted to keep its original look. Instead, we used CSS to give project image frames a suitable background in print mode.\n\n## Using Print-Only CSS\n\nTo apply the changes only in the printed version and leave the normal site appearance untouched, we used `@media print`.\n\nMost logos got a neutral light background, and the white Finsweet logo got a darker background so there was enough contrast.\n\n## Second Problem: Background on the Last Page\n\nIn print preview we also saw the site's main background color in the empty space at the end of the last page. We wanted that area to stay white, with only the project cards keeping their own backgrounds.\n\nBy limiting the CSS changes to the projects section and setting the print page background, we fixed this.\n\n## Conclusion\n\nThis experience showed that print design is not only about hiding headers and buttons. Colors, images, spacing, and even empty page areas should be checked in preview. Using `@media print` correctly helped us get a cleaner, more readable print output without changing the normal site appearance."
+    },
     "css-print-styles": {
       "title": "How Can We Make a Web Page Print-Friendly with CSS?",
       "excerpt": "Features such as @media print and @page allow us to prepare web pages for printing and saving as PDF without changing the original appearance of the website.",

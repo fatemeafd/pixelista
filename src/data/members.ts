@@ -253,6 +253,11 @@ export const members: Member[] = [
         title: "چطور با CSS یک صفحه وب را برای چاپ آماده کنیم؟",
         date: "۱۵ آذر ۱۴۰۵",
       },
+      {
+        slug: "print-project-logos",
+        title: "چطور ظاهر پروژه‌ها را در نسخه چاپی اصلاح کردیم؟",
+        date: "۱۵ آذر ۱۴۰۵",
+      },
     ],
   },
 ];
