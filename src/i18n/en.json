@@ -243,7 +243,15 @@
   },
 
   "team": {
-    "title": "Team Members"
+    "title": "Team Members",
+    "availabilityFilter": "Collaboration status",
+    "allMembers": "All",
+    "availableMembers": "Available",
+    "unavailableMembers": "Unavailable",
+    "count": "{{results}} of {{total}} members",
+    "emptyTitle": "No members found",
+    "emptyDescription": "Try selecting a different availability status.",
+    "clearFilter": "Show all members"
   },
   "availability": {
     "available": "Available for collaboration",

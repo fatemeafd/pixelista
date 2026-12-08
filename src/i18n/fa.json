@@ -111,7 +111,15 @@
     "emptyDescription": "عبارت جستجو یا فیلترها را تغییر دهید."
   },
   "team": {
-    "title": "اعضای تیم"
+    "title": "اعضای تیم",
+    "availabilityFilter": "وضعیت همکاری",
+    "allMembers": "همه",
+    "availableMembers": "آماده همکاری",
+    "unavailableMembers": "عدم آمادگی برای همکاری",
+    "count": "{{results}} عضو از {{total}} عضو",
+    "emptyTitle": "عضوی یافت نشد",
+    "emptyDescription": "وضعیت همکاری دیگری را انتخاب کنید.",
+    "clearFilter": "نمایش همه اعضا"
   },
   "availability": {
     "available": "آماده همکاری",
