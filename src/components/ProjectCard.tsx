@@ -44,7 +44,7 @@ function ProjectCard({ project }: ProjectCardProps) {
     >
       {project.image && (
         <img
-          className="project-card__image"
+          className={`project-card__image project-card__image--${project.id}`}
           src={project.image}
           alt={projectTitle}
           loading="lazy"

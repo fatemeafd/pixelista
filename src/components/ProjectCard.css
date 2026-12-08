@@ -181,3 +181,17 @@
   outline: 2px solid var(--color-brown-dark);
   outline-offset: 3px;
 }
+
+@media print {
+  .projects-page .project-card__image {
+    background: #e9ebe7 !important;
+    border: 1px solid #d5d9d2;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .projects-page .project-card__image--responsive-site {
+    background: #74796f !important;
+    border-color: #74796f;
+  }
+}

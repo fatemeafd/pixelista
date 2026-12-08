@@ -192,7 +192,7 @@ export const members: Member[] = [
   },
   {
     slug: "vania",
-    available: false,
+    available: true,
     name: "وانیا قربانی",
     role: " کارشناس سئو و طراح وب ",
     skills: [
@@ -251,6 +251,11 @@ export const members: Member[] = [
       {
         slug: "css-print-styles",
         title: "چطور با CSS یک صفحه وب را برای چاپ آماده کنیم؟",
+        date: "۱۵ آذر ۱۴۰۵",
+      },
+      {
+        slug: "print-project-logos",
+        title: "چطور ظاهر پروژه‌ها را در نسخه چاپی اصلاح کردیم؟",
         date: "۱۵ آذر ۱۴۰۵",
       },
     ],

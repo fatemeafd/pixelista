@@ -272,6 +272,10 @@
   margin: 18mm;
 }
 
+.availability-badge {
+  margin-bottom: 12px;
+}
+
 @media print {
   body {
     background: white;
