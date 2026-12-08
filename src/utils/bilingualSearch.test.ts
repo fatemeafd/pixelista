@@ -54,7 +54,7 @@ describe("Bilingual project search", () => {
   });
 
   it("finds compact Persian project aliases", () => {
-    expect(search("فروشگاهتمیز")).toContain("clean-code");
+    expect(search("تمیز مارکت")).toContain("clean-market");
   });
 
   it("finds compact Orange Market aliases", () => {

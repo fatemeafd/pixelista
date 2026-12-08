@@ -36,7 +36,7 @@ export const members: Member[] = [
     email: "fateme.ahmadifard1994@gmail.com",
     projects: [
       {
-        id: "clean-code",
+        id: "clean-market",
         title: "تمیز مارکت",
         summary: "فروشگاه اینترنتی مواد غذایی با تمرکز بر Clean Code",
         image: "/projects/fateme/clean-market-logo.svg",
@@ -180,6 +180,12 @@ export const members: Member[] = [
       {
         slug: "team-work-distribution",
         title: "چطور کار را بین خودمان تقسیم کردیم؟",
+        date: "۱۰ آذر ۱۴۰۵",
+      },
+      {
+        slug: "pixelista-bilingual",
+        title:
+          "چطور Pixelista را دو‌زبانه کردیم؟ ابزارها و روش پیاده‌سازی پشتیبانی از فارسی و انگلیسی",
         date: "۱۰ آذر ۱۴۰۵",
       },
     ],

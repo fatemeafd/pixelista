@@ -27,7 +27,7 @@ export const projects: Project[] = [
     github: "https://github.com/fatemeafd/Pixelista",
   },
   {
-    id: "clean-code",
+    id: "clean-market",
     title: "فروشگاه اینترنتی تمیز مارکت (Clean Code)",
     description:
       "فروشگاه آنلاین مواد غذایی با تمرکز بر کد تمیز، معماری خوانا و تجربه خرید روان",

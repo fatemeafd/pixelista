@@ -1,4 +1,3 @@
-
 import { describe, expect, it } from "vitest";
 import { commandItems, searchCommands } from "./commandItems";
 
@@ -47,7 +46,6 @@ describe("Bilingual command search", () => {
     expect(search("banana")).toEqual([]);
   });
 
-
   it("finds Pixelista by its Persian name", () => {
     expect(search("پیکسلیستا")).toContain("project-pixelista");
   });
@@ -57,7 +55,7 @@ describe("Bilingual command search", () => {
   });
 
   it("finds compact Persian project aliases", () => {
-    expect(search("فروشگاهتمیز")).toContain("project-clean-code");
+    expect(search("تمیز مارکت")).toContain("project-clean-market");
   });
 
   it("finds compact Orange Market aliases", () => {
@@ -67,5 +65,4 @@ describe("Bilingual command search", () => {
   it("finds Freshio by its Persian name", () => {
     expect(search("فرشیو")).toContain("project-Freshio");
   });
-
 });

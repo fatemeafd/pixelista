@@ -97,7 +97,7 @@
   background: var(--bg);
   color: var(--text);
   direction: ltr;
-  text-align: left;
+  text-align: start;
   white-space: pre;
   overflow-x: auto;
   overflow-wrap: normal;

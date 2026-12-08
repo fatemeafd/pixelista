@@ -14,6 +14,19 @@
         if (localStorage.getItem("pixelista-theme") === "dark") {
           document.documentElement.setAttribute("data-theme", "dark");
         }
+
+        // Apply language direction + meta before paint (same key as src/i18n/i18n.ts)
+        if (localStorage.getItem("pixelista:language") === "en") {
+          document.documentElement.lang = "en";
+          document.documentElement.dir = "ltr";
+          var description = document.querySelector('meta[name="description"]');
+          if (description) {
+            description.setAttribute(
+              "content",
+              "Pixelista — a front-end bootcamp team portfolio: members, projects, and blog posts.",
+            );
+          }
+        }
       } catch (error) {
         /* storage can be blocked */
       }

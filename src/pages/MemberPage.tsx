@@ -84,7 +84,7 @@ function MemberPage() {
             href={member.linkedin}
             target="_blank"
             rel="noreferrer"
-            aria-label="LinkedIn"
+            aria-label={t("common.linkedin")}
           >
             <img src="/svg/linkedin.svg" alt="" width="28" height="28" />
           </a>
@@ -92,7 +92,7 @@ function MemberPage() {
             href={member.github}
             target="_blank"
             rel="noreferrer"
-            aria-label="GitHub"
+            aria-label={t("common.github")}
           >
             <img src="/svg/github.svg" alt="" width="28" height="28" />
           </a>

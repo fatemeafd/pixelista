@@ -126,7 +126,7 @@ function ProjectDetails() {
           <div className="project-details__links">
             {project.github && (
               <a href={project.github} target="_blank" rel="noreferrer">
-                GitHub
+                {t("common.github")}
               </a>
             )}
             {project.liveUrl && (
