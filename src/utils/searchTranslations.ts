@@ -1,10 +1,9 @@
-
 import en from "../i18n/en.json";
 import fa from "../i18n/fa.json";
 
 const projectSearchAliases: Record<string, string[]> = {
   pixelista: ["پیکسلیستا", "پیکسلستا", "Pixelistas"],
-  "clean-code": ["فروشگاه تمیز", "تمیز مارکت", "Clean Market"],
+  "clean-market": ["تمیز مارکت", "Clean Market"],
   "tracer-bullet": ["فروشگاه پرتقال", "Orange Market"],
   "digikala-website": ["دیجی کالا", "Digikala", "DigiKala"],
   "Dastresi-website-JS-project": ["فروشگاه دسترسی", "Dastrasi"],
@@ -12,10 +11,7 @@ const projectSearchAliases: Record<string, string[]> = {
   Freshio: ["فرشیو", "فرشيو", "فروشگاه فرشیو"],
 };
 
-function getTranslation(
-  resource: unknown,
-  path: string,
-): string {
+function getTranslation(resource: unknown, path: string): string {
   let value = resource;
 
   for (const key of path.split(".")) {
@@ -34,15 +30,10 @@ function getTranslation(
 }
 
 export function getSearchTranslations(path: string): string[] {
-  return [
-    getTranslation(fa, path),
-    getTranslation(en, path),
-  ].filter(Boolean);
+  return [getTranslation(fa, path), getTranslation(en, path)].filter(Boolean);
 }
 
-export function getProjectSearchTranslations(
-  projectId: string,
-): string[] {
+export function getProjectSearchTranslations(projectId: string): string[] {
   const fields = [
     "title",
     "description",
@@ -59,15 +50,11 @@ export function getProjectSearchTranslations(
   ];
 }
 
-export function getMemberNameTranslations(
-  memberSlug: string,
-): string[] {
+export function getMemberNameTranslations(memberSlug: string): string[] {
   return getSearchTranslations(`members.${memberSlug}.name`);
 }
 
-export function getMemberSearchTranslations(
-  memberSlug: string,
-): string[] {
+export function getMemberSearchTranslations(memberSlug: string): string[] {
   return [
     ...getMemberNameTranslations(memberSlug),
     ...getSearchTranslations(`members.${memberSlug}.role`),

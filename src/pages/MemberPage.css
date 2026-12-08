@@ -302,7 +302,7 @@
   .member-sidebar {
     align-items: flex-start;
     margin-bottom: 1.5rem;
-    text-align: right;
+    text-align: start;
   }
 
   .member-page h1,
