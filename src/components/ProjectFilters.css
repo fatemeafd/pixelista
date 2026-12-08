@@ -73,9 +73,22 @@
   .project-filters {
     grid-template-columns: 1fr;
   }
+
+  .project-filters input {
+    font-size: 0.875rem;
+  }
 }
 
 .project-filters input:placeholder-shown {
-  direction: rtl;
-  text-align: right;
+  direction: inherit;
+  text-align: start;
+}
+
+.project-filters input[type="search"] {
+  appearance: none;
+  padding-inline: 0.6rem;
+}
+
+.project-filters input::-webkit-search-decoration {
+  -webkit-appearance: none;
 }

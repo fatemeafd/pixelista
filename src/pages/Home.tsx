@@ -1,29 +1,32 @@
+import BlogCard from "../components/BlogCard";
+import { posts } from "../data/posts";
 import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 import ProjectCard from "../components/ProjectCard";
 import { members } from "../data/members";
 import { projects } from "../data/projects";
 import "./Home.css";
 
 const featuredProjects = projects.filter((project) => Boolean(project.image));
+const latestPosts = [...posts].reverse();
 
 function Home() {
+  const { t } = useTranslation();
+
   return (
     <main className="home-page">
       <section className="hero">
         <div className="hero-content">
-          <h1>ما Pixelista هستیم</h1>
-          <p>
-            ما یک تیم خلاق از طرحان و توسعه دهندگان هستیم که ایده های خود را با
-            پروژه های جذاب تبدیل می کنیم
-          </p>
+          <h1>{t("home.title")}</h1>
+          <p>{t("home.description")}</p>
         </div>
         <div className="hero-image">
-          <img src="/members/pixelista.webp" alt="Pixelista Team" />
+          <img src="/members/pixelista.webp" alt={t("home.teamImageAlt")} />
         </div>
       </section>
 
       <section className="team-section">
-        <h2 className="home-section__title">اعضای تیم</h2>
+        <h2 className="home-section__title">{t("home.teamTitle")}</h2>
         <div className="team-container">
           {members.map((member) => (
             <Link
@@ -32,12 +35,26 @@ function Home() {
               key={member.slug}
             >
               {member.image ? (
-                <img src={member.image} alt={member.name} loading="lazy" />
+                <img
+                  src={member.image}
+                  alt={t(`members.${member.slug}.name`, {
+                    defaultValue: member.name,
+                  })}
+                  loading="lazy"
+                />
               ) : null}
               <div className="info">
-                <div className="name">{member.name}</div>
+                <div className="name">
+                  {t(`members.${member.slug}.name`, {
+                    defaultValue: member.name,
+                  })}
+                </div>
                 {member.role ? (
-                  <div className="title">{member.role}</div>
+                  <div className="title">
+                    {t(`members.${member.slug}.role`, {
+                      defaultValue: member.role,
+                    })}
+                  </div>
                 ) : null}
               </div>
             </Link>
@@ -46,7 +63,7 @@ function Home() {
       </section>
 
       <section className="projects">
-        <h2 className="home-section__title">پروژه‌های منتخب</h2>
+        <h2 className="home-section__title">{t("home.projectsTitle")}</h2>
 
         <div className="projects-container">
           {featuredProjects.map((project) => (
@@ -55,7 +72,28 @@ function Home() {
         </div>
 
         <Link className="projects__all-link" to="/projects">
-          همه پروژه‌ها
+          {t("home.allProjects")}
+        </Link>
+      </section>
+      <section className="latest-posts">
+        <h2 className="home-section__title">{t("home.latestPostsTitle")}</h2>
+
+        <p className="latest-posts__description">
+          {t("home.latestPostsDescription")}
+        </p>
+
+        <div className="latest-posts__container">
+          {latestPosts.map((post) => {
+            const author = members.find(
+              (member) => member.slug === post.authorSlug,
+            );
+
+            return <BlogCard post={post} author={author} key={post.slug} />;
+          })}
+        </div>
+
+        <Link className="projects__all-link" to="/blog">
+          {t("home.allPosts")}
         </Link>
       </section>
     </main>

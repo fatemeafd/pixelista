@@ -1,9 +1,11 @@
+import { useTranslation } from "react-i18next";
 import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import CommandPalette from "./CommandPalette";
 import "./Header.css";
 
 function Header() {
+  const { i18n, t } = useTranslation();
   const [open, setOpen] = useState(false);
   const [dark, setDark] = useState(
     () => document.documentElement.dataset.theme === "dark",
@@ -43,10 +45,27 @@ function Header() {
             <CommandPalette />
 
             <button
+              className="language-toggle"
+              type="button"
+              aria-label={
+                i18n.language === "fa"
+                  ? "Switch to English"
+                  : "تغییر زبان به فارسی"
+              }
+              onClick={() =>
+                i18n.changeLanguage(i18n.language === "fa" ? "en" : "fa")
+              }
+            >
+              {i18n.language === "fa" ? "EN" : "FA"}
+            </button>
+
+            <button
               className="theme-toggle"
               type="button"
               aria-pressed={dark}
-              aria-label={dark ? "روشن کردن سایت" : "تیره کردن سایت"}
+              aria-label={
+                dark ? t("header.theme.light") : t("header.theme.dark")
+              }
               onClick={toggleTheme}
             >
               <img
@@ -60,7 +79,7 @@ function Header() {
             <button
               className="menu-btn"
               type="button"
-              aria-label={open ? "بستن منو" : "باز کردن منو"}
+              aria-label={t(open ? "header.closeMenu" : "header.openMenu")}
               aria-expanded={open}
               aria-controls="main-nav"
               onClick={() => setOpen(!open)}
@@ -73,19 +92,19 @@ function Header() {
         <nav
           id="main-nav"
           className={open ? "nav nav--open" : "nav"}
-          aria-label="منوی اصلی"
+          aria-label={t("header.mainNavigation")}
         >
           <NavLink to="/" end onClick={closeMenu}>
-            خانه
+            {t("header.home")}
           </NavLink>
           <NavLink to="/team" onClick={closeMenu}>
-            اعضا
+            {t("header.team")}
           </NavLink>
           <NavLink to="/projects" onClick={closeMenu}>
-            پروژه‌ها
+            {t("header.projects")}
           </NavLink>
           <NavLink to="/blog" onClick={closeMenu}>
-            وبلاگ
+            {t("header.blog")}
           </NavLink>
         </nav>
       </div>

@@ -1,4 +1,5 @@
 import { useId, useState } from "react";
+import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 import type { Member } from "../types/member";
 import "./MemberCard.css";
@@ -12,6 +13,7 @@ const MAX_VISIBLE_SKILLS = 6;
 
 function MemberCard({ member }: MemberCardProps) {
   const [emailMessage, setEmailMessage] = useState("");
+  const { t } = useTranslation();
   const [skillsOpen, setSkillsOpen] = useState(false);
   const [skillsHovered, setSkillsHovered] = useState(false);
   const skillsPopupId = useId();
@@ -21,13 +23,13 @@ function MemberCard({ member }: MemberCardProps) {
 
   async function copyEmail() {
     if (!member.email) {
-      setEmailMessage("ایمیل ندارد");
+      setEmailMessage(t("memberPage.emailMissing"));
       setTimeout(() => setEmailMessage(""), 2000);
       return;
     }
 
     await navigator.clipboard.writeText(member.email);
-    setEmailMessage("ایمیل کپی شد");
+    setEmailMessage(t("memberPage.emailCopied"));
     setTimeout(() => setEmailMessage(""), 2000);
   }
 
@@ -37,13 +39,23 @@ function MemberCard({ member }: MemberCardProps) {
         <img
           className="member-avatar"
           src={member.image}
-          alt={member.name}
+          alt={t(`members.${member.slug}.name`, {
+            defaultValue: member.name,
+          })}
           loading="lazy"
         />
-        <h2>{member.name}</h2>
+        <h2>
+          {t(`members.${member.slug}.name`, {
+            defaultValue: member.name,
+          })}
+        </h2>
       </Link>
 
-      <p className="member-role">{member.role}</p>
+      <p className="member-role">
+        {t(`members.${member.slug}.role`, {
+          defaultValue: member.role,
+        })}
+      </p>
 
       <ul className="member-skills">
         {visibleSkills.map((skill) => (
@@ -77,7 +89,9 @@ function MemberCard({ member }: MemberCardProps) {
               type="button"
               className="member-skills__trigger"
               dir="ltr"
-              aria-label={`نمایش ${hiddenSkills.length} مهارت دیگر`}
+              aria-label={t("memberPage.showMoreSkills", {
+                count: hiddenSkills.length,
+              })}
               aria-expanded={showSkills}
               aria-controls={skillsPopupId}
               onClick={() => setSkillsOpen(!skillsOpen)}
@@ -98,18 +112,22 @@ function MemberCard({ member }: MemberCardProps) {
       </ul>
 
       <Link className="member-link" to={`/team/${member.slug}`}>
-        رزومه
+        {t("memberPage.resume")}
       </Link>
 
       <p className="member-card__links">
-        <button type="button" onClick={copyEmail} aria-label="کپی ایمیل">
+        <button
+          type="button"
+          onClick={copyEmail}
+          aria-label={t("memberPage.copyEmail")}
+        >
           <img src="/svg/email.svg" alt="" width="28" height="28" />
         </button>
         <a
           href={member.linkedin}
           target="_blank"
           rel="noreferrer"
-          aria-label="LinkedIn"
+          aria-label={t("common.linkedin")}
         >
           <img src="/svg/linkedin.svg" alt="" width="28" height="28" />
         </a>
@@ -117,7 +135,7 @@ function MemberCard({ member }: MemberCardProps) {
           href={member.github}
           target="_blank"
           rel="noreferrer"
-          aria-label="GitHub"
+          aria-label={t("common.github")}
         >
           <img src="/svg/github.svg" alt="" width="28" height="28" />
         </a>

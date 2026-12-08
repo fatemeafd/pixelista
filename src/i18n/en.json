@@ -1,0 +1,438 @@
+{
+  "common": {
+    "github": "GitHub",
+    "linkedin": "LinkedIn"
+  },
+  "header": {
+    "home": "Home",
+    "team": "Team",
+    "projects": "Projects",
+    "blog": "Blog",
+    "theme": {
+      "light": "Switch to light mode",
+      "dark": "Switch to dark mode"
+    },
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "mainNavigation": "Main navigation"
+  },
+
+  "home": {
+    "teamImageAlt": "Pixelista team",
+    "title": "We are Pixelista",
+    "description": "We are a creative team of designers and developers turning our ideas into exciting projects.",
+    "teamTitle": "Our Team",
+    "projectsTitle": "Featured Projects",
+    "allProjects": "All Projects",
+    "latestPostsTitle": "Latest Posts",
+    "latestPostsDescription": "The latest experiences and articles from the Pixelista team",
+    "allPosts": "View All Posts"
+  },
+  "memberPage": {
+    "showMoreSkills": "Show {{count}} more skills",
+    "resume": "Download Resume (PDF)",
+    "copyEmail": "Copy email",
+    "emailMissing": "No email available",
+    "emailCopied": "Email copied",
+    "about": "About Me",
+    "skills": "Skills",
+    "education": "Education & Experience",
+    "projects": "Projects",
+    "noProjects": "No projects have been added yet.",
+    "posts": "Posts",
+    "noPosts": "No posts have been added yet.",
+    "notFoundTitle": "Member not found",
+    "notFoundText": "This member does not exist or the URL is incorrect.",
+    "team": "Team Members",
+    "home": "Back to Home",
+    "printResume": "Print resume"
+  },
+  "footer": {
+    "quickLinksLabel": "Quick links",
+    "description": "We are a creative team of designers and developers.",
+    "quickLinks": "Quick Links",
+    "home": "Home",
+    "team": "Team",
+    "projects": "Projects",
+    "blog": "Blog",
+    "followUs": "Follow Us",
+    "copyright": "Pixelista © 2026",
+    "tagline": "Creative minds, creative projects.",
+    "fullTeam": "Meet the Team"
+  },
+  "projectCard": {
+    "tags": "Tags",
+    "members": "Members:",
+    "viewDetails": "View details",
+    "viewProjectDetails": "View project details",
+    "showMoreTags": "Show {{count}} more tags"
+  },
+  "projectFilters": {
+    "sectionLabel": "Project filters",
+    "search": "Search",
+    "searchPlaceholder": "Project, member, technology…",
+    "member": "Team member",
+    "allMembers": "All members",
+    "invalidMember": "Invalid member:",
+    "tag": "Tag",
+    "allTags": "All tags",
+    "invalidTag": "Invalid tag:",
+    "clear": "Clear filters"
+  },
+
+  "members": {
+    "fateme": {
+      "name": "Fatemeh Ahmadi-Fard",
+      "role": "Software Test Engineer",
+      "bio": "A software test engineer experienced in test automation and performance testing, with a focus on improving product quality and system reliability. Proficient in Playwright, k6, JavaScript, TypeScript, and React, with experience in manual and API testing. Analytical, responsible, and collaborative, with leadership skills and a strong interest in continuously developing software engineering expertise.",
+      "education": [
+        "CS50x · Harvard University (2023)",
+        "Introduction to Algorithms and Programming · MFT, Tehran Institute of Technology (2023)",
+        "SQL Fundamentals · Snapp! Market",
+        "HTML & CSS (Web Design I) · MFT, Tehran Institute of Technology (2025)",
+        "Responsive Design & Bootstrap (Web Design II) · MFT, Tehran Institute of Technology (2025–2026)",
+        "JavaScript (Web Design III) · MFT, Tehran Institute of Technology (2026)",
+        "Git & GitHub · MCI Academy (2026)",
+        "Front-end Bootcamp · MCI (2026)"
+      ],
+      "projects": {
+        "clean-market": {
+          "title": "Tamiz Market",
+          "summary": "An online grocery store developed with a focus on Clean Code."
+        },
+        "digikala-website": {
+          "title": "Digikala",
+          "summary": "A redesign of the Digikala homepage front end using HTML and CSS."
+        },
+        "responsive-site": {
+          "title": "Responsive Website",
+          "summary": "A multi-page website built with Tailwind CSS as the final Web Design II project."
+        },
+        "Dastresi-website-JS-project": {
+          "title": "Dastresi",
+          "summary": "An RTL online store built with Vanilla JavaScript as the final Web Design III project."
+        },
+        "pixelista": {
+          "title": "Pixelista",
+          "summary": "A team website introducing its members, projects, and articles."
+        }
+      },
+      "posts": {
+        "why-react-router": {
+          "title": "Why Did We Choose React Router for Pixelista?"
+        },
+        "project-card-click": {
+          "title": "Should We Use CSS or React to Make an Entire Card Clickable?"
+        },
+        "nginx-not-node": {
+          "title": "Why Did We Use Nginx Instead of Node for the Final Image?"
+        },
+        "lighthouse-performance": {
+          "title": "How Did We Improve Website Performance for Lighthouse?"
+        }
+      }
+    },
+    "elena": {
+      "name": "Elena Momeni",
+      "role": "Junior Front-end Developer",
+      "bio": "I am a Computer Engineering graduate with a passion for web design and development. During the MCI Front-end Bootcamp, I gained hands-on experience with React, JavaScript, TypeScript, and developing individual and team projects. I enjoy learning new skills, working on creative projects, and combining art with technology. I am continuously improving my technical skills and developing professionally.",
+      "education": [
+        "B.Sc. in Computer Engineering · Islamic Azad University, Central Tehran Branch (2022–2026)",
+        "Front-end Bootcamp · MCI (2026)"
+      ],
+      "projects": {
+        "tracer-bullet": {
+          "title": "Portaghal",
+          "summary": "An online supermarket built with React, featuring shopping cart management."
+        },
+        "pixelista": {
+          "title": "Pixelista",
+          "summary": "A team website introducing its members, projects, and articles."
+        }
+      },
+      "posts": {
+        "page-reload-404": {
+          "title": "404 Error on Page Refresh: Causes and Solutions"
+        },
+        "search-filters-url-state": {
+          "title": "How Did We Synchronize Search and Filter State with the URL?"
+        },
+        "persian-search-normalize": {
+          "title": "Why Did We Normalize Persian Text Before Searching?"
+        }
+      }
+    },
+    "kimia": {
+      "name": "Kimia Rakei",
+      "role": "Junior Front-end Developer",
+      "bio": "I hold a Bachelor's degree in Computer Engineering, specializing in Software Engineering, and I am currently pursuing a Master's degree in Information Technology Engineering, with a focus on E-Commerce. I am passionate about front-end development and continuously improving my skills in React, JavaScript, TypeScript, HTML, and CSS. Through the MCI Front-end Bootcamp, I gained hands-on experience working on real-world projects. I am particularly interested in the intersection of web development and e-commerce, and in creating responsive, user-friendly websites and web applications that deliver seamless digital experiences.",
+      "education": [
+        "B.Sc. in Computer Engineering – Software · Yadegar-e-Imam Khomeini University (2021–2025)",
+        "M.Sc. in Information Technology Engineering – E-Commerce · Islamic Azad University, Central Tehran Branch (2025–Present)"
+      ],
+      "projects": {
+        "Freshio": {
+          "title": "Freshio",
+          "summary": "An online supermarket built with React, featuring shopping cart management."
+        },
+        "pixelista": {
+          "title": "Pixelista",
+          "summary": "A team website introducing its members, projects, and articles."
+        }
+      },
+      "posts": {
+        "team-work-distribution": {
+          "title": "How Did We Divide the Work Among Our Team?"
+        }
+      }
+    },
+    "vania": {
+      "name": "Vania Ghorbani",
+      "role": "SEO Specialist & Web Designer | Data-Driven Engineer",
+      "bio": "A specialist in developing and implementing WordPress websites using custom code and Elementor, following technical and content SEO standards. With a background in Industrial Engineering, I analyze performance data and user behavior, optimizing website structures and processes through Conversion Rate Optimization (CRO) to turn organic traffic and user engagement into measurable business results.",
+      "education": [
+        "B.Sc. in Industrial Engineering · Islamic Azad University, Science and Research Branch (2022–2026)",
+        "Front-end Bootcamp · MCI (2026)",
+        "UI/UX · MCI (2026)",
+        "Google Analytics and Search Console · Tehran Technical Complex (2023)",
+        "Jira · Ulink (2026)",
+        "Project Management · Tehran Technical Complex (2024)",
+        "WordPress Website Design · Faradars, Tehran Technical Complex, and Maktabkhooneh"
+      ],
+      "projects": {
+        "least-surprise": {
+          "title": "Least Surprise",
+          "summary": "An online supermarket built with React, featuring shopping cart management."
+        },
+        "pixelista": {
+          "title": "Pixelista",
+          "summary": "A team website introducing its members, projects, and articles."
+        }
+      },
+      "posts": {
+        "what-we-learned": {
+          "title": "What Did We Learn While Building Pixelista?"
+        }
+      }
+    }
+  },
+  "blog": {
+    "title": "Pixelista Blog",
+    "description": "Articles and experiences from the Pixelista team members"
+  },
+  "blogPost": {
+    "codeExample": "Code example",
+    "notFoundTitle": "Article not found",
+    "notFoundText": "This post does not exist or the URL is incorrect.",
+    "backToBlog": "Back to Blog",
+    "backToHome": "Back to Home",
+    "otherPosts": "Other Posts",
+    "readingTime": "About {{count}} min read"
+  },
+  "projectDetails": {
+    "notFoundTitle": "Project not found",
+    "notFoundText": "This project does not exist or the ID is incorrect.",
+    "backToProjects": "Back to Projects",
+    "backToHome": "Back to Home",
+    "problem": "Problem",
+    "solution": "Solution",
+    "tools": "Tools and Technologies",
+    "lessonsLearned": "Lessons Learned",
+    "developers": "Developers",
+    "viewWebsite": "Visit Website"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The address is incorrect, or this member, project, or post does not exist.",
+    "backToHome": "Back to Home",
+    "team": "Team Members"
+  },
+
+  "team": {
+    "title": "Team Members"
+  },
+
+  "blogPosts": {
+    "css-print-styles": {
+      "title": "How Can We Make a Web Page Print-Friendly with CSS?",
+      "excerpt": "Features such as @media print and @page allow us to prepare web pages for printing and saving as PDF without changing the original appearance of the website.",
+      "date": "15 Azar 1405",
+      "tags": [
+        "CSS",
+        "React",
+        "Print Styles",
+        "Technical Experience",
+        "Web Design"
+      ],
+      "content": "Most websites are designed for viewing on a screen, but sometimes users need to print the information on a page or save it as a PDF. In these situations, the usual appearance of a website is not always suitable for printing. Menus, buttons, background colors, images, and large gaps can make the printed output cluttered and disorganized.\n\nOne simple solution is to use CSS features specifically designed for printing. This allows us to create a separate, print-friendly layout without changing the original appearance of the website.\n\n## 1. Using a Print Media Query\n\nIn CSS, we can use @media print to define styles that apply only when the page is printed. For example, on a profile page we can hide the header, footer, and interactive buttons:\n\n```css\n@media print {\n  .header,\n  .footer,\n  .print-button {\n    display: none !important;\n  }\n}\n```\n\nThis removes unnecessary elements while preserving the main content of the page, so users see only the information they need when printing.\n\n## 2. Setting Page Size and Margins\n\nAn important consideration when designing a print layout is the paper size and the distance between the content and the edges of the page. With @page, we can set the paper size to A4 and define suitable margins:\n\n```css\n@page {\n  size: A4;\n  margin: 18mm;\n}\n```\n\nThese settings help place the content in a more suitable area and keep it away from the edges of the paper. Choosing appropriate margins also helps prevent text and important sections from being cut off during printing.\n\n## 3. Adjusting Spacing and Preventing Sections from Breaking Across Pages\n\nSometimes a project card or an important section of a page is split across two printed pages. The break-inside: avoid property can help prevent this whenever possible:\n\n```css\n@media print {\n  .project-card {\n    break-inside: avoid;\n  }\n}\n```\n\nWe can also adjust the spacing between headings, paragraphs, and sections in print mode. Font sizes and line spacing should be chosen to make the text easy to read on paper.\n\n## 4. Implementing Printing in React\n\nIn React projects, we can use the window.print() function to open the browser's print dialog. For example:\n\n```tsx\n<button onClick={() => window.print()}>\n  Print version\n</button>\n```\n\nClicking this button opens the browser's print preview, where users can print the page or save it as a PDF. Combining this feature with print-specific CSS is a simple and practical way to add printing to different pages.\n\n## 5. Checking Print Preview Before Printing\n\nAfter writing the styles, it is important to check the print preview. Some images might not appear, spacing may be unsuitable, or a section may be placed in an undesirable position on the page. Therefore, we should review the output before publishing and adjust image sizes, margins, and spacing between sections if necessary.\n\n## Conclusion\n\nDesigning a suitable print layout is an important detail in improving a website's user experience. Using @media print, @page, and properties such as break-inside allows us to produce a more organized print output without changing the original appearance of the website.\n\nIn Pixelista, we used this approach to prepare team member profile pages for printing. Our goal was to keep the main information readable and hide unnecessary elements in the printed version. This experience showed us that even a few simple CSS rules can add a practical and useful feature to a website."
+    },
+    "why-react-router": {
+      "title": "Why Did We Choose React Router for Pixelista?",
+      "excerpt": "React Router or TanStack Router: which option was more suitable for Pixelista? In this article, we explain why we chose React Router and how we used it to manage the project's routes.",
+      "content": "In the Pixelista project, we needed a routing solution to manage the website's routes. The two options we considered were React Router and TanStack Router. Both libraries provide powerful features for managing routes in React, but we eventually chose React Router.\n\n## Why React Router?\n\nOne of the main reasons for choosing React Router was its ease of getting started and our greater familiarity with its structure and concepts. It is a well-known solution for routing in React projects and has extensive documentation and learning resources.\n\nOn the other hand, TanStack Router is also a powerful option that offers features such as Type-Safe Routing. This means that routes, parameters, and their related information can be defined and checked more precisely with TypeScript. This feature can be a significant advantage in projects with more complex routing structures.\n\nHowever, Pixelista's current requirements did not require this level of complexity. For our project structure, React Router provided the features we needed with less complexity and a simpler setup. Therefore, our choice was based more on the actual needs of the project than on the number of features offered by a library.\n\n## How Did We Use React Router in Pixelista?\n\nUsing React Router, we defined a specific route for each main section of the website. For example:\n\n- Home page: /\n- Team members: /team\n- Projects: /projects\n- Blog: /blog\n\nOne of the important features we used in the project was dynamic routing. We used the /team/:slug route to display team member details and /projects/:id to display project details.\n\nThis approach allowed us to use a shared component instead of creating a separate component for every team member or project. The component displays the relevant information based on the route parameter.\n\n## Route Structure and Error Handling\n\nThe main application routes are defined in the App.tsx file, and each route is connected to its corresponding component. We also added a NotFound route to handle invalid URLs, so users receive an appropriate message when they visit a page that does not exist and can return to the main sections of the website.\n\nReact Router also allowed us to navigate between pages without reloading the entire page. This made the website experience smoother.\n\n## Conclusion\n\nWhen choosing between React Router and TanStack Router, neither can be considered universally better. TanStack Router, with features such as Type-Safe Routing, is an attractive option for projects that require greater control and consistency between routes and TypeScript.\n\nHowever, for Pixelista, React Router was a more suitable choice because of its simple implementation, extensive learning resources, and ability to cover the project's current needs.\n\nThis experience reminded us that when choosing technical tools, being newer or having more features does not necessarily mean being better. What matters is choosing a tool that matches the actual needs and complexity of the project.",
+      "date": "8 Azar 1405",
+      "tags": ["React Router", "TanStack Router", "React", "Technical Decision"]
+    },
+    "page-reload-404": {
+      "title": "404 Error When Refreshing a Page: Causes and Solutions",
+      "excerpt": "An overview of the differences between client-side and server-side routing, dynamic routes, and why 404 errors occur when refreshing pages in React applications.",
+      "content": "One of the important challenges in developing Single Page Applications (SPAs) is the difference between client-side routing and server-side routing. This difference can cause a page to display correctly while navigating through the website but return a 404 error when the browser is refreshed.\n\n## Routing in the Pixelista Project\n\nIn the Pixelista project, we used React Router to manage the website's different routes. In the projects section, which I was responsible for developing, I created a dynamic route for each project in addition to the main projects page.\n\nFor example, the /projects route displays the list of projects, /projects/:id displays the details of a specific project, and /team/:slug displays the dedicated page for each team member.\n\nUsing useParams, the project ID is extracted from the page URL, and the corresponding project information is found among the available data.\n\nWe also synchronized the search and filter states with the URL so that users could return to their previous search results when navigating back from a project details page.\n\n## Why Does a 404 Error Occur When Refreshing a Page?\n\nIn a React application, when using the Link component, navigation happens on the client side, so there is no need to request a new HTML page from the server.\n\nHowever, when a user reloads the page or directly enters the URL of an internal page in the browser, a new request is sent to the server.\n\nIf the server is not configured to support SPA routes, it may look for a file or directory with the same URL. Since it cannot find one, it returns a 404 error, even though the route is completely valid in React Router.\n\n## What Is the Solution?\n\nThe solution is to use an SPA Fallback mechanism in the server or deployment service configuration. With this approach, requests for internal application routes are redirected to the index.html file, allowing React to run and React Router to display the appropriate page.\n\nHowever, a server-side 404 error is different from the NotFound page inside the application. For example, in the Pixelista project details section, if the entered ID does not belong to any project, the application itself displays an appropriate message to the user.\n\n## What I Learned from This Project\n\nImplementing dynamic routes, managing search state in the URL, and checking how pages behave when users directly access an address helped me develop a better understanding of routing in React applications.\n\nThe most important lesson for me was that working links in the development environment do not necessarily guarantee that all routes will work correctly after deployment.\n\nTesting direct routes, page reloads, browser Back and Forward buttons, and invalid URLs is an important part of developing and testing a Single Page Application.",
+      "date": "9 Azar 1405",
+      "tags": [
+        "React",
+        "React Router",
+        "SPA",
+        "Bug Fixing",
+        "Technical Experience"
+      ]
+    },
+    "team-work-distribution": {
+      "title": "How Did We Divide the Work Among Ourselves?",
+      "excerpt": "How did we divide tasks among team members and turn different parts of Pixelista into a unified product through coordination and collaboration?",
+      "content": "When we started developing Pixelista, one of our first challenges was dividing tasks among team members. We wanted everyone to have clear responsibilities so that tasks could progress in parallel and conflicting changes could be avoided. At the same time, all team members needed to share an understanding of the project's goals and how we would work together.\n\n## Dividing the Sections\n\nFirst, we identified the main sections of the project, from the home, team, projects, and blog pages to shared elements such as the header, footer, and general styles. Then, based on each member's responsibilities and interests, we divided the tasks so that everyone could focus on a specific area. This helped different parts of the project move forward without constantly depending on one another.\n\n## Agreeing on Shared Conventions\n\nHowever, dividing the work was not enough on its own. To make sure all sections would eventually work together consistently, we needed to agree on things such as folder structure, route naming, data structures, and the shared design of pages. Having these conventions in place helped everyone follow the same patterns during development and reduced problems when merging code.\n\n## Coordination During Development\n\nThroughout development, we solved problems through discussions, Pull Request reviews, and learning from one another's experience. Sometimes a change in one section affected another part of the project. That is why reviewing changes before merging was very important. We also tried to discuss problems with the relevant team members instead of working through them separately.\n\n## Getting to Know Each Other's Work\n\nAnother outcome of this collaboration was becoming more familiar with different parts of the project. Although everyone had specific responsibilities, we had opportunities to understand each other's code, technical decisions, and the overall application structure. This helped us gain a better understanding of the product we were building together.\n\n## Conclusion\n\nUltimately, we learned that dividing tasks is not just about assigning responsibilities. Continuous communication, coordination, and accountability are what allow separate tasks to come together and form a unified product.",
+      "date": "10 Azar 1405",
+      "tags": ["Team Experience", "Collaboration"]
+    },
+    "pixelista-bilingual": {
+      "title": "How Did We Make Pixelista Bilingual? Tools and Implementation of Persian and English Support",
+      "excerpt": "How did we implement Persian and English language switching in Pixelista using i18next and react-i18next?",
+      "content": "As Pixelista developed, we decided to make the website available in two languages: Persian and English.\n\n## The Tools We Used\n\nTo implement this feature, we used i18next and react-i18next.\n\nUsing the useTranslation hook, we accessed the t function to display the appropriate text based on the active language.\n\n## Translation File Structure\n\nWe created two JSON files to manage the text:\n\n- fa.json for Persian text\n- en.json for English text\n\n## Implementing Language Switching\n\nUsing the changeLanguage method in i18next, we enabled switching between Persian and English.\n\n## Managing Text Direction\n\nPersian is written from right to left (RTL), while English is written from left to right (LTR).\n\nTo keep the page direction consistent with the selected language, we updated the dir attribute of the HTML element based on the active language.\n\n## Conclusion\n\nMaking Pixelista bilingual was not just about translating text. It also required managing translations, switching languages, controlling page direction, and handling dynamic information.",
+      "date": "10 Azar 1405",
+      "tags": [
+        "React",
+        "TypeScript",
+        "i18next",
+        "react-i18next",
+        "Technical Experience"
+      ]
+    },
+    "what-we-learned": {
+      "title": "What Did We Learn While Building Pixelista?",
+      "excerpt": "Pixelista was more than just a React practice project. It was an opportunity to experience teamwork, technical decision-making, and the challenges of developing a real product.",
+      "content": "Building Pixelista gave us an opportunity to apply what we had learned in a real project. Unlike individual exercises, this time reaching our goal required not only technical skills but also teamwork and coordination. Each of us had specific responsibilities, but the final result depended on everyone's participation and support.\n\n## Challenges We Faced Along the Way\n\nDuring development, we worked on different areas such as user interface design, route management, data integration, and component development. Things did not always go as expected. Sometimes a page did not display correctly on mobile devices, or team members' changes conflicted after branches were merged.\n\n## Conventions That Helped Reduce Errors\n\nSolving these problems required reviewing the code, identifying the root cause, and discussing issues with other team members. Over time, we realized how much consistent naming, a clear folder structure, shared conventions, and meaningful commit messages could reduce errors and confusion. We also learned to consider how changes might affect other parts of the project before implementing them.\n\n## Technical Experience\n\nFrom a technical perspective, we had the opportunity to work with concepts such as React and TypeScript, component design, React Router, and the Build and Deploy process using Docker. We also encountered details such as managing NotFound pages, handling routes after a refresh, and responsive design, which we might not have paid as much attention to in smaller projects.\n\n## Conclusion\n\nUltimately, Pixelista showed us that developing a product is about more than writing code. Planning, choosing the right tools, effective communication, reviewing changes, and continuous improvement are also important parts of the process.\n\nThis project was more than a final deliverable for us. It was an experience that helped us improve technically, act more responsibly when making decisions, and better understand the importance of collaboration in building a shared product.",
+      "date": "11 Azar 1405",
+      "tags": ["Team Experience", "Development Experience"]
+    },
+    "project-card-click": {
+      "title": "CSS or React: Which Is Better for Making the Entire Card Clickable?",
+      "excerpt": "I had two ways to open a project's details page by clicking anywhere on its card. The CSS approach was simpler, but I eventually chose React's onClick.",
+      "content": "On the home page, I wanted users to be able to click anywhere on a project card and navigate to that project's details page. I had two possible approaches to implement this behavior.\n\n## First Approach: Extending the Link Across the Entire Card with CSS\n\nThe View Details button was already a link. I could use an invisible overlay to extend its clickable area across the entire card. This way, clicking the title, image, or description would also take users to the project details page without adding any JavaScript code.\n\nTo keep the project members' links independent, I only needed to place them in a layer above the overlay.\n\nThis approach seemed simpler and more lightweight, but it had a problem: the invisible layer covered elements such as the title, description, and the +3 label, preventing their tooltips from appearing on hover.\n\nAlso, because the entire card effectively became part of the same link, hovering over any part of the card triggered the hover state of the button at the bottom, even when the mouse pointer was not actually over the button.\n\n## Second Approach: Using onClick in React\n\nWith this approach, I placed the onClick event directly on the card and used useNavigate to navigate users to the project's details route.\n\nThere was another detail to consider: if users had filtered or searched the project list, I wanted their previous state to be preserved when they returned to the list. For this reason, I also kept the search parameters in the new route.\n\nThe View Details button still has its own independent link. To prevent the card's click event from running at the same time, I used stopPropagation on the button. I did the same for the project members' links so that clicking a member's name would navigate to that member's page instead of the project details page.\n\nThis approach required a few additional lines of JavaScript, but it kept the interactive behavior of the card's elements independent. Tooltips worked correctly, and the button's hover state changed only when the pointer was actually over the button.\n\n## Which Approach Did I Choose?\n\nIn the end, I chose the second approach.\n\nThe CSS method was shorter, but code simplicity alone is not a good criterion for choosing a solution. In this case, using onClick gave me more control over the card's behavior and allowed existing features, such as tooltips and member links, to continue working without interference.\n\nSometimes writing a few extra lines of code is a more reasonable choice when it preserves the correct and independent behavior of user interface elements.",
+      "date": "13 Azar 1405",
+      "tags": ["React", "CSS", "Technical Decision"]
+    },
+    "nginx-not-node": {
+      "title": "Why Did We Use nginx Instead of Node for the Final Image?",
+      "excerpt": "For deploying Pixelista, I used Node for the build process but nginx to serve the final version. In this article, I explain why we separated these stages and how we solved the 404 error when refreshing pages.",
+      "content": "When I decided to deploy Pixelista using Docker, I realized that we had two different tasks: first, we needed to build the final website files, and then we needed to make them available to users.\n\nFor the first stage, we need Node.js and npm. However, in the second stage, once the files are ready, we no longer need the Node environment or development tools. This led me to use a Multi-stage Build instead of a single image.\n\n## First Approach: Using Node for Every Stage\n\nAfter running npm run build, I could have kept the same Node container to serve the output files. This seemed simpler because every step would happen in a single image.\n\nHowever, there was a problem: the final image would still include Node.js, npm, and dependencies that were only needed to build the project. After generating the dist folder, we no longer needed these tools.\n\nIn fact, keeping all development and build tools in the final environment is unnecessary when serving a static website.\n\n## Second Approach: Using a Multi-stage Build\n\nI used two separate stages in the Dockerfile.\n\n## Stage One: Building with Node\n\nIn the first stage, the node:22-alpine image is used. First, the package.json and package-lock.json files are copied. Then, the project dependencies are installed by running npm ci. Finally, npm run build generates the final files in the dist folder.\n\n## Stage Two: Serving the Website with nginx\n\nIn the second stage, I chose nginx:alpine as the final environment. Only the dist folder and the nginx.conf configuration file are copied from the previous stage.\n\nThis way, the source code, node_modules, and tools required for building the project are not included in the final image, and nginx only serves the prepared static files.\n\nBesides making the final image smaller, this approach also reduces the dependencies in the runtime environment.\n\n## The 404 Error on Refresh and the Role of nginx\n\nAfter configuring Docker, one more important issue remained: managing React Router routes.\n\nIn a React application, routes such as /projects/1 or /team/fateme are usually not actual files or directories on the server. When users navigate between pages inside the application, React Router handles the route changes.\n\nHowever, if users directly open one of these URLs or refresh the page, the request is sent to nginx. By default, nginx looks for a file or directory with the same path. Since no such file exists, it returns a 404 response.\n\nTo solve this problem, I used the following directive in the nginx.conf file:\n\ntry_files $uri $uri/ /index.html;\n\nThis directive tells nginx to first check whether the requested path exists as an actual file or directory. If it does not exist, nginx returns the index.html file.\n\nAfter index.html loads, the React application runs and React Router displays the appropriate page based on the current URL.\n\nHowever, this does not mean that the application's NotFound page is removed. If the requested path is not an actual static file, the request reaches React. The application then checks whether the route and ID are valid. If the requested project or team member does not exist, the NotFound page is displayed.\n\n## I Also Check This in CI\n\nTo make sure Docker problems are not discovered only at deployment time, I configured two separate jobs in GitHub Actions.\n\nThe first job is responsible for running lint, test, and build to check code quality and correctness.\n\nThe second job runs the docker build command to make sure the Dockerfile and the required configuration are also correct.\n\nThis way, if there is a problem with the image-building process, it can be detected before the Pull Request is merged.\n\n## Conclusion\n\nThis experience showed me that choosing the right tool for each stage of development and deployment can make the project structure simpler and the deployment process more reliable.\n\nSometimes optimization is not just about writing less code. It is about using each tool in the right place.",
+      "date": "14 Azar 1405",
+      "tags": ["Docker", "nginx", "CI/CD", "Technical Decision"]
+    },
+    "lighthouse-performance": {
+      "title": "How Did We Improve Website Performance for Lighthouse?",
+      "excerpt": "We improved Pixelista's performance by optimizing images, using lazy loading, and reducing font file sizes without making the project structure more complicated.",
+      "content": "After deploying Pixelista on Vercel, the first Lighthouse run showed a Performance score of around 75. To reach the required score, we needed to increase it to 90 or higher. The results showed that resource sizes and browser processing were among the most important areas that needed improvement.\n\n## We Set the Right Priorities\n\nThe FCP and LCP metrics were relatively good, but Total Blocking Time and Speed Index needed improvement. Instead of making complex architectural changes, we focused on optimizing resources.\n\n## We Reduced Image Sizes\n\nWe converted team member and home page images to WebP, reduced their dimensions to match their display sizes, and removed unnecessary JPEG versions. As a result, the total image size dropped from around 590 KB to less than 200 KB.\n\n## We Managed Image Loading\n\nWe used loading=\"lazy\" for images lower down the page and for cards so they would only load when needed. We kept the main Hero image without Lazy Loading to avoid delaying the initial page display.\n\n## We Removed Unnecessary Fonts\n\nWe only needed the Regular and Bold weights out of the four Shabnam font weights. By removing the Thin and Light weights, we reduced the size of loadable resources by around 80 KB.\n\n## Two Improvements for SEO\n\nWe added a meta description to the page and correctly created the robots.txt file so search engine crawlers could receive instructions about accessing the pages.\n\n## Why Didn't We Use React.lazy?\n\nWe also considered this solution, but for now, we preferred to avoid making the App structure more complicated and focused first on simpler and more effective changes.\n\n## Conclusion\n\nImproving performance does not always require major changes. Sometimes optimizing images, removing unnecessary resources, and managing their loading can make a significant difference. However, running Lighthouse again is an important part of verifying the results.",
+      "date": "14 Azar 1405",
+      "tags": ["Performance", "Lighthouse", "WebP", "Optimization"]
+    },
+    "search-filters-url-state": {
+      "title": "How Did We Synchronize Search and Filter States with the URL?",
+      "excerpt": "Our experience implementing search and filter state management with the URL, preserving results during navigation, and managing browser history in the Pixelista project.",
+      "content": "One of my responsibilities in developing Pixelista was implementing the projects section, search, filters, and project details pages. One of the main challenges in this section was preserving the user's selections when navigating between pages.\n\n## Where Did the Problem Start?\n\nImagine a user searches for a term on the projects page and selects a filter for a team member or a specific technology. Then, the user clicks on a project to view more information about it.\n\nIf search and filter states are not managed correctly, the user's previous selections may be lost when returning to the projects page. As a result, the user has to enter the search term and select the filters again.\n\n## Why Was useState Not Enough on Its Own?\n\nOne common way to manage state in React is by using useState. With this approach, we can store the search term and selected filters in a component's internal state.\n\nHowever, if the component is removed from the page structure during navigation, its internal state may be lost. Also, storing information only in useState means that the user's selections cannot be restored or shared through the page URL.\n\nFor this reason, I decided to use the URL as the main source of truth for search and filter states.\n\n## Managing State with useSearchParams\n\nIn Pixelista, I used the useSearchParams hook from React Router. This tool allows us to read and update search parameters in the URL.\n\nI used three parameters to manage the filters:\n\n- q: the user's search term\n- member: the selected team member\n- tag: the selected tag or technology\n\nFor example, the page URL could look like this:\n\n```\n/projects?q=React&member=elena\n```\n\nIn the Projects.tsx file, these parameters are read directly from the URL, and the filterProjects function uses them to determine the appropriate results.\n\nThis means there is no need to maintain a separate useState value for these same filters.\n\n## Updating and Cleaning URL Parameters\n\nTo change the filter states, I used the updateFilters function. This function first creates a copy of the current URL parameters and then updates it with the new values.\n\nIf a filter value is empty, its corresponding parameter is removed using the delete method. As a result, the page URL does not contain empty or unnecessary parameters.\n\nBefore updating the URL, the new parameters are also compared with the current ones. This prevents unnecessary navigation when the values are already the same.\n\n## Managing Browser History\n\nAnother important point was how search changes were recorded in browser history.\n\nIf a new history entry were created for every typed character, users might have to press the Back button several times to return to a previous state.\n\nTo prevent this behavior, when only a non-empty search term is changing, I used the replace option in setSearchParams. Instead of creating a new history entry, this option replaces the current entry.\n\nIn contrast, changing the team member filter, changing tags, and clearing all filters can be recorded as separate states in browser history.\n\n## Preserving Filters When Opening a Details Page\n\nIn the ProjectCard component, I used useLocation to access the current URL. When creating the project details route, the location.search value is added to the end of the project path.\n\nThis ensures that search and filter parameters are not lost when navigating to a project details page.\n\nIn the ProjectDetails.tsx file, the link back to the projects page is also created using these same parameters.\n\nAs a result, after viewing a project's details, users can return to exactly the same search results and previous filters.\n\n## Benefits of Storing State in the URL\n\nSynchronizing search and filter states with the URL has several important benefits:\n\n- Preserving search state when navigating between pages\n- Restoring filters after refreshing the page\n- Sharing links to search results\n- Better management of browser history and Back and Forward buttons\n- Removing unnecessary parameters from the page URL\n- Improving the user experience\n\nHowever, not every application state should be stored in the URL. This approach is more suitable for information related to searching, filtering, navigation, and how content is displayed.\n\n## What I Learned from This Experience\n\nImplementing this feature in Pixelista helped me better understand the difference between a component's internal state and state related to routing.\n\nI also learned that developing a feature is not limited to making it work under initial conditions. Its behavior during navigation, page refreshes, filter changes, and the use of browser buttons is equally important.\n\nSometimes a small decision about state management can have a significant impact on a product's quality and user experience.",
+      "date": "14 Azar 1405",
+      "tags": [
+        "React",
+        "React Router",
+        "URL State",
+        "Search & Filters",
+        "Technical Experience"
+      ]
+    },
+
+    "persian-search-normalize": {
+      "title": "Why Did We Normalize Persian Search Text Before Comparing It?",
+      "excerpt": "\"کالا\" and \"كالا\" may look identical to users, but they are different in string comparisons. Before searching, we normalized both the text and the search query into a consistent format.",
+      "content": "On the Projects page and in the command palette, users enter a search query, and we compare it with project titles, descriptions, and member names. If we performed this comparison directly on the original text, many valid searches would return no results.\n\n## Where Does the Problem Come From?\n\nIn Persian, a single letter can have different Unicode representations. The Persian letter \"ک\" and the Arabic letter \"ك\", the Persian letter \"ی\" and the Arabic letter \"ي\", and \"نرم‌افزار\" written with a half-space versus \"نرم افزار\" written with a regular space may look the same to users. However, they are different in string comparisons. Numbers have the same issue: \"نسخه ۲\" and \"نسخه 2\" are not identical either.\n\n## Approach 1: Direct Comparison\n\nThe simplest approach was to search for the query exactly as the user typed it within the text. This method is straightforward, but it only works when the user enters exactly the same characters that are stored. For a Persian-language website, this is not a realistic assumption.\n\n## Approach 2: Normalizing Both Sides\n\nThe normalizeText function converts both the text and the search query into a consistent format before comparing them. First, we use the NFKC Unicode normalization standard to unify compatible Unicode character forms. Then, we apply the following changes:\n\n- Arabic \"ي\" and \"ك\" are converted to Persian \"ی\" and \"ک\".\n- Different forms of \"ا\" are converted to the standard Alef.\n- Diacritics and the Tatweel character are removed.\n- Half-spaces are converted into regular spaces.\n- Persian and Arabic numerals are converted to English digits.\n- English letters are converted to lowercase, and extra spaces are reduced to single spaces.\n\nThe matchesSearch function then uses this function to normalize both sides before comparison. If all the words in the query appear in the text, the result is accepted, regardless of word order. We also perform a comparison without spaces, so that \"فروشگاهاینترنتی\" matches \"فروشگاه اینترنتی\", and \"پروژه ها\" matches \"پروژه‌ها\".\n\nThe same function is used both in project filtering and in command palette search, ensuring consistent behavior in both places.\n\n## We Locked This Behavior in with Tests\n\nTo make sure the search works correctly, we wrote 20 unit tests for the normalizeText and matchesSearch functions using Vitest.\n\nThese tests cover cases such as differences between Persian and Arabic letters, half-spaces, diacritics, Tatweel, Persian and Arabic numerals, different word orders, queries without spaces, and unrelated search terms.\n\nIf we change the comparison logic in the future and one of these behaviors stops working, the tests will help us detect the issue before release.\n\n## Conclusion\n\nSearch should accept the form that users actually type, not just one specific stored spelling. Normalizing text before comparison requires a little extra code, but without it, Persian search would remain incomplete in practice.",
+      "date": "15 Azar 1405",
+      "tags": ["Search", "Persian", "Technical Decision"]
+    }
+  },
+
+  "projects": {
+    "title": "Our Projects",
+    "description": "Explore the projects we have developed, the technologies we have used, and the challenges we have solved along the way.",
+    "count": "Showing {{results}} of {{total}} projects",
+    "emptyTitle": "No projects found",
+    "emptyDescription": "No projects match your search. Try changing your search term or filters.",
+    "items": {
+      "pixelista": {
+        "title": "Pixelista",
+        "description": "A collaborative website showcasing team members, resumes, projects, and technical articles.",
+        "problem": "The need for a unified platform to showcase team members' skills and portfolios.",
+        "solution": "Developing a responsive website with a component-based architecture, dynamic routing, and project search and filtering capabilities.",
+        "lessonsLearned": "Collaborative development, Git branch management, reusable component design, URL-based state management, and software testing."
+      },
+      "clean-market": {
+        "title": "Clean Market Online Grocery Store",
+        "description": "An online grocery store focused on clean code, readable architecture, and a smooth shopping experience.",
+        "problem": "The need to build an online supermarket with a simple user interface while following Clean Code principles to keep the application maintainable and scalable.",
+        "solution": "Building the store with React and TypeScript, implementing routing with TanStack Router, managing the shopping cart with Context and useReducer, managing the theme and search with Zustand, using a multi-stage Docker and nginx setup, and deploying automatically to Vercel through GitHub Actions.",
+        "lessonsLearned": "Meaningful naming, separation of concerns, shopping cart state management, containerizing static builds, and setting up a CI/CD pipeline for repeatable deployments."
+      },
+      "digikala-website": {
+        "title": "Digikala Website Redesign",
+        "description": "Recreating the Digikala homepage frontend using HTML and CSS as the final project for Web 1.",
+        "problem": "The need to practice semantic HTML, CSS layouts, responsive design, and building a multi-section landing page based on a real website.",
+        "solution": "Implementing an RTL homepage with sections such as the header, stories, slider, special offers, categories, product carousels, magazine, and footer, along with a separate login page and Swiper carousels.",
+        "lessonsLearned": "Structuring large pages with semantic HTML, organizing modular CSS with @import, using Flexbox and positioning, creating RTL layouts for Persian content, and integrating a slider library."
+      },
+      "responsive-site": {
+        "title": "Responsive Marketing Website",
+        "description": "A multi-page digital agency marketing website inspired by Finsweet, developed as the final project for Web Design 2.",
+        "problem": "The need to practice mobile-first design, modern layouts, and component-based styling with Tailwind CSS in a multi-page website.",
+        "solution": "Building the Home, About, Features, Pricing, FAQ, Blog, Contact, and Privacy pages using Tailwind CSS v4, Flowbite components, a Swiper slider, Vite for building, and automated deployment to GitHub Pages.",
+        "lessonsLearned": "Creating responsive layouts with Tailwind utility classes, mobile-first design and breakpoints, building multi-page structures with Vite, reusable navigation and footer components, interactive components, and static deployment through a build process."
+      },
+      "Dastresi-website-JS-project": {
+        "title": "Dastrasi Online Store (JavaScript Project)",
+        "description": "A Persian RTL online store homepage inspired by Dastrasi, developed as the final project for Web Design 3 with a focus on JavaScript.",
+        "problem": "The need to practice dynamic user interfaces, data-driven navigation, and interactive sliders using Vanilla JavaScript.",
+        "solution": "Building an e-commerce homepage with a multi-level menu generated from JSON, Swiper sliders, a daily deal countdown timer, Tailwind CSS v4, Vite for building, and automated deployment to GitHub Pages.",
+        "lessonsLearned": "Creating interactive UI with Vanilla JavaScript and ES modules, dynamically rendering HTML from JSON, integrating Swiper with RTL layouts, organizing projects with Vite, combining Tailwind with custom classes, and managing DOM events."
+      },
+      "tracer-bullet": {
+        "title": "Orange Online Grocery Store (Tracer Bullet)",
+        "description": "An online supermarket where users can browse products and manage their shopping carts.",
+        "problem": "The need to design an online store with a suitable user interface and shopping state management.",
+        "solution": "Building the store with React, implementing routing and shopping cart state management, connecting to an API, and deploying with Docker and Vercel.",
+        "lessonsLearned": "State management, advanced routing, API communication, incremental development, containerization, and automated deployment."
+      },
+      "Freshio": {
+        "title": "Freshio Online Grocery Store",
+        "description": "A responsive online grocery store featuring product categories and a shopping cart that allows users to add, remove, and update product quantities.",
+        "problem": "The need for a responsive design that works properly on mobile phones, tablets, and desktops. Users also needed a way to find products quickly among different categories, manage their shopping carts, and view product information such as images, names, and prices in an organized way.",
+        "solution": "Designing a responsive user interface for different screen sizes, organizing products into categories for easier browsing, implementing an interactive shopping cart for adding, removing, and updating product quantities, and creating dedicated product cards with a simple, user-friendly shopping experience.",
+        "lessonsLearned": "Learning responsive design for mobile, tablet, and desktop screens; building reusable components in React; dynamically displaying products with map; managing state with useState; passing data through Props; and handling user interactions."
+      },
+      "least-surprise": {
+        "title": "Least Surprise Online Grocery Store",
+        "description": "A Persian RTL online grocery store focused on providing a simple and smooth shopping experience.",
+        "problem": "The need to build a practical online store where users can browse products and manage their shopping carts.",
+        "solution": "Developing the store with React and TypeScript, implementing different pages and routes, managing shopping cart state, and designing a responsive user interface.",
+        "lessonsLearned": "Practicing component-based development, state management, routing, code organization, and project deployment."
+      }
+    }
+  },
+  "commandPalette": {
+    "trigger": "Quick Access",
+    "title": "Quick Access",
+    "search": "Search",
+    "placeholder": "What are you looking for?",
+    "noResults": "No results found",
+    "close": "Close",
+    "categories": {
+      "page": "Page",
+      "project": "Project",
+      "member": "Team Member"
+    }
+  }
+}

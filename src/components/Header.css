@@ -108,7 +108,9 @@
   font-weight: 500;
   padding: 0.2rem 0;
   border-bottom: 2px solid transparent;
-  transition: color 0.2s ease, border-color 0.2s ease;
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease;
 }
 
 .nav a:hover {
@@ -237,6 +239,27 @@
   }
 }
 
+.language-toggle {
+  padding: 8px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.language-toggle:hover {
+  background: var(--surface);
+}
+
+.language-toggle:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
 @media (max-width: 360px) {
   .header__inner {
     padding-inline: 0.6rem;
@@ -264,7 +287,59 @@
     padding-inline: 0.45rem;
   }
 
+  .language-toggle {
+    padding-inline: 0.45rem;
+  }
+
   .header__actions .command-palette-trigger > button {
     padding-inline: 0.4rem;
+  }
+}
+
+@media (max-width: 340px) {
+  .header__inner {
+    padding-inline: 0.4rem;
+  }
+
+  .header__top {
+    gap: 0.25rem;
+  }
+
+  .brand {
+    flex-shrink: 0;
+    gap: 0.25rem;
+    font-size: 0.85rem;
+  }
+
+  .brand img {
+    width: 24px;
+    height: 24px;
+  }
+
+  .header__actions {
+    gap: 0.2rem;
+  }
+
+  .theme-toggle,
+  .menu-btn {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .language-toggle {
+    padding: 0.35rem 0.4rem;
+    font-size: 0.75rem;
+  }
+
+  .header__actions .command-palette-trigger > button {
+    padding: 0.35rem;
+    font-size: 0.7rem;
+  }
+
+  .language-toggle:focus-visible,
+  .theme-toggle:focus-visible,
+  .menu-btn:focus-visible,
+  .header__actions .command-palette-trigger > button:focus-visible {
+    outline-offset: -2px;
   }
 }

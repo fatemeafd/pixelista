@@ -1,4 +1,5 @@
 import { useSearchParams } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 import ProjectCard from "../components/ProjectCard";
 import ProjectFilters from "../components/ProjectFilters";
 import { projects } from "../data/projects";
@@ -12,7 +13,7 @@ const tags = [...new Set(projects.flatMap((project) => project.tags))].sort();
 
 function Projects() {
   const [searchParams, setSearchParams] = useSearchParams();
-
+  const { t } = useTranslation();
   const filters: ProjectFilterValues = {
     q: searchParams.get("q") ?? "",
     member: searchParams.get("member") ?? "",
@@ -49,24 +50,27 @@ function Projects() {
 
   return (
     <main className="projects-page">
-      <h1>پروژه‌ها</h1>
-      <p className="projects-page__intro">
-        با پروژه‌ها و نمونه‌کارهای اعضای تیم Pixelista آشنا شوید.
+      <h1>{t("projects.title")}</h1>
+       <p className="projects-page__intro">
+         {t("projects.description")}
       </p>
       <ProjectFilters filters={filters} tags={tags} onChange={updateFilters} />
       <p className="projects-page__count" role="status">
-        {results.length} پروژه از {projects.length} پروژه
+         {t("projects.count", {
+          results: results.length,
+          total: projects.length,
+         })}
       </p>
       {results.length === 0 ? (
         <div className="projects-page__empty">
-          <h2>پروژه‌ای یافت نشد</h2>
-          <p>عبارت جستجو یا فیلترها را تغییر دهید.</p>
+           <h2>{t("projects.emptyTitle")}</h2>
+           <p>{t("projects.emptyDescription")}</p>
           <button
             type="button"
             className="project-filters__clear"
             onClick={() => updateFilters({ q: "", member: "", tag: "" })}
           >
-            پاک کردن فیلترها
+            {t("projectFilters.clear")}
           </button>
         </div>
       ) : (

@@ -27,7 +27,7 @@ export const projects: Project[] = [
     github: "https://github.com/fatemeafd/Pixelista",
   },
   {
-    id: "clean-code",
+    id: "clean-market",
     title: "فروشگاه اینترنتی تمیز مارکت (Clean Code)",
     description:
       "فروشگاه آنلاین مواد غذایی با تمرکز بر کد تمیز، معماری خوانا و تجربه خرید روان",
@@ -161,16 +161,27 @@ export const projects: Project[] = [
     solution:
       "طراحی رابط کاربری واکنش‌گرا و سازگار با اندازه‌های مختلف صفحه‌نمایش. دسته‌بندی محصولات برای دسترسی آسان‌تر کاربران. پیاده‌سازی سبد خرید تعاملی برای افزودن، حذف و تغییر تعداد محصولات. طراحی کارت‌های اختصاصی محصولات و ایجاد رابط کاربری ساده و کاربرپسند برای بهبود تجربه خرید اینترنتی.",
     tools: [
-      "HTML",
+      "React",
+      "TypeScript",
       "JavaScript",
-      "Tailwind CSS",
       "Vite",
-      "Swiper",
-      "JSON",
+      "Docker",
+      "Zustand",
+      "Vercel",
       "GitHub Actions",
-      "GitHub Pages",
     ],
-    tags: ["Frontend", "E-commerce"],
+    tags: [
+      "Frontend",
+      "E-commerce",
+      "React",
+      "JavaScript",
+      "Vite",
+      "TypeScript",
+      "Docker",
+      "Zustand",
+      "Vercel",
+      "GitHub Actions",
+    ],
     lessonsLearned:
       "یادگیری طراحی واکنش‌گرا برای موبایل، تبلت و دسکتاپ. ساخت کامپوننت‌های قابل استفاده مجدد در React و نمایش پویای محصولات با map. مدیریت وضعیت با useState، انتقال داده با Props و مدیریت تعاملات کاربر.",
     members: ["kimia"],

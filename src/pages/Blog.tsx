@@ -1,14 +1,16 @@
 import BlogCard from "../components/BlogCard";
+import { useTranslation } from "react-i18next";
 import { members } from "../data/members";
 import { posts } from "../data/posts";
 import "./Blog.css";
 
 function Blog() {
+  const { t } = useTranslation();
   return (
     <main className="blog-page">
-      <h1>وبلاگ Pixelista</h1>
-      <p className="blog-description">مقالات و تجربه‌های اعضای تیم Pixelista</p>
-
+     <h1>{t("blog.title")}</h1>
+     <p className="blog-description">{t("blog.description")}</p>
+     
       <div className="blog-grid">
         {posts.map((post) => {
           const author = members.find(

@@ -27,7 +27,7 @@
 .hero-content {
   flex: 1;
   min-width: 0;
-  text-align: right;
+  text-align: start;
 }
 
 .hero-content h1 {
@@ -323,4 +323,83 @@
   .team img {
     height: 280px;
   }
+}
+
+
+.latest-posts {
+  padding: 60px 0;
+}
+
+.latest-posts__description {
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
+
+/* اندازه کارت‌ها */
+.latest-posts .blog-card {
+  padding: 16px;
+  min-height: auto;
+  box-sizing: border-box;
+}
+
+.latest-posts .blog-card h2 {
+  margin-bottom: 8px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.latest-posts .blog-card-excerpt {
+  margin-bottom: 8px;
+  font-size: 13px;
+  line-height: 1.7;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.latest-posts .blog-card-info {
+  gap: 8px;
+}
+
+.latest-posts .blog-card-tags {
+  gap: 6px;
+}
+
+/* Carousel */
+.latest-posts__container {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 8px 2px 18px;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+.latest-posts__container .blog-card {
+  flex: 0 0 calc((100% - 40px) / 3);
+  min-width: 260px;
+  scroll-snap-align: start;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .latest-posts__container .blog-card {
+    flex-basis: calc((100% - 20px) / 2);
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .latest-posts__container .blog-card {
+    flex-basis: 85%;
+  }
+}
+
+.latest-posts .projects__all-link {
+  display: inline-block;
+  margin-top: 20px;
 }
