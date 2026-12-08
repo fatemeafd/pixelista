@@ -1,4 +1,8 @@
 {
+  "common": {
+    "github": "GitHub",
+    "linkedin": "LinkedIn"
+  },
   "header": {
     "openMenu": "باز کردن منوی ناوبری",
     "closeMenu": "بستن منوی ناوبری",
@@ -51,7 +55,6 @@
     "projects": "پروژه‌ها",
     "blog": "وبلاگ",
     "followUs": "ما را دنبال کنید",
-    "github": "GitHub",
     "copyright": "Pixelista © ۱۴۰۵",
     "tagline": "Creative minds, creative projects.",
     "fullTeam": "تیم کامل"

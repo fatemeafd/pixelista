@@ -33,7 +33,7 @@ function Footer() {
               target="_blank"
               rel="noreferrer"
             >
-              {t("footer.github")}
+              {t("common.github")}
             </a>
           </div>
         </div>

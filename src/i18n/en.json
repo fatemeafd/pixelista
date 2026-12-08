@@ -1,4 +1,8 @@
 {
+  "common": {
+    "github": "GitHub",
+    "linkedin": "LinkedIn"
+  },
   "header": {
     "home": "Home",
     "team": "Team",
@@ -52,7 +56,6 @@
     "projects": "Projects",
     "blog": "Blog",
     "followUs": "Follow Us",
-    "github": "GitHub",
     "copyright": "Pixelista © 2026",
     "tagline": "Creative minds, creative projects.",
     "fullTeam": "Meet the Team"
