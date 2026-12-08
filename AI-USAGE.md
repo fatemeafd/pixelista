@@ -104,3 +104,6 @@ AI use is allowed in this project if it is recorded in this file.
 | 2026-12-07 | ChatGPT (Elena) | Make project card hidden tags accessible through an interactive popup consistent with member skill cards | Verified hover, touch, keyboard operation, translated labels, popup positioning, and navigation behavior |
 | 2026-12-07 | ChatGPT (Elena) | Assist with Lighthouse accessibility review across Persian and English interfaces | Accessibility score of 100 on Home, Team, Projects, Project Details, and Blog in both languages |
 | 2026-12-07 | ChatGPT (Elena) | Review final Git diffs, correct project card overflow settings, Persian team name spelling, and CSS line-clamp compatibility warning | Final lint reported zero warnings and errors; all 85 tests passed; production build and git diff --check passed |
+| 2026-12-08 | Cursor (Fateme) | Review `feat/pixelista-bilingual`; apply language before paint from localStorage in `index.html` (same pattern as theme) | Checked saved `en` reloads without RTL flash |
+| 2026-12-08 | Cursor (Fateme) | Fix home hero alignment for LTR: `.hero-content { text-align: start }` | Checked Persian RTL and English LTR hero text |
+| 2026-12-08 | Cursor (Fateme) | Link Kimia’s `pixelista-bilingual` post on `/team/kimia` via `members.ts` posts list | Opened `/team/kimia` and confirmed both posts |
