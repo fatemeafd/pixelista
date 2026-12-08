@@ -19,7 +19,7 @@ Team portfolio for the front-end bootcamp — members, projects, and blog posts.
 
 - **Fateme Ahmadifard**: `src/App.tsx`, `src/components/Header.tsx`, `src/components/Footer.tsx`, `src/components/MemberCard.tsx`, `src/components/Toast.tsx`, `src/pages/Team.tsx`, `src/pages/MemberPage.tsx`, `src/pages/NotFound.tsx`, `src/pages/Home.tsx`, `src/data/members.ts`, `src/data/projects.ts`, `Dockerfile`, `nginx.conf`, `.github/workflows/ci.yml`, `README.md`
 - **Elena Momeni**: `src/pages/Projects.tsx`, `src/pages/ProjectDetails.tsx`, `src/components/ProjectFilters.tsx`, `src/components/CommandPalette.tsx`, `src/utils/filterProjects.ts`, `src/utils/matchesSearch.ts`, `src/utils/normalizeText.ts`, `src/data/projects.ts`, `src/data/members.ts`, `src/data/posts.ts`, `public/resumes/Elena-Momeni.pdf`
-- **Kimia Rakei**: `src/pages/Home.tsx`, `src/pages/Home.css`, `src/components/Header.tsx`, `src/components/Footer.tsx`, `src/components/MemberCard.css`, `src/data/members.ts`, `src/pages/Projects.tsx`, `src/pages/ProjectDetails.tsx`
+- **Kimia Rakei**: `src/pages/Home.tsx`, `src/pages/Home.css`, `src/components/Header.tsx`, `src/components/Footer.tsx`, `src/components/MemberCard.css`, `src/data/members.ts`, `src/pages/Projects.tsx`, `src/pages/ProjectDetails.tsx`, `src/i18n/en.json`, `src/i18fa.json`, `src/i18n/i18n.ts`
 - **Vania Ghorbani**: `src/pages/Blog.tsx`, `src/pages/BlogPost.tsx`, `src/components/BlogCard.tsx`, `src/pages/Blog.css`, `src/pages/BlogPost.css`, `src/data/posts.ts`, `src/types/post.ts`
 
 ## Stack
