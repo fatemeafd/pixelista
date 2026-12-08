@@ -119,3 +119,4 @@ AI use is allowed in this project if it is recorded in this file.
 | 2026-12-08 | Cursor (Fateme) | Unify Clean Market project id as `clean-market` in `en.json`, search aliases, and tests | 85 unit tests + lint passed |
 | 2026-12-08 | Cursor (Fateme) | Fix member print `text-align: start`; i18n footer GitHub/copyright/tagline | Checked print sidebar alignment and footer in FA/EN |
 | 2026-12-08 | Cursor (Fateme) | Blog code blocks use `text-align: start` under LTR; shared `common.github` / `common.linkedin` labels | Checked blog code direction and social aria-labels in FA/EN |
+| 2026-12-08 | Cursor (Fateme) | Align team availability filter URL with `/team?available=true|false` and update parse/serialize helpers + tests | Checked filter toggles, shareable URLs, and 107 unit tests |

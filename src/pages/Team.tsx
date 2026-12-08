@@ -5,6 +5,7 @@ import MemberCard from "../components/MemberCard";
 import AvailabilityFilter from "../components/AvailabilityFilter";
 import { members } from "../data/members";
 import {
+  availabilityToSearchParam,
   filterMembers,
   parseAvailabilityFilter,
   type AvailabilityFilter as FilterValue,
@@ -16,18 +17,21 @@ function Team() {
   const [searchParams, setSearchParams] = useSearchParams();
 
   const availability = parseAvailabilityFilter(
-    searchParams.get("availability"),
+    searchParams.get("available"),
   );
 
   const results = filterMembers(members, availability);
 
   function updateAvailability(next: FilterValue) {
     const params = new URLSearchParams(searchParams);
+    const availableParam = availabilityToSearchParam(next);
 
-    if (next === "all") {
-      params.delete("availability");
+    params.delete("availability");
+
+    if (availableParam === null) {
+      params.delete("available");
     } else {
-      params.set("availability", next);
+      params.set("available", availableParam);
     }
 
     if (params.toString() !== searchParams.toString()) {

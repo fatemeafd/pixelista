@@ -9,11 +9,29 @@ export type AvailabilityFilter =
 export function parseAvailabilityFilter(
   value: string | null,
 ): AvailabilityFilter {
-  if (value === "available" || value === "unavailable") {
-    return value;
+  if (value === "true") {
+    return "available";
+  }
+
+  if (value === "false") {
+    return "unavailable";
   }
 
   return "all";
+}
+
+export function availabilityToSearchParam(
+  availability: AvailabilityFilter,
+): string | null {
+  if (availability === "available") {
+    return "true";
+  }
+
+  if (availability === "unavailable") {
+    return "false";
+  }
+
+  return null;
 }
 
 export function filterMembers(

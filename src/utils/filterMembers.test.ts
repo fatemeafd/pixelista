@@ -2,6 +2,7 @@
 import { describe, expect, it } from "vitest";
 import type { Member } from "../types/member";
 import {
+  availabilityToSearchParam,
   filterMembers,
   parseAvailabilityFilter,
 } from "./filterMembers";
@@ -36,16 +37,12 @@ const members = [
 ];
 
 describe("parseAvailabilityFilter", () => {
-  it("accepts available", () => {
-    expect(parseAvailabilityFilter("available")).toBe("available");
+  it("accepts available=true", () => {
+    expect(parseAvailabilityFilter("true")).toBe("available");
   });
 
-  it("accepts unavailable", () => {
-    expect(parseAvailabilityFilter("unavailable")).toBe("unavailable");
-  });
-
-  it("accepts all", () => {
-    expect(parseAvailabilityFilter("all")).toBe("all");
+  it("accepts available=false", () => {
+    expect(parseAvailabilityFilter("false")).toBe("unavailable");
   });
 
   it("defaults to all for missing values", () => {
@@ -60,8 +57,27 @@ describe("parseAvailabilityFilter", () => {
     expect(parseAvailabilityFilter("banana")).toBe("all");
   });
 
+  it("rejects legacy availability values", () => {
+    expect(parseAvailabilityFilter("available")).toBe("all");
+    expect(parseAvailabilityFilter("unavailable")).toBe("all");
+  });
+
   it("rejects unsupported casing", () => {
-    expect(parseAvailabilityFilter("AVAILABLE")).toBe("all");
+    expect(parseAvailabilityFilter("TRUE")).toBe("all");
+  });
+});
+
+describe("availabilityToSearchParam", () => {
+  it("maps available to true", () => {
+    expect(availabilityToSearchParam("available")).toBe("true");
+  });
+
+  it("maps unavailable to false", () => {
+    expect(availabilityToSearchParam("unavailable")).toBe("false");
+  });
+
+  it("maps all to null", () => {
+    expect(availabilityToSearchParam("all")).toBeNull();
   });
 });
 
