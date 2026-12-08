@@ -8,7 +8,7 @@ import "./MemberPage.css";
 import AvailabilityBadge from "../components/AvailabilityBadge";
 
 function MemberPage() {
-  const { t } = useTranslation();
+ const { t, i18n } = useTranslation();
   const { slug } = useParams();
   const member = members.find((item) => item.slug === slug);
 
@@ -133,7 +133,7 @@ function MemberPage() {
           <h2>{t("memberPage.education")}</h2>
           <ul className="member-page__education">
             {member.education.map((item, index) => (
-              <li key={item} dir="auto">
+              <li key={item} dir={i18n.language === "fa" ? "rtl" : "ltr"}> 
                 {t(`members.${member.slug}.education.${index}`, {
                   defaultValue: item,
                 })}
