@@ -281,4 +281,13 @@ AI-assisted changes are reviewed and verified by team members before integration
 | [#29](https://github.com/fatemeafd/Pixelista/pull/29) | Elena  | feat(blog): improve article typography and add technical articles              |
 | [#30](https://github.com/fatemeafd/Pixelista/pull/30) | Kimia  | feat: add completed resume and PDF                                             |
 | [#31](https://github.com/fatemeafd/Pixelista/pull/31) | Fateme | chore: update styles                                                           |
-| [#32](https://github.com/fatemeafd/pixelista/pull/32) | Vania | feat: add Vania profile, resume, print styles and blog post |
+| [#32](https://github.com/fatemeafd/pixelista/pull/32) | Vania  | feat: add Vania profile, resume, print styles and blog post                |
+| [#33](https://github.com/fatemeafd/pixelista/pull/33) | Elena  | fix: improve UI accessibility and update project documentation             |
+| [#34](https://github.com/fatemeafd/pixelista/pull/34) | Fateme | chore: update my resume                                                    |
+| [#35](https://github.com/fatemeafd/pixelista/pull/35) | Kimia  | feat: Pixelista bilingual                                                  |
+| [#36](https://github.com/fatemeafd/pixelista/pull/36) | Elena  | feat(members): add shared availability foundation                          |
+| [#37](https://github.com/fatemeafd/pixelista/pull/37) | Vania  | fix: project logos print appearance and add documentation                  |
+| [#39](https://github.com/fatemeafd/pixelista/pull/39) | Vania  | feat: add availability badge to member profile                             |
+| [#40](https://github.com/fatemeafd/pixelista/pull/40) | Fateme | feat: member availability data                                             |
+| [#41](https://github.com/fatemeafd/pixelista/pull/41) | Elena  | feat(team): add bilingual availability filter with URL state               |
+| [#42](https://github.com/fatemeafd/pixelista/pull/42) | Kimia  | feat: member card availability                                             |
