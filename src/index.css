@@ -96,8 +96,37 @@ html[data-theme="dark"] img[src$="dark.svg"] {
 }
 
 @media print {
+  /* Force light tokens so dark-mode print keeps readable contrast */
+  html {
+    color-scheme: light;
+    --color-brown-dark: #582f0e;
+    --color-brown: #7f4f24;
+    --color-brown-mid: #936639;
+    --color-tan: #a68a64;
+    --color-sand: #b6ad90;
+    --color-sage-light: #c2c5aa;
+    --color-sage: #a4ac86;
+    --color-olive: #656d4a;
+    --color-olive-dark: #414833;
+    --color-forest: #333d29;
+    --bg: #ffffff;
+    --surface: #f3f0e6;
+    --text: #333d29;
+    --text-muted: #656d4a;
+    --accent: #7f4f24;
+    --border: #b6ad90;
+  }
+
   html,
   body {
     background: #ffffff !important;
+    color: var(--text) !important;
+  }
+
+  html[data-theme="dark"] img[src$="email.svg"],
+  html[data-theme="dark"] img[src$="github.svg"],
+  html[data-theme="dark"] img[src$="light.svg"],
+  html[data-theme="dark"] img[src$="dark.svg"] {
+    filter: none;
   }
 }
