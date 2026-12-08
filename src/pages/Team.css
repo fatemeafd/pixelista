@@ -32,3 +32,47 @@
     padding: 1.25rem 1rem;
   }
 }
+
+.team-page__count {
+  margin: 0 0 1rem;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.team-page__empty {
+  padding: 2rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  text-align: center;
+}
+
+.team-page__empty h2 {
+  margin: 0 0 0.5rem;
+  color: var(--color-brown-dark);
+}
+
+.team-page__empty p {
+  margin: 0 0 1rem;
+  color: var(--text-muted);
+}
+
+.team-page__reset {
+  min-height: 44px;
+  padding: 0.6rem 1rem;
+  border: 0;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--surface);
+  font: inherit;
+  cursor: pointer;
+}
+
+.team-page__reset:hover {
+  background: var(--color-brown-dark);
+}
+
+.team-page__reset:focus-visible {
+  outline: 2px solid var(--color-brown-dark);
+  outline-offset: 3px;
+}
