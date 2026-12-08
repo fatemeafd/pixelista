@@ -192,7 +192,7 @@ export const members: Member[] = [
   },
   {
     slug: "vania",
-    available: false,
+    available: true,
     name: "وانیا قربانی",
     role: " کارشناس سئو و طراح وب ",
     skills: [
