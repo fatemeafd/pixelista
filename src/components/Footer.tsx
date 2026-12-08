@@ -33,16 +33,16 @@ function Footer() {
               target="_blank"
               rel="noreferrer"
             >
-              GitHub
+              {t("footer.github")}
             </a>
           </div>
         </div>
 
         <div className="footer-bottom">
           <p className="footer-bottom__meta">
-            <span>Pixelista © ۱۴۰۵</span>
+            <span>{t("footer.copyright")}</span>
             <span className="footer-bottom__tagline" dir="ltr">
-              Creative minds, creative projects.
+              {t("footer.tagline")}
             </span>
           </p>
           <Link to="/team">{t("footer.fullTeam")}</Link>

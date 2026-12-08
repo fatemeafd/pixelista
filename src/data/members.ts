@@ -35,7 +35,7 @@ export const members: Member[] = [
     email: "fateme.ahmadifard1994@gmail.com",
     projects: [
       {
-        id: "clean-code",
+        id: "clean-market",
         title: "تمیز مارکت",
         summary: "فروشگاه اینترنتی مواد غذایی با تمرکز بر Clean Code",
         image: "/projects/fateme/clean-market-logo.svg",

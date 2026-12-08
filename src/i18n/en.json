@@ -52,6 +52,9 @@
     "projects": "Projects",
     "blog": "Blog",
     "followUs": "Follow Us",
+    "github": "GitHub",
+    "copyright": "Pixelista © 2026",
+    "tagline": "Creative minds, creative projects.",
     "fullTeam": "Meet the Team"
   },
   "projectCard": {
@@ -365,7 +368,7 @@
         "solution": "Developing a responsive website with a component-based architecture, dynamic routing, and project search and filtering capabilities.",
         "lessonsLearned": "Collaborative development, Git branch management, reusable component design, URL-based state management, and software testing."
       },
-      "clean-code": {
+      "clean-market": {
         "title": "Clean Market Online Grocery Store",
         "description": "An online grocery store focused on clean code, readable architecture, and a smooth shopping experience.",
         "problem": "The need to build an online supermarket with a simple user interface while following Clean Code principles to keep the application maintainable and scalable.",
