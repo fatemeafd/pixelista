@@ -143,3 +143,15 @@ AI use is allowed in this project if it is recorded in this file.
 | 2026-12-09 | ChatGPT (vania)| Received help identifying and correcting the LinkedIn profile URL in the members data file. | Updated the URL in src/data/members.ts, committed and pushed the change, and prepared a separate pull request. |
 | 2026-12-08 | ChatGPT (vania) | Received guidance on understanding Git merge conflicts while applying stashed changes on a separate branch and safely aborting the conflicting operation. | Checked Git status, confirmed the working tree was clean, and preserved the stashed changes without modifying the main branch. |
 | 2026-12-09 | Cursor (Fateme) | Review `perf/route-code-splitting`; fix reload scroll restore for lazy routes and close mobile menu on pathname change | Lint clean; 137 tests and build passed |
+| 2026-12-03 | ChatGPT (Kimia) | Build Home page (`Home.tsx` / `Home.css`) with hero, team grid, and project cards | Checked Home rendering on desktop and mobile |
+| 2026-12-03 | ChatGPT (Kimia) | Build bilingual Home with `useTranslation`, featured projects, and latest posts carousels | Checked hero, team links, project/post carousels |
+| 2026-12-04 | ChatGPT (Kimia) | Build Header/Footer components and make Home responsive with palette updates | Checked header/footer and Home layout at different widths |
+| 2026-12-05 | ChatGPT (Kimia) | Style Home hero/team/projects sections and add hamburger menu open/close behavior | Checked hover animation, responsive grid, and mobile menu |
+| 2026-12-05 | ChatGPT (Kimia) | Add Kimia resume, social links, and Freshio project details | Checked links and project details display |
+| 2026-12-06 | ChatGPT (Kimia) | Add Latest Posts section to the Home page | Checked section renders with post cards |
+| 2026-12-06 | ChatGPT (Kimia) | Set up `i18n` with `en.json`, `fa.json`, and `i18n.ts` for site-wide translations | Checked translation loading and language switching |
+| 2026-12-07 | ChatGPT (Kimia) | Write bilingual article about Pixelista i18n and add it to `posts.ts` | Checked post appears in blog list and renders correctly |
+| 2026-12-08 | ChatGPT (Kimia) | Add availability status badge styling for collaboration states | Checked available and unavailable states |
+| 2026-12-08 | ChatGPT (Kimia) | Remove "Engineer" from Vania role text on team/member content | Checked updated role display |
+| 2026-12-09 | ChatGPT (Kimia) | Fix Vania resume section on Blog page and add Persian/English translation | Checked section rendering in both languages |
+| 2026-12-09 | Cursor (Fateme) | Resolve `AI-USAGE.md` rebase conflict; restore valid 4-column rows for Kimia logs without dropping entries | Verified markdown table structure and preserved HEAD + Kimia content |
