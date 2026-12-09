@@ -11,6 +11,7 @@ import Footer from "./components/Footer";
 import Header from "./components/Header";
 import ScrollToTop from "./components/ScrollToTop";
 import RouteFocus from "./components/RouteFocus";
+import ReloadScrollRestoration from "./components/ReloadScrollRestoration";
 import Home from "./pages/Home";
 
 const Team = lazy(() => import("./pages/Team"));
@@ -38,6 +39,7 @@ function AppLayout() {
   return (
     <>
       <ScrollToTop />
+      <ReloadScrollRestoration />
       <div className="app">
         <Header />
         <div className="app__content">
