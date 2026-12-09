@@ -9,6 +9,14 @@
       content="Pixelista — پورتفولیوی تیمی بوت‌کمپ فرانت‌اند؛ معرفی اعضا، پروژه‌ها و نوشته‌های بلاگ."
     />
     <title>Pixelista</title>
+    <!-- Start loading the hero image before React runs (helps LCP / Speed Index) -->
+    <link
+      rel="preload"
+      as="image"
+      href="/members/pixelista.webp"
+      type="image/webp"
+      fetchpriority="high"
+    />
     <script>
       try {
         if (localStorage.getItem("pixelista-theme") === "dark") {
