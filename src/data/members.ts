@@ -218,7 +218,7 @@ export const members: Member[] = [
     image: "/members/vania.webp",
     bio: "متخصص پیاده‌سازی و توسعه سایت‌های وردپرسی (کدنویسی و المنتور) همگام با استانداردهای سئوی تکنیکال و محتوایی. با پشتوانه مهندسی صنایع، داده‌های عملکردی و رفتار کاربر را ارزیابی کرده و با بهینه‌سازی ساختار سایت و فرآیندها (CRO)، ترافیک ارگانیک و نرخ تعامل را به نتایج ملموس کسب‌وکار تبدیل می‌کنم.",
     github: "https://github.com/vania-gh",
-    linkedin: "https://www.linkedin.com/in/vania-ghorbani/",
+    linkedin: "https://www.linkedin.com/in/vania-ghorbani-44a042320/",
     resume: "/resumes/Vania-Ghorbani.pdf",
     education: [
       "B.Sc. in Industrial Engineering · Islamic Azad University, Science and Research Branch (2022–2026)",
