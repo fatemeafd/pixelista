@@ -1,7 +1,8 @@
 {
   "common": {
     "github": "GitHub",
-    "linkedin": "LinkedIn"
+    "linkedin": "LinkedIn",
+    "loading": "Loading page…"
   },
   "header": {
     "home": "Home",

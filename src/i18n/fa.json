@@ -1,7 +1,8 @@
 {
   "common": {
     "github": "GitHub",
-    "linkedin": "LinkedIn"
+    "linkedin": "LinkedIn",
+    "loading": "در حال بارگذاری صفحه…"
   },
   "header": {
     "openMenu": "باز کردن منوی ناوبری",

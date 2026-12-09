@@ -1,7 +1,8 @@
 import type { KeyboardEvent, MouseEvent } from "react";
 import { useTranslation } from "react-i18next";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { resolvePath, useLocation, useNavigate } from "react-router-dom";
+import { shouldResetScroll } from "../utils/shouldResetScroll";
 import { searchCommands } from "../utils/commandItems";
 import "./CommandPalette.css";
 
@@ -14,8 +15,10 @@ function CommandPalette() {
   const inputRef = useRef<HTMLInputElement>(null);
   const triggerRef = useRef<HTMLButtonElement>(null);
   const previousFocusRef = useRef<HTMLElement | null>(null);
+  const skipFocusRestoreRef = useRef(false);
 
   const navigate = useNavigate();
+  const { pathname } = useLocation();
   const results = searchCommands(query);
 
   function getCommandTitle(item: (typeof results)[number]) {
@@ -98,20 +101,34 @@ function CommandPalette() {
     const previousFocus = previousFocusRef.current;
     previousFocusRef.current = null;
 
+    const skipFocusRestore = skipFocusRestoreRef.current;
+    skipFocusRestoreRef.current = false;
+
+    if (skipFocusRestore) return;
+
     requestAnimationFrame(() => {
       if (dialogRef.current?.open) return;
 
       if (previousFocus?.isConnected) {
-        previousFocus.focus();
+        previousFocus.focus({ preventScroll: true });
       }
 
       if (document.activeElement !== previousFocus || !previousFocus) {
-        triggerRef.current?.focus();
+        triggerRef.current?.focus({ preventScroll: true });
       }
     });
   }
 
   function selectCommand(path: string) {
+    const destination = resolvePath(path, pathname);
+
+    skipFocusRestoreRef.current = shouldResetScroll(
+      pathname,
+      destination.pathname,
+      "PUSH",
+      destination.hash,
+    );
+
     dialogRef.current?.close();
     navigate(path);
   }

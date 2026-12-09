@@ -1,7 +1,7 @@
 import { useTranslation } from "react-i18next";
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
-import type { MouseEvent } from "react";
+import type { KeyboardEvent, MouseEvent } from "react";
 import CommandPalette from "./CommandPalette";
 import "./Header.css";
 
@@ -9,9 +9,16 @@ function Header() {
   const { i18n, t } = useTranslation();
   const { pathname } = useLocation();
   const [open, setOpen] = useState(false);
+  const [menuPathname, setMenuPathname] = useState(pathname);
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
   const [dark, setDark] = useState(
     () => document.documentElement.dataset.theme === "dark",
   );
+
+  if (pathname !== menuPathname) {
+    setMenuPathname(pathname);
+    setOpen(false);
+  }
 
   function toggleTheme() {
     const next = !dark;
@@ -32,6 +39,21 @@ function Header() {
 
   function closeMenu() {
     setOpen(false);
+  }
+
+  function handleHeaderKeyDown(event: KeyboardEvent<HTMLElement>) {
+    if (
+      event.key !== "Escape" ||
+      event.defaultPrevented ||
+      !open ||
+      (event.target instanceof Element && event.target.closest("dialog"))
+    ) {
+      return;
+    }
+
+    event.preventDefault();
+    closeMenu();
+    menuButtonRef.current?.focus({ preventScroll: true });
   }
 
   function handleBrandClick(event: MouseEvent<HTMLAnchorElement>) {
@@ -64,7 +86,7 @@ function Header() {
   }
 
   return (
-    <header className="header">
+    <header className="header" onKeyDown={handleHeaderKeyDown}>
       <div className="header__inner">
         <div className="header__top">
           <Link to="/" className="brand" onClick={handleBrandClick}>
@@ -108,6 +130,7 @@ function Header() {
             </button>
 
             <button
+              ref={menuButtonRef}
               className="menu-btn"
               type="button"
               aria-label={t(open ? "header.closeMenu" : "header.openMenu")}
