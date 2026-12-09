@@ -32,6 +32,7 @@
   "memberPage": {
     "showMoreSkills": "Show {{count}} more skills",
     "resume": "Download Resume (PDF)",
+    "viewResume": "Resume",
     "copyEmail": "Copy email",
     "emailMissing": "No email available",
     "emailCopied": "Email copied",

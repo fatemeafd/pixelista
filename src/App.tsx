@@ -4,6 +4,7 @@ import { useTranslation } from "react-i18next";
 import "./App.css";
 import Footer from "./components/Footer";
 import Header from "./components/Header";
+import ScrollToTop from "./components/ScrollToTop";
 import Home from "./pages/Home";
 
 const Team = lazy(() => import("./pages/Team"));
@@ -27,6 +28,7 @@ function RouteLoading() {
 function App() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <div className="app">
         <Header />
         <div className="app__content">
