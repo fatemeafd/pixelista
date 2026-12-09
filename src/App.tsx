@@ -1,10 +1,16 @@
-﻿import { lazy, Suspense } from "react";
-import { BrowserRouter, Route, Routes } from "react-router-dom";
+﻿import { lazy, Suspense, useRef } from "react";
+import {
+  BrowserRouter,
+  Route,
+  Routes,
+  useLocation,
+} from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import "./App.css";
 import Footer from "./components/Footer";
 import Header from "./components/Header";
 import ScrollToTop from "./components/ScrollToTop";
+import RouteFocus from "./components/RouteFocus";
 import Home from "./pages/Home";
 
 const Team = lazy(() => import("./pages/Team"));
@@ -25,9 +31,12 @@ function RouteLoading() {
   );
 }
 
-function App() {
+function AppLayout() {
+  const { pathname } = useLocation();
+  const previousPathRef = useRef(pathname);
+
   return (
-    <BrowserRouter>
+    <>
       <ScrollToTop />
       <div className="app">
         <Header />
@@ -43,10 +52,19 @@ function App() {
               <Route path="/blog/:slug" element={<BlogPost />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
+            <RouteFocus previousPathRef={previousPathRef} />
           </Suspense>
         </div>
         <Footer />
       </div>
+    </>
+  );
+}
+
+function App() {
+  return (
+    <BrowserRouter>
+      <AppLayout />
     </BrowserRouter>
   );
 }
