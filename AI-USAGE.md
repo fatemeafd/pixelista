@@ -26,7 +26,12 @@ AI use is allowed in this project if it is recorded in this file.
 | 2026-12-04 | Cursor (Fateme) | Make `NotFound` accept title/text/back props; reuse in MemberPage, ProjectDetails, BlogPost | lint + build |
 | 2026-12-04 | Cursor (Fateme) | Update `AGENT.md`: add `npm run test` and full routes after main merge | Compared to `App.tsx` + `package.json` |
 | 2026-12-03 | Cursor (Fateme) | Code-review MRs: `feat/react-portfolio`, `feat/blog`, `feat/search-filters` (paste-ready comments) | Compared diffs to project layout (`pages`/`data`/`components`) |
-| 2026-12-03 | Cursor (Fateme) | Code-review `feat/pixelistas-home` (colors, member links, footer layout, sticky header) | Checked against screenshots + `index.css` tokens |
+(kimia) |Build Home.tsx with React + TypeScript: imported useTranslation (react-i18next), Link (react-router-dom), BlogCard, ProjectCard, members, projects, posts, Home.css; defined featuredProjects = projects.filter(p => Boolean(p.image)) and latestPosts = [...posts].reverse(); rendered hero (t("home.title"), t("home.description"), /members/pixelista.webp), team grid (members.map + Link to /team/:slug + team--no-photo fallback), projects carousel (ProjectCard), posts carousel (BlogCard + members.find by authorSlug), and links to /
+`feat/pixelistas-home`
+projects and /blog |2026-12-03|
+
+| 2026-12-03 | Cursor 
+(Fateme) | Code-review `feat/pixelistas-home` (colors, member links, footer layout, sticky header) | Checked against screenshots + `index.css` tokens |
 | 2026-12-04 | Cursor (Fateme) | Re-review `feat/blog` after fix commit; note leftovers (nav routes, BlogPost tag CSS) | Diffed fix commit vs prior review checklist |
 | 2026-12-04 | Cursor (Fateme) | Re-review `feat/pixelistas-home` after author fixes; apply leftovers: `.home-page` scope, sticky header, palette cleanup | Checked Home vs Team pages + CSS vars |
 | 2026-12-04 | Cursor (Fateme) | Resolve merge conflicts: `Header.css` (align with `Header.tsx`), `Footer.css`, dedupe `App.tsx` routes/layout | `git status` no longer `UU`; compared to `Header.tsx` / `Footer.tsx` |
