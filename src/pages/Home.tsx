@@ -21,7 +21,13 @@ function Home() {
           <p>{t("home.description")}</p>
         </div>
         <div className="hero-image">
-          <img src="/members/pixelista.webp" alt={t("home.teamImageAlt")} />
+          <img
+            src="/members/pixelista.webp"
+            width={1100}
+            height={1100}
+            alt={t("home.teamImageAlt")}
+            fetchPriority="high"
+          />
         </div>
       </section>
 
@@ -37,6 +43,8 @@ function Home() {
               {member.image ? (
                 <img
                   src={member.image}
+                  width={400}
+                  height={400}
                   alt={t(`members.${member.slug}.name`, {
                     defaultValue: member.name,
                   })}
