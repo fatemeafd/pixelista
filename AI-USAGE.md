@@ -42,7 +42,14 @@ projects and /blog |2026-12-03|
 | 2026-12-05 | Cursor (Fateme) | Open project details from a card click with onClick | Card title opens `/projects/:id`; member link opens `/team/:slug` |
 | 2026-12-05 | Cursor (Fateme) | Add Fateme's blog post on the nginx Docker image (`nginx-not-node`) and link it from her profile | Opened `/blog/nginx-not-node` and `/team/fateme` |
 | 2026-12-05 | Cursor (Fateme) | Home hero: larger team photo, 4:3 rectangle on desktop, photo below the text on small screens, same side edges as the team cards | Browser: desktop photo beside text; narrow screen text then photo; hero and team cards share both side edges |
-| 2026-12-05 | Cursor (Fateme) | Improve Performance: WebP member/home images, `loading="lazy"` below-the-fold, keep only Shabnam 400/700 | Checked image paths + font `@font-face`; compared sizes before/after |
+| 2026-12-05 | Cursor 
+(kimia)|`feat/pixelista-home`Here's the Home  section log, written to note that you built it in the pages folder:
+Built Home.tsx with React: imported Link from react-router-dom, members data, team photo and project images; defined a local projects array with title/description/image; rendered the hero with static Persian text and team image, the team grid with members.map and Link to /team/${member.slug} showing name and role, and selected projects with projects.map inside .project-card. Checked hero, team links, and project cards i browser.
+Styled Home.css Hero: display: flex with space-between, image with object-fit: contain and max-width, right-aligned content, and flex-direction: column on mobile. Checked hero on desktop and mobile.
+Styled Home.css Team: flex-wrap centered container, .team cards with width: calc(25% - 15px) and fixed height, absolute image with z-index, hover effect shrinking the image and scaling .info from scale(2) to scale(1), name/title/social styles, and responsive breakpoints at 992px and 600px. Checked hover animation and responsive team grid.
+Styled Home.css Projects: four-column grid, .project-card with surface background, border radius, shadow and translateY(-8px) hover, image aspect-ratio: 16/9 with scale on hover, heading/paragraph colors, and responsive breakpoints at 992px and 600px. Checked project grid at desktop, tablet, and mobile.
+Used AI help for the hamburger menu: toggle button, open/close state, and menu styles. Tested open/close on mobile width.
+(Fateme) | Improve Performance: WebP member/home images, `loading="lazy"` below-the-fold, keep only Shabnam 400/700 | Checked image paths + font `@font-face`; compared sizes before/after |
 | 2026-12-05 | Cursor (Fateme) | Add blog post `lighthouse-performance` and link it on member profile | Opened `/blog/lighthouse-performance`; word count ≥250 |
 | 2026-12-05 | Cursor (Fateme) | SEO fixes: meta description in `index.html` + `public/robots.txt`; short note in performance blog | Checked Lighthouse SEO failures; robots served as real text |
 | 2026-12-05 | Cursor (Fateme) | Keep README Demo and Repo on separate paragraphs so save does not join them | Prettier `proseWrap: never` leaves a blank line intact |
