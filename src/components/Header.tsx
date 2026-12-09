@@ -9,10 +9,16 @@ function Header() {
   const { i18n, t } = useTranslation();
   const { pathname } = useLocation();
   const [open, setOpen] = useState(false);
+  const [menuPathname, setMenuPathname] = useState(pathname);
   const menuButtonRef = useRef<HTMLButtonElement>(null);
   const [dark, setDark] = useState(
     () => document.documentElement.dataset.theme === "dark",
   );
+
+  if (pathname !== menuPathname) {
+    setMenuPathname(pathname);
+    setOpen(false);
+  }
 
   function toggleTheme() {
     const next = !dark;

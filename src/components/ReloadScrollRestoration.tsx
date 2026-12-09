@@ -24,15 +24,28 @@ function ReloadScrollRestoration() {
     let frame = 0;
     let timeout: number | undefined;
 
+    function armFallback() {
+      if (timeout === undefined) {
+        timeout = window.setTimeout(() => restore(true), 1500);
+      }
+    }
+
     function cancel() {
+      // Ignore user input while the lazy route has not mounted yet.
+      if (!document.querySelector(".app__content main")) return;
+
       finishedRef.current = true;
       cleanup();
     }
 
     function restore(force = false) {
       if (finishedRef.current || savedY === null) return;
-      if (!document.querySelector(".app__content main")) return;
-      if (document.readyState !== "complete") return;
+
+      const main = document.querySelector(".app__content main");
+      if (!main || document.readyState !== "complete") {
+        armFallback();
+        return;
+      }
 
       const maxY = Math.max(
         0,
@@ -44,9 +57,10 @@ function ReloadScrollRestoration() {
           top: Math.min(savedY, maxY),
           behavior: "instant",
         });
-        cancel();
-      } else if (timeout === undefined) {
-        timeout = window.setTimeout(() => restore(true), 1500);
+        finishedRef.current = true;
+        cleanup();
+      } else {
+        armFallback();
       }
     }
 
