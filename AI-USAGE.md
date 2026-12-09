@@ -26,12 +26,7 @@ AI use is allowed in this project if it is recorded in this file.
 | 2026-12-04 | Cursor (Fateme) | Make `NotFound` accept title/text/back props; reuse in MemberPage, ProjectDetails, BlogPost | lint + build |
 | 2026-12-04 | Cursor (Fateme) | Update `AGENT.md`: add `npm run test` and full routes after main merge | Compared to `App.tsx` + `package.json` |
 | 2026-12-03 | Cursor (Fateme) | Code-review MRs: `feat/react-portfolio`, `feat/blog`, `feat/search-filters` (paste-ready comments) | Compared diffs to project layout (`pages`/`data`/`components`) |
-(kimia) |Build Home.tsx with React + TypeScript: imported useTranslation (react-i18next), Link (react-router-dom), BlogCard, ProjectCard, members, projects, posts, Home.css; defined featuredProjects = projects.filter(p => Boolean(p.image)) and latestPosts = [...posts].reverse(); rendered hero (t("home.title"), t("home.description"), /members/pixelista.webp), team grid (members.map + Link to /team/:slug + team--no-photo fallback), projects carousel (ProjectCard), posts carousel (BlogCard + members.find by authorSlug), and links to /
-`feat/pixelistas-home`
-projects and /blog |2026-12-03|
-
-| 2026-12-03 | Cursor 
-(Fateme) | Code-review `feat/pixelistas-home` (colors, member links, footer layout, sticky header) | Checked against screenshots + `index.css` tokens |
+| 2026-12-03 | Cursor (Fateme) | Code-review `feat/pixelistas-home` (colors, member links, footer layout, sticky header) | Checked against screenshots + `index.css` tokens |
 | 2026-12-04 | Cursor (Fateme) | Re-review `feat/blog` after fix commit; note leftovers (nav routes, BlogPost tag CSS) | Diffed fix commit vs prior review checklist |
 | 2026-12-04 | Cursor (Fateme) | Re-review `feat/pixelistas-home` after author fixes; apply leftovers: `.home-page` scope, sticky header, palette cleanup | Checked Home vs Team pages + CSS vars |
 | 2026-12-04 | Cursor (Fateme) | Resolve merge conflicts: `Header.css` (align with `Header.tsx`), `Footer.css`, dedupe `App.tsx` routes/layout | `git status` no longer `UU`; compared to `Header.tsx` / `Footer.tsx` |
@@ -42,14 +37,7 @@ projects and /blog |2026-12-03|
 | 2026-12-05 | Cursor (Fateme) | Open project details from a card click with onClick | Card title opens `/projects/:id`; member link opens `/team/:slug` |
 | 2026-12-05 | Cursor (Fateme) | Add Fateme's blog post on the nginx Docker image (`nginx-not-node`) and link it from her profile | Opened `/blog/nginx-not-node` and `/team/fateme` |
 | 2026-12-05 | Cursor (Fateme) | Home hero: larger team photo, 4:3 rectangle on desktop, photo below the text on small screens, same side edges as the team cards | Browser: desktop photo beside text; narrow screen text then photo; hero and team cards share both side edges |
-| 2026-12-05 | Cursor 
-(kimia)|`feat/pixelista-home`Here's the Home  section log, written to note that you built it in the pages folder:
-Built Home.tsx with React: imported Link from react-router-dom, members data, team photo and project images; defined a local projects array with title/description/image; rendered the hero with static Persian text and team image, the team grid with members.map and Link to /team/${member.slug} showing name and role, and selected projects with projects.map inside .project-card. Checked hero, team links, and project cards i browser.
-Styled Home.css Hero: display: flex with space-between, image with object-fit: contain and max-width, right-aligned content, and flex-direction: column on mobile. Checked hero on desktop and mobile.
-Styled Home.css Team: flex-wrap centered container, .team cards with width: calc(25% - 15px) and fixed height, absolute image with z-index, hover effect shrinking the image and scaling .info from scale(2) to scale(1), name/title/social styles, and responsive breakpoints at 992px and 600px. Checked hover animation and responsive team grid.
-Styled Home.css Projects: four-column grid, .project-card with surface background, border radius, shadow and translateY(-8px) hover, image aspect-ratio: 16/9 with scale on hover, heading/paragraph colors, and responsive breakpoints at 992px and 600px. Checked project grid at desktop, tablet, and mobile.
-Used AI help for the hamburger menu: toggle button, open/close state, and menu styles. Tested open/close on mobile width.
-(Fateme) | Improve Performance: WebP member/home images, `loading="lazy"` below-the-fold, keep only Shabnam 400/700 | Checked image paths + font `@font-face`; compared sizes before/after |
+| 2026-12-05 | Cursor (Fateme) | Improve Performance: WebP member/home images, `loading="lazy"` below-the-fold, keep only Shabnam 400/700 | Checked image paths + font `@font-face`; compared sizes before/after |
 | 2026-12-05 | Cursor (Fateme) | Add blog post `lighthouse-performance` and link it on member profile | Opened `/blog/lighthouse-performance`; word count ≥250 |
 | 2026-12-05 | Cursor (Fateme) | SEO fixes: meta description in `index.html` + `public/robots.txt`; short note in performance blog | Checked Lighthouse SEO failures; robots served as real text |
 | 2026-12-05 | Cursor (Fateme) | Keep README Demo and Repo on separate paragraphs so save does not join them | Prettier `proseWrap: never` leaves a blank line intact |
@@ -155,3 +143,15 @@ Used AI help for the hamburger menu: toggle button, open/close state, and menu s
 | 2026-12-09 | ChatGPT (vania)| Received help identifying and correcting the LinkedIn profile URL in the members data file. | Updated the URL in src/data/members.ts, committed and pushed the change, and prepared a separate pull request. |
 | 2026-12-08 | ChatGPT (vania) | Received guidance on understanding Git merge conflicts while applying stashed changes on a separate branch and safely aborting the conflicting operation. | Checked Git status, confirmed the working tree was clean, and preserved the stashed changes without modifying the main branch. |
 | 2026-12-09 | Cursor (Fateme) | Review `perf/route-code-splitting`; fix reload scroll restore for lazy routes and close mobile menu on pathname change | Lint clean; 137 tests and build passed |
+| 2026-12-03 | ChatGPT (Kimia) | Build Home page (`Home.tsx` / `Home.css`) with hero, team grid, and project cards | Checked Home rendering on desktop and mobile |
+| 2026-12-03 | ChatGPT (Kimia) | Build bilingual Home with `useTranslation`, featured projects, and latest posts carousels | Checked hero, team links, project/post carousels |
+| 2026-12-04 | ChatGPT (Kimia) | Build Header/Footer components and make Home responsive with palette updates | Checked header/footer and Home layout at different widths |
+| 2026-12-05 | ChatGPT (Kimia) | Style Home hero/team/projects sections and add hamburger menu open/close behavior | Checked hover animation, responsive grid, and mobile menu |
+| 2026-12-05 | ChatGPT (Kimia) | Add Kimia resume, social links, and Freshio project details | Checked links and project details display |
+| 2026-12-06 | ChatGPT (Kimia) | Add Latest Posts section to the Home page | Checked section renders with post cards |
+| 2026-12-06 | ChatGPT (Kimia) | Set up `i18n` with `en.json`, `fa.json`, and `i18n.ts` for site-wide translations | Checked translation loading and language switching |
+| 2026-12-07 | ChatGPT (Kimia) | Write bilingual article about Pixelista i18n and add it to `posts.ts` | Checked post appears in blog list and renders correctly |
+| 2026-12-08 | ChatGPT (Kimia) | Add availability status badge styling for collaboration states | Checked available and unavailable states |
+| 2026-12-08 | ChatGPT (Kimia) | Remove "Engineer" from Vania role text on team/member content | Checked updated role display |
+| 2026-12-09 | ChatGPT (Kimia) | Fix Vania resume section on Blog page and add Persian/English translation | Checked section rendering in both languages |
+| 2026-12-09 | Cursor (Fateme) | Resolve `AI-USAGE.md` rebase conflict; restore valid 4-column rows for Kimia logs without dropping entries | Verified markdown table structure and preserved HEAD + Kimia content |
