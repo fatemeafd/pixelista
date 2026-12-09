@@ -291,3 +291,13 @@ AI-assisted changes are reviewed and verified by team members before integration
 | [#40](https://github.com/fatemeafd/pixelista/pull/40) | Fateme | feat: member availability data                                             |
 | [#41](https://github.com/fatemeafd/pixelista/pull/41) | Elena  | feat(team): add bilingual availability filter with URL state               |
 | [#42](https://github.com/fatemeafd/pixelista/pull/42) | Kimia  | feat: member card availability                                             |
+| [#43](https://github.com/fatemeafd/pixelista/pull/43) | Fateme | chore: update logs                                                         |
+| [#44](https://github.com/fatemeafd/pixelista/pull/44) | Kimia  | chore: remove Engineer from role text                                      |
+| [#45](https://github.com/fatemeafd/pixelista/pull/45) | Kimia  | chore: update README                                                       |
+| [#46](https://github.com/fatemeafd/pixelista/pull/46) | Elena  | fix: improve UI labels and navigation scroll behavior                      |
+| [#47](https://github.com/fatemeafd/pixelista/pull/47) | Kimia  | chore: change UI/UX                                                        |
+| [#48](https://github.com/fatemeafd/pixelista/pull/48) | Vania  | fix: update Vania LinkedIn URL                                             |
+| [#49](https://github.com/fatemeafd/pixelista/pull/49) | Vania  | docs: update AI usage log                                                  |
+| [#50](https://github.com/fatemeafd/pixelista/pull/50) | Elena  | perf: optimize code splitting and improve route navigation                 |
+| [#51](https://github.com/fatemeafd/pixelista/pull/51) | Kimia  | feat: Pixelista AI usage                                                   |
+| [#52](https://github.com/fatemeafd/pixelista/pull/52) | Kimia  | chore: update AI                                                           |

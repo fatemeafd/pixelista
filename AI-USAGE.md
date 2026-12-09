@@ -155,3 +155,4 @@ AI use is allowed in this project if it is recorded in this file.
 | 2026-12-08 | ChatGPT (Kimia) | Remove "Engineer" from Vania role text on team/member content | Checked updated role display |
 | 2026-12-09 | ChatGPT (Kimia) | Fix Vania resume section on Blog page and add Persian/English translation | Checked section rendering in both languages |
 | 2026-12-09 | Cursor (Fateme) | Resolve `AI-USAGE.md` rebase conflict; restore valid 4-column rows for Kimia logs without dropping entries | Verified markdown table structure and preserved HEAD + Kimia content |
+| 2026-12-09 | Cursor (Fateme) | Update README Pull Requests table with PRs #43–#52 | Cross-checked titles, authors, and URLs against GitHub PR list |
