@@ -301,3 +301,4 @@ AI-assisted changes are reviewed and verified by team members before integration
 | [#50](https://github.com/fatemeafd/pixelista/pull/50) | Elena  | perf: optimize code splitting and improve route navigation                 |
 | [#51](https://github.com/fatemeafd/pixelista/pull/51) | Kimia  | feat: Pixelista AI usage                                                   |
 | [#52](https://github.com/fatemeafd/pixelista/pull/52) | Kimia  | chore: update AI                                                           |
+| [#53](https://github.com/fatemeafd/pixelista/pull/53) | Fateme | perf: increase performance                                                 |
