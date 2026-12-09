@@ -30,6 +30,7 @@
   "memberPage": {
     "showMoreSkills": "نمایش {{count}} مهارت دیگر",
     "resume": "دانلود رزومه (PDF)",
+    "viewResume": "رزومه",
     "copyEmail": "کپی ایمیل",
     "emailMissing": "ایمیل ندارد",
     "emailCopied": "ایمیل کپی شد",

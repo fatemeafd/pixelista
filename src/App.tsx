@@ -10,10 +10,12 @@ import ProjectDetails from "./pages/ProjectDetails";
 import Projects from "./pages/Projects";
 import NotFound from "./pages/NotFound";
 import Team from "./pages/Team";
+import ScrollToTop from "./components/ScrollToTop";
 
 function App() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <div className="app">
         <Header />
         <div className="app__content">

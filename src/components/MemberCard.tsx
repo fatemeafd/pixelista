@@ -118,7 +118,7 @@ function MemberCard({ member }: MemberCardProps) {
       </ul>
 
       <Link className="member-link" to={`/team/${member.slug}`}>
-        {t("memberPage.resume")}
+        {t("memberPage.viewResume")}
       </Link>
 
       <p className="member-card__links">

@@ -1,11 +1,13 @@
 import { useTranslation } from "react-i18next";
 import { useState } from "react";
-import { Link, NavLink } from "react-router-dom";
+import { Link, NavLink, useLocation } from "react-router-dom";
+import type { MouseEvent } from "react";
 import CommandPalette from "./CommandPalette";
 import "./Header.css";
 
 function Header() {
   const { i18n, t } = useTranslation();
+  const { pathname } = useLocation();
   const [open, setOpen] = useState(false);
   const [dark, setDark] = useState(
     () => document.documentElement.dataset.theme === "dark",
@@ -32,11 +34,40 @@ function Header() {
     setOpen(false);
   }
 
+  function handleBrandClick(event: MouseEvent<HTMLAnchorElement>) {
+    if (
+      event.defaultPrevented ||
+      event.button !== 0 ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.altKey
+    ) {
+      return;
+    }
+
+    closeMenu();
+
+    if (pathname === "/") {
+      event.preventDefault();
+
+      const reducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)",
+      ).matches;
+
+      window.scrollTo({
+        top: 0,
+        left: 0,
+        behavior: reducedMotion ? "instant" : "smooth",
+      });
+    }
+  }
+
   return (
     <header className="header">
       <div className="header__inner">
         <div className="header__top">
-          <Link to="/" className="brand" onClick={closeMenu}>
+          <Link to="/" className="brand" onClick={handleBrandClick}>
             <img src="/svg/logo.svg" alt="" width="40" height="40" />
             <span>Pixelista</span>
           </Link>
